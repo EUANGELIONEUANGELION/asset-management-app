@@ -21,9 +21,18 @@ class Aset extends Model
     ];
 
     // ════════════════════════════════════════════════════════════════════════
-    // CORE FIX RELATIONSHIP: Menghubungkan Aset ke Tabel Multi-Modul Dokumentasi
+    // CORE FIX RELATIONSHIP: Menghubungkan Aset ke Tabel Dinamis & Foto
     // ════════════════════════════════════════════════════════════════════════
     
+    /**
+     * Relasi ke Atribut Dinamis EAV (One-to-Many).
+     * JANGKAR UTAMA: Penting agar bisa menarik spek Processor, RAM, Brand, dll bjiir!
+     */
+    public function attributes(): HasMany
+    {
+        return $this->hasMany(AssetAttribute::class, 'aset_id', 'id');
+    }
+
     /**
      * Relasi ke model DokumentasiAset (One-to-Many).
      * Memungkinkan penarikan data log berkas/foto kondisi fisik 
@@ -53,6 +62,14 @@ class Aset extends Model
      * Melacak akun staff/supervisor yang mendaftarkan cikal bakal draf aset pertama kali.
      */
     public function creator(): BelongsTo
+    {
+        return $this->belongsTo(User::class, 'created_by', 'id');
+    }
+
+    /**
+     * Relasi Alias untuk mendukung MasterAssetController lama (Eager Loading Guard)
+     */
+    public function created_by_user(): BelongsTo
     {
         return $this->belongsTo(User::class, 'created_by', 'id');
     }

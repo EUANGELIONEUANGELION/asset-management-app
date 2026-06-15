@@ -44,22 +44,72 @@ class AssetAssignmentController extends Controller
     // ════════════════════════════════════════════════════════════════════════
     // INDEX — Halaman Monitoring Utama
     // ════════════════════════════════════════════════════════════════════════
-    public function index()
+ public function index(\Illuminate\Http\Request $request)
     {
-        $assignments = Assignment::with(['aset', 'receiver'])->latest()->get();
-        $timUsers    = User::whereIn('role', ['tim', 'officer', 'staff', 'technical support'])->get();
+        // ── CORE FILTERING ENGINE ──
+        $query = Assignment::with(['aset', 'receiver']);
 
-        $saranBrand       = DB::table('asset_attributes')->where('attribute_name', 'brand')->distinct()->pluck('attribute_value')->toArray();
-        $saranTipe        = DB::table('asset_attributes')->where('attribute_name', 'tipe')->distinct()->pluck('attribute_value')->toArray();
+        // ════════════════════════════════════════════════════════════════════════
+        // 🛡️ SECURITY ROLE BASED ACCESS CONTROL (RBAC) GATE — JANGAN DIHAPUS BJIIR!
+        // ════════════════════════════════════════════════════════════════════════
+        if (Auth::user()->role === 'admin') {
+            // Admin sakti mandraguna, melihat SEMUA tugas tanpa filter pembatas!
+        } elseif (Auth::user()->role === 'supervisor') {
+            // Supervisor hanya melihat tugas yang dibuat oleh dirinya sendiri
+            $query->where('assigned_by', Auth::user()->id);
+        } else {
+            // Tim / Staff biasa hanya melihat tugas yang ditujukan ke dirinya sendiri bjiir
+            $query->where('assigned_to', Auth::user()->id);
+        }
+
+        // 1. Filter Berdasarkan Kategori Perangkat (EAV Table Join)
+        if ($request->filled('filter_jenis')) {
+            $query->whereHas('aset', function ($q) use ($request) {
+                $q->whereIn('id', function ($sub) use ($request) {
+                    $sub->select('aset_id')
+                        ->from('asset_attributes')
+                        ->where('attribute_name', 'jenis')
+                        ->where('attribute_value', $request->filter_jenis);
+                });
+            });
+        }
+
+        // 2. Filter Berdasarkan Status Alur Kerja Logistik
+        if ($request->filled('filter_status')) {
+            $status = $request->filter_status;
+            $query->whereHas('aset', function ($q) use ($status) {
+                $q->where('status', $status);
+            });
+        }
+
+        // 3. Filter Berdasarkan Pencarian Kata Kunci Konten (Global Search)
+        if ($request->filled('search')) {
+            $search = '%' . trim($request->search) . '%';
+            $query->where(function ($q) use ($search) {
+                $q->where('deskripsi', 'like', $search)
+                  ->orWhereHas('receiver', function ($uq) use ($search) {
+                      $uq->where('nama', 'like', $search);
+                  })
+                  ->orWhereHas('aset', function ($aq) use ($search) {
+                      $aq->where('no_sap', 'like', $search)
+                        ->orWhere('no_aset', 'like', $search);
+                  });
+            });
+        }
+
+        // Ambil hasil filter data dari database
+        $assignments = $query->latest()->get();
+
+        // Data master penunjang dropdown dan komponen modal tetap di-load murni
+        $timUsers = User::whereIn('role', ['tim', 'officer', 'staff', 'technical support'])->get();
+        $saranBrand = DB::table('asset_attributes')->where('attribute_name', 'brand')->distinct()->pluck('attribute_value')->toArray();
+        $saranTipe  = DB::table('asset_attributes')->where('attribute_name', 'tipe')->distinct()->pluck('attribute_value')->toArray();
         $saranCheckpoints = DB::table('master_checkpoints')->pluck('nama_poin')->toArray();
 
-        // Data foto per task untuk galeri JS popup (DIKEMBALIKAN UTUH)
+        // Mapping foto dokumen peninggalan mas yang sakral bjiir, aman total!
         $fotoDataPerTask = [];
         foreach ($assignments as $task) {
-            $fotos = DokumentasiAset::where('aset_id', $task->aset_id)
-                ->where('jenis_dokumentasi', 'input_aset')
-                ->get();
-
+            $fotos = DokumentasiAset::where('aset_id', $task->aset_id)->where('jenis_dokumentasi', 'input_aset')->get();
             if ($fotos->count() > 0) {
                 $fotoDataPerTask[$task->id] = [
                     'kondisi'    => $fotos->first()->kondisi,
@@ -69,30 +119,25 @@ class AssetAssignmentController extends Controller
             }
         }
 
-        return view('master_aset.index', compact(
-            'assignments', 'timUsers',
-            'saranBrand', 'saranTipe', 'saranCheckpoints',
-            'fotoDataPerTask'
-        ));
+        return view('master_aset.index', compact('assignments', 'timUsers', 'saranBrand', 'saranTipe', 'saranCheckpoints', 'fotoDataPerTask'));
     }
-
     // ════════════════════════════════════════════════════════════════════════
     // TIM LAPANGAN — Halaman Form Input Spesifikasi (Full Page Terpisah)
     // ════════════════════════════════════════════════════════════════════════
-public function formInput($id)
-{
-    // Pastikan di-load dengan relasi 'aset.dokumentasi' agar tidak null
-    $assignment = Assignment::with(['aset.dokumentasi'])->findOrFail($id);
-    
-    $checkpoints = DB::table('assignment_checkpoints')
-        ->where('assignment_id', $id)
-        ->get();
+    public function formInput($id)
+    {
+        // Pastikan di-load dengan relasi 'aset.dokumentasi' agar tidak null
+        $assignment = Assignment::with(['aset.dokumentasi'])->findOrFail($id);
+        
+        $checkpoints = DB::table('assignment_checkpoints')
+            ->where('assignment_id', $id)
+            ->get();
 
-    $saranBrand = DB::table('asset_attributes')->where('attribute_name', 'brand')->distinct()->pluck('attribute_value')->toArray();
-    $saranTipe  = DB::table('asset_attributes')->where('attribute_name', 'tipe')->distinct()->pluck('attribute_value')->toArray();
+        $saranBrand = DB::table('asset_attributes')->where('attribute_name', 'brand')->distinct()->pluck('attribute_value')->toArray();
+        $saranTipe  = DB::table('asset_attributes')->where('attribute_name', 'tipe')->distinct()->pluck('attribute_value')->toArray();
 
-    return view('master_aset.form_input', compact('assignment', 'checkpoints', 'saranBrand', 'saranTipe'));
-}
+        return view('master_aset.form_input', compact('assignment', 'checkpoints', 'saranBrand', 'saranTipe'));
+    }
 
     // ════════════════════════════════════════════════════════════════════════
     // SUPERVISOR — Halaman Tinjauan Validasi Approval (Full Page Terpisah)
@@ -266,7 +311,6 @@ public function formInput($id)
     // ════════════════════════════════════════════════════════════════════════
     public function submitAssetData(Request $request, $id)
     {
-        // PERBAIKAN TOTAL: Memvalidasi 'status_kondisi' dari form driven Anda untuk menghindari error required
         $request->validate([
             'no_sap'                 => 'required|string',
             'jenis'                  => 'required|string',
@@ -301,7 +345,7 @@ public function formInput($id)
                 'status'    => 'pending_approval',
             ]);
 
-            // ── UPDATE NAMA CHECKPOINT YANG DIEDIT TIM (DIKEMBALIKAN UTUH) ──
+            // ── UPDATE NAMA CHECKPOINT YANG DIEDIT TIM ──
             if ($request->has('checkpoint_names')) {
                 foreach ($request->checkpoint_names as $cpId => $namaBaru) {
                     $namaBaru = trim($namaBaru);
@@ -317,7 +361,7 @@ public function formInput($id)
                 }
             }
 
-            // ── TAMBAH CHECKPOINT BARU DARI TIM (DIKEMBALIKAN UTUH) ──
+            // ── TAMBAH CHECKPOINT BARU DARI TIM ──
             if ($request->has('new_checkpoints')) {
                 foreach ($request->new_checkpoints as $idx => $namaPoin) {
                     $namaPoin = trim($namaPoin);
@@ -337,7 +381,7 @@ public function formInput($id)
                 }
             }
 
-            // ── UPDATE STATUS CENTANG CHECKPOINT LAMA (DIKEMBALIKAN UTUH) ──
+            // ── UPDATE STATUS CENTANG CHECKPOINT LAMA ──
             DB::table('assignment_checkpoints')
                 ->where('assignment_id', $id)
                 ->update(['is_checked' => false]);
@@ -349,7 +393,7 @@ public function formInput($id)
                     ->update(['is_checked' => true, 'updated_at' => now()]);
             }
 
-            // ── SIMPAN ATRIBUT EAV (DIKEMBALIKAN UTUH) ──
+            // ── SIMPAN ATRIBUT EAV ──
             DB::table('asset_attributes')->where('aset_id', $aset->id)->delete();
 
             $skipKeys = [
@@ -369,7 +413,7 @@ public function formInput($id)
                 }
             }
 
-            // ── HAPUS FOTO LAMA & UPLOAD BARU (DIKEMBALIKAN UTUH) ──
+            // ── HAPUS FOTO LAMA & UPLOAD BARU ──
             $fotoLama = DokumentasiAset::where('aset_id', $aset->id)
                 ->where('jenis_dokumentasi', 'input_aset')
                 ->get();
@@ -386,7 +430,7 @@ public function formInput($id)
                     'aset_id'           => $aset->id,
                     'assignment_id'     => $id,
                     'jenis_dokumentasi' => 'input_aset',
-                    'kondisi'           => $request->status_kondisi, // Menggunakan key status_kondisi yang dikirim form
+                    'kondisi'           => $request->status_kondisi,
                     'keterangan'        => $request->keterangan_dokumentasi,
                     'url_foto'          => $path,
                     'created_by'        => Auth::id(),
@@ -417,7 +461,7 @@ public function formInput($id)
     // ════════════════════════════════════════════════════════════════════════
     // 4. SUPERVISOR — ACC atau Tolak
     // ════════════════════════════════════════════════════════════════════════
-   public function verifyApproval(Request $request, $id)
+    public function verifyApproval(Request $request, $id)
     {
         $request->validate([
             'status_keputusan' => 'required|in:acc,tolak',
@@ -448,7 +492,10 @@ public function formInput($id)
                     'rfid_code' => $generatedQrCode
                 ]);
 
-                $assignment->update(['status' => 'completed']);
+                $assignment->update([
+                    'status' => 'completed',
+                    'completed_at' => now()
+                ]);
             } else {
                 // Jika ditolak supervisor, status kembali pending dan pastikan rfid_code dikunci tetap null
                 $aset->update([
@@ -486,6 +533,7 @@ public function formInput($id)
         return redirect()->route('master_aset.index')
             ->with('toast_success', 'Keputusan pemeriksaan aset berhasil disimpan!');
     }
+
     // ════════════════════════════════════════════════════════════════════════
     // API — Ambil Checkpoint via AJAX
     // ════════════════════════════════════════════════════════════════════════
@@ -497,5 +545,107 @@ public function formInput($id)
 
         return response()->json($checkpoints);
     }
-    
+
+    // ════════════════════════════════════════════════════════════════════════
+    // 🔥 SEKSI BARU: API AJAX UNTUK MENDUKUNG TOMBOL HISTORI & SPEK BARANG
+    // ════════════════════════════════════════════════════════════════════════
+// ════════════════════════════════════════════════════════════════════════
+    // API — AMBIL HISTORI LOG & SPEK (FIXED: KODE QR TIDAK TERBIT SEBELUM INPUT)
+    // ════════════════════════════════════════════════════════════════════════
+    public function getTaskHistory($id)
+    {
+        // 1. Ambil data utama tugas dan relasi asetnya
+        $assignment = Assignment::with('aset')->findOrFail($id);
+        
+        $asetData = null;
+        if ($assignment->aset) {
+            // Ambil data jenis kustom langsung dari tabel EAV
+            $jenisAlat = DB::table('asset_attributes')
+                ->where('aset_id', $assignment->aset_id)
+                ->where('attribute_name', 'jenis')
+                ->value('attribute_value');
+
+            // PROTEKSI CORE: Jika status masih pending murni, artinya tim belum isi data spesifikasi bjiir!
+            if ($assignment->aset->status === 'pending') {
+                $asetData = [
+                    'jenis_alat' => 'Menunggu Input...',
+                    'no_sap'     => 'Menunggu Input...',
+                    'no_aset'    => $assignment->aset->no_aset ?? '—', // No Aset bawaan storeTask tetap aman
+                    'rfid_code'  => 'Belum Di-input Tim',
+                ];
+            } else {
+                // Jika status sudah pending_approval atau ready, tampilkan data inputan tim secara valid
+                $asetData = [
+                    'jenis_alat' => $jenisAlat ?? '—',
+                    'no_sap'     => $assignment->aset->no_sap ?? '—',
+                    'no_aset'    => $assignment->aset->no_aset ?? '—',
+                    'rfid_code'  => $assignment->aset->rfid_code ?? 'Belum Terbit',
+                ];
+            }
+        }
+
+        // 2. Susun Logs Kronologis Perjalanan Alur Kerja Logistik
+        $logs = [];
+
+        // Log Tahap 1: Penerbitan Tugas oleh Supervisor
+        $supervisor = User::find($assignment->assigned_by);
+        $logs[] = [
+            'status_activity' => 'TUGAS DITERBITKAN',
+            'formatted_time'  => $assignment->assigned_at ? date('d M Y H:i', strtotime($assignment->assigned_at)) : '—',
+            'actor_name'      => $supervisor ? $supervisor->nama : 'Supervisor IT',
+            'notes'           => 'Instruksi awal dikirim via Fonnte WA Gateway.',
+        ];
+
+        // Log Tahap 2: Konfirmasi Penerimaan oleh Tim Lapangan
+        if ($assignment->confirmed_at) {
+            $receiver = User::find($assignment->assigned_to);
+            $logs[] = [
+                'status_activity' => 'CONFIRM TUGAS',
+                'formatted_time'  => date('d M Y H:i', strtotime($assignment->confirmed_at)),
+                'actor_name'      => $receiver ? $receiver->nama : 'Tim Lapangan',
+                'notes'           => 'Tugas dikonfirmasi dan siap diproses di lapangan.',
+            ];
+        }
+
+        // Log Tahap 3: Pengajuan Atribut / Spesifikasi oleh Tim Lapangan
+        $latestDoc = DB::table('dokumentasi_aset')
+            ->where('assignment_id', $id)
+            ->latest()
+            ->first();
+
+        if ($latestDoc && $assignment->aset?->status !== 'pending') {
+            $receiver = User::find($assignment->assigned_to);
+            $logs[] = [
+                'status_activity' => 'SUBMIT SPESIFIKASI',
+                'formatted_time'  => date('d M Y H:i', strtotime($latestDoc->created_at)),
+                'actor_name'      => $receiver ? $receiver->nama : 'Tim Lapangan',
+                'notes'           => 'Spesifikasi unit dan bukti dokumentasi sukses diunggah.',
+            ];
+        }
+
+        // Log Tahap 4: Keputusan Akhir Pemeriksaan Supervisor (ACC / REVISI)
+        $catatanSvp = DB::table('asset_attributes')
+            ->where('aset_id', $assignment->aset_id)
+            ->where('attribute_name', 'catatan_supervisor')
+            ->first();
+
+        // Hanya munculkan log validasi jika statusnya bukan pending awal (bisa berupa ACC ready atau Tolak/Revisi)
+        if ($catatanSvp && $assignment->aset?->status !== 'pending') {
+            $supervisor = User::find($assignment->assigned_by);
+            $isAcc = ($assignment->aset?->status === 'ready');
+            
+            $logs[] = [
+                'status_activity' => $isAcc ? 'DISETUJUI (ACC VALID)' : 'TUGAS REVISI (DITOLAK)',
+                'formatted_time'  => date('d M Y H:i', strtotime($catatanSvp->updated_at)),
+                'actor_name'      => $supervisor ? $supervisor->nama : 'Supervisor IT',
+                'notes'           => $catatanSvp->attribute_value,
+            ];
+        }
+
+        // Kembalikan response JSON bersih
+        return response()->json([
+            'aset' => $asetData,
+            'logs' => $logs
+        ]);
+    }
 }

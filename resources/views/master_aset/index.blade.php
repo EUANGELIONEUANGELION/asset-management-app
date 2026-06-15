@@ -4,22 +4,67 @@
 
 @section('content')
 
+{{-- ── WRAPPER INDEPENDEN SCROLL (BIAR SIDEBAR TETAP DIAM / FIXED) ── --}}
+<div class="w-full h-screen overflow-y-auto flex flex-col bg-gray-50 m-0 p-0">
+
     {{-- ── PAGE HEADER ── --}}
-    <div class="bg-white border-b border-[#e7eaec] px-6 py-5 flex justify-between items-center">
+    <div class="bg-white border-b border-[#e7eaec] px-6 py-5 flex justify-between items-center flex-shrink-0">
         <div>
             <h2 class="text-xl font-light text-gray-700 mb-1">Asset Data Workflow</h2>
             <div class="text-xs text-gray-400">Pendaftaran spesifikasi logistik inventaris terintegrasi sistem pengingat otomatis Fonnte.</div>
         </div>
-        @if(Auth::user()->role === 'supervisor' || Auth::user()->role === 'manager')
+        @if(Auth::user()->role === 'supervisor' || Auth::user()->role === 'admin')
             <button onclick="openAssignModal()" class="bg-inspiniaPrimary text-white px-3 py-2 rounded text-xs font-semibold hover:bg-inspiniaPrimaryHover transition shadow-sm cursor-pointer border-0 outline-none">
                 <i class="fa fa-plus mr-1"></i> Tambah &amp; Tugaskan Tim
             </button>
         @endif
     </div>
 
+    {{-- ── PANEL FILTRASI DATA KUSTOM LOGISTIK ── --}}
+    <div class="px-6 pt-6 flex-shrink-0">
+        <div class="bg-white border border-[#e7eaec] rounded shadow-3xs p-4">
+            <form action="{{ route('master_aset.index') }}" method="GET" class="m-0 grid grid-cols-1 sm:grid-cols-4 gap-3 items-end">
+                <div>
+                    <label class="block text-[10px] font-bold text-gray-500 uppercase mb-1">Cari Spesifikasi / Petugas</label>
+                    <div class="relative">
+                        <input type="text" name="search" value="{{ request('search') }}" placeholder="Ketik No SAP, Nama Tim..." class="w-full border border-gray-300 rounded px-3 py-1.5 text-xs focus:outline-none focus:border-inspiniaPrimary">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-[10px] font-bold text-gray-500 uppercase mb-1">Saring Kategori Alat</label>
+                    <select name="filter_jenis" class="w-full bg-white border border-gray-300 rounded px-2.5 py-1.5 text-xs focus:outline-none text-gray-600">
+                        <option value="">-- Semua Kategori --</option>
+                        @foreach(['Notebook','Komputer','Mikrotik','Monitor','Printer','Switch Hub'] as $cat)
+                            <option value="{{ $cat }}" {{ request('filter_jenis') === $cat ? 'selected' : '' }}>{{ $cat }}</option>
+                        @endforeach
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-[10px] font-bold text-gray-500 uppercase mb-1">Saring Status Alur</label>
+                    <select name="filter_status" class="w-full bg-white border border-gray-300 rounded px-2.5 py-1.5 text-xs focus:outline-none text-gray-600">
+                        <option value="">-- Semua Status --</option>
+                        <option value="pending" {{ request('filter_status') === 'pending' ? 'selected' : '' }}>PROSES INPUT / REVISI</option>
+                        <option value="pending_approval" {{ request('filter_status') === 'pending_approval' ? 'selected' : '' }}>PENDING ACC SUPERVISOR</option>
+                        <option value="ready" {{ request('filter_status') === 'ready' ? 'selected' : '' }}>READY (ACC VALID)</option>
+                    </select>
+                </div>
+                <div class="flex gap-2">
+                    <button type="submit" class="flex-1 bg-inspiniaPrimary text-white px-3 py-1.5 rounded text-xs font-semibold hover:bg-inspiniaPrimaryHover border-0 cursor-pointer shadow-3xs transition">
+                        <i class="fa fa-filter mr-1"></i> Filter
+                    </button>
+                    @if(request()->has('search') || request()->has('filter_jenis') || request()->has('filter_status'))
+                        <a href="{{ route('master_aset.index') }}" class="bg-gray-100 text-gray-600 border border-gray-300 px-3 py-1.5 rounded text-xs font-semibold no-underline flex items-center justify-center hover:bg-gray-200 transition">
+                            <i class="fa fa-refresh"></i>
+                        </a>
+                    @endif
+                </div>
+            </form>
+        </div>
+    </div>
+
     {{-- ── MAIN TABLE ── --}}
-    <div class="p-6 pb-2">
-        <div class="bg-white border border-[#e7eaec] rounded shadow-xs p-6">
+    <div class="p-6 pb-6 flex-1">
+        <div class="bg-white border border-[#e7eaec] rounded shadow-xs p-6 mb-12">
             <h3 class="text-sm font-bold text-gray-700 uppercase tracking-wide mb-4">
                 <i class="fa fa-tasks mr-2 text-inspiniaPrimary"></i>Alur Kontrol Tugas Lapangan
             </h3>
@@ -30,6 +75,7 @@
                             <th class="p-3">ID</th>
                             <th class="p-3">Instruksi &amp; Checkpoint Supervisor</th>
                             <th class="p-3">Tim Lapangan</th>
+                            <th class="p-3">Jenis Alat</th>
                             <th class="p-3 text-center" style="width:130px;">QR CODE</th>
                             <th class="p-3 text-center" style="width:100px;">Foto</th>
                             <th class="p-3">Status</th>
@@ -42,6 +88,11 @@
                             $catatanSvp = DB::table('asset_attributes')
                                 ->where('aset_id', $task->aset_id)
                                 ->where('attribute_name', 'catatan_supervisor')
+                                ->value('attribute_value');
+
+                            $jenisBarang = DB::table('asset_attributes')
+                                ->where('aset_id', $task->aset_id)
+                                ->where('attribute_name', 'jenis')
                                 ->value('attribute_value');
 
                             $fotos = \App\Models\DokumentasiAset::where('aset_id', $task->aset_id)
@@ -63,7 +114,7 @@
                                         @foreach($checkpoints as $cp)
                                             <span class="inline-flex items-center gap-1 text-[10px] px-2 py-0.5 rounded-full font-medium border
                                                 {{ $cp->is_checked
-                                                    ? 'bg-green-50 text-green-700 border-green-200 line-through'
+                                                    ? 'bg-green-50 text-green-700 border-green-200'
                                                     : 'bg-gray-100 text-gray-500 border-gray-200' }}">
                                                 <i class="fa {{ $cp->is_checked ? 'fa-check-circle text-green-500' : 'fa-circle-o text-gray-300' }} mr-0.5"></i>{{ $cp->nama_poin }}
                                             </span>
@@ -80,7 +131,18 @@
 
                             <td class="p-3 font-medium text-gray-700">{{ $task->receiver->nama ?? '-' }}</td>
 
-                            {{-- ── VALIDASI DETEKSI PENAYANGAN GAMBAR PREVIEW QR CODE ── --}}
+                            {{-- FIXED COLUMN JENIS ASET: Ditambahkan inline-flex items-center whitespace-nowrap rapih abadi bjiir --}}
+                            <td class="p-3">
+                                @if($jenisBarang)
+                                    <span class="inline-flex items-center gap-1.5 font-semibold text-gray-700 bg-gray-100 px-2.5 py-1 rounded border border-gray-200 whitespace-nowrap">
+                                        <i class="fa fa-desktop text-gray-400 text-[10px] leading-none"></i>
+                                        <span class="leading-none mt-0.5">{{ $jenisBarang }}</span>
+                                    </span>
+                                @else
+                                    <span class="text-gray-400 italic font-light">(Belum Input)</span>
+                                @endif
+                            </td>
+
                             <td class="p-3 text-center">
                                 @if($task->aset?->status === 'ready' && $task->aset?->rfid_code)
                                     <div class="inline-block p-1 bg-white border border-gray-200 rounded shadow-2xs">
@@ -124,6 +186,12 @@
                             <td class="p-3 text-center" style="width:170px;">
                                 <div class="flex flex-col items-center gap-1.5">
 
+                                    {{-- TOMBOL GLOBAL: LIHAT HISTORI ALUR & RINGKASAN SPEK --}}
+                                    <button type="button" onclick="openHistoriModal({{ $task->id }})"
+                                        class="w-full bg-blue-50 text-blue-600 px-2.5 py-1.5 rounded text-[11px] hover:bg-blue-100 border border-blue-200 font-bold cursor-pointer transition shadow-3xs">
+                                        <i class="fa fa-history mr-1"></i> Histori &amp; Spek
+                                    </button>
+
                                     {{-- TIM LAPANGAN --}}
                                     @if(Auth::user()->role === 'tim' || Auth::user()->role === 'officer' || Auth::user()->role === 'staff')
                                         @if($task->status === 'pending')
@@ -139,7 +207,6 @@
                                             </a>
                                         @elseif($task->aset?->status === 'pending_approval')
                                             <span class="text-gray-400 italic text-[11px] font-medium"><i class="fa fa-spinner fa-spin"></i> Review Supervisor</span>
-                                        {{-- ── TOMBOL PRINTER HANYA AKAN MUNCUL PASCA STATUS READY (TELAH DI ACC) ── --}}
                                         @elseif($task->aset?->status === 'ready' && $task->aset?->rfid_code)
                                             <button type="button" onclick="printQrLabel('{{ $task->aset->rfid_code }}','{{ $task->aset->no_sap ?? '-' }}','{{ $task->aset->no_aset ?? '-' }}')"
                                                 class="w-full bg-gray-700 text-white px-2.5 py-1.5 rounded text-[11px] hover:bg-gray-800 font-semibold cursor-pointer shadow-2xs border-0">
@@ -151,7 +218,7 @@
                                     @endif
 
                                     {{-- SUPERVISOR / MANAGER --}}
-                                    @if(Auth::user()->role === 'supervisor' || Auth::user()->role === 'manager')
+                                    @if(Auth::user()->role === 'supervisor' || Auth::user()->role === 'admin')
                                         @if($task->aset?->status === 'pending_approval')
                                             <a href="{{ route('master_aset.formApproval', $task->id) }}" class="w-full text-center bg-orange-400 text-white px-2.5 py-1.5 rounded text-[11px] font-bold shadow-2xs no-underline block hover:bg-orange-500 transition">
                                                 <i class="fa fa-gavel mr-1"></i> Periksa &amp; ACC
@@ -182,11 +249,47 @@
                         </tr>
                         @empty
                         <tr>
-                            <td colspan="7" class="p-6 text-center text-gray-400 bg-gray-50/50 font-light">Belum ada data instruksi kerja lapangan.</td>
+                            <td colspan="8" class="p-6 text-center text-gray-400 bg-gray-50/50 font-light">Data penugasan logistik tidak ditemukan / kosong.</td>
                         </tr>
                         @endforelse
                     </tbody>
                 </table>
+            </div>
+        </div>
+    </div>
+
+</div> {{-- ── END WRAPPER INDEPENDEN SCROLL ── --}}
+
+    {{-- ── MODAL: Histori & Ringkasan Spesifikasi Barang ── --}}
+    <div id="histori-modal" class="fixed inset-0 bg-black/60 z-[70] flex items-center justify-center hidden backdrop-blur-xs p-4 overflow-y-auto">
+        <div class="bg-white rounded shadow-2xl w-full max-w-lg overflow-hidden border border-gray-200 animate-fadeIn max-h-[90vh] flex flex-col">
+            <div class="bg-blue-600 px-4 py-3 text-white flex justify-between items-center flex-shrink-0">
+                <h4 class="font-bold text-xs uppercase m-0"><i class="fa fa-clock-o mr-2"></i>Histori &amp; Ringkasan Spesifikasi</h4>
+                <button onclick="closeHistoriModal()" class="text-white text-xl font-light bg-transparent border-0 cursor-pointer outline-none">&times;</button>
+            </div>
+            
+            <div class="p-5 space-y-4 overflow-y-auto flex-1">
+                {{-- Bagian Ringkasan Barang --}}
+                <div>
+                    <h5 class="text-[11px] font-bold text-gray-400 uppercase tracking-wider mb-2"><i class="fa fa-cube mr-1"></i> Ringkasan Spesifikasi</h5>
+                    <div id="histori-spek-content" class="bg-gray-50 border border-gray-200 rounded p-3 text-xs text-gray-600 space-y-1.5">
+                        {{-- Diisi via JavaScript Fetch --}}
+                    </div>
+                </div>
+
+                {{-- Bagian Alur Histori Status Tugas --}}
+                <div>
+                    <h5 class="text-[11px] font-bold text-gray-400 uppercase tracking-wider mb-2"><i class="fa fa-list-ol mr-1"></i> Log Perjalanan Tugas</h5>
+                    <div class="max-h-[220px] overflow-y-auto pr-1">
+                        <ul id="histori-timeline" class="relative border-l border-gray-200 list-none p-0 pl-4 my-2 space-y-4 text-xs text-gray-600">
+                            {{-- Diisi via JavaScript Fetch --}}
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flex justify-end bg-gray-50 px-5 py-3 border-t border-gray-100 flex-shrink-0">
+                <button type="button" onclick="closeHistoriModal()" class="px-4 py-1.5 text-xs text-gray-600 bg-white border border-gray-300 rounded cursor-pointer font-semibold shadow-3xs">Tutup</button>
             </div>
         </div>
     </div>
@@ -249,40 +352,57 @@
         </div>
     </div>
 
-    {{-- ── MODAL: Konfirmasi Hapus ── --}}
-    <div id="modal-hapus" class="fixed inset-0 bg-black/60 z-[60] flex items-center justify-center hidden backdrop-blur-xs">
-        <div class="bg-white rounded shadow-xl w-full max-w-sm overflow-hidden border border-gray-200">
-            <div class="bg-red-500 px-4 py-3 text-white flex items-center gap-2">
+    {{-- ── MODAL: Konfirmasi Hapus (FIXED CARD CONTAINER) ── --}}
+    <div id="modal-hapus" class="fixed inset-0 bg-black/60 z-[80] flex items-center justify-center hidden backdrop-blur-xs p-4">
+        <div class="bg-white rounded shadow-2xl w-full max-w-sm overflow-hidden border border-gray-200 animate-fadeIn">
+            
+            <div class="bg-red-500 px-4 py-3 text-white flex items-center gap-2 flex-shrink-0">
                 <i class="fa fa-exclamation-triangle"></i>
                 <h4 class="font-bold text-xs uppercase m-0">Konfirmasi Hapus</h4>
             </div>
-            <div class="p-5 text-xs text-gray-600 leading-relaxed">
-                <p>⚠️ <strong>PERINGATAN:</strong> Menghapus tugas akan melenyapkan seluruh atribut, checkpoints, dan foto secara permanen!</p>
+            
+            <div class="p-5 text-xs text-gray-600 leading-relaxed bg-white">
+                <p class="m-0">⚠️ <strong>PERINGATAN:</strong> Menghapus tugas akan melenyapkan seluruh atribut, checkpoints, dan foto secara permanen!</p>
             </div>
-            <div class="flex justify-end gap-2 px-5 pb-4">
-                <button type="button" onclick="closeModalHapus()" class="px-3 py-1.5 text-xs text-gray-600 bg-white border border-gray-300 rounded cursor-pointer">Batal</button>
+            
+            <div class="flex justify-end gap-2 px-5 pb-4 bg-white">
+                <button type="button" onclick="closeModalHapus()" class="px-3 py-1.5 text-xs text-gray-600 bg-white border border-gray-300 rounded cursor-pointer font-semibold hover:bg-gray-100 transition shadow-3xs">
+                    Batal
+                </button>
                 <form id="form-hapus-target" method="POST" class="m-0 inline">
-                    @csrf @method('DELETE')
-                    <button type="submit" class="px-4 py-1.5 text-xs text-white bg-red-500 rounded hover:bg-red-600 font-bold border-0 cursor-pointer">Ya, Hapus</button>
+                    @csrf 
+                    @method('DELETE')
+                    <button type="submit" class="px-4 py-1.5 text-xs text-white bg-red-500 rounded hover:bg-red-600 font-bold border-0 cursor-pointer transition shadow-xs">
+                        Ya, Hapus
+                    </button>
                 </form>
             </div>
+
         </div>
     </div>
 
-    {{-- ── MODAL: Konfirmasi Kirim WA ── --}}
-    <div id="modal-konfirm-wa" class="fixed inset-0 bg-black/60 z-[60] flex items-center justify-center hidden backdrop-blur-xs">
-        <div class="bg-white rounded shadow-xl w-full max-w-sm overflow-hidden border border-gray-200">
-            <div class="bg-[#1ab394] px-4 py-3 text-white flex items-center gap-2">
+    {{-- ── MODAL: Konfirmasi Kirim WA (FIXED CARD CONTAINER) ── --}}
+    <div id="modal-konfirm-wa" class="fixed inset-0 bg-black/60 z-[80] flex items-center justify-center hidden backdrop-blur-xs p-4">
+        <div class="bg-white rounded shadow-2xl w-full max-w-sm overflow-hidden border border-gray-200 animate-fadeIn">
+            
+            <div class="bg-[#1ab394] px-4 py-3 text-white flex items-center gap-2 flex-shrink-0">
                 <i class="fa fa-whatsapp"></i>
                 <h4 class="font-bold text-xs uppercase m-0">Konfirmasi Tugas</h4>
             </div>
-            <div class="p-5 text-xs text-gray-600">
-                <p>Apakah Anda setuju menerbitkan tugas ini dan mengirim notifikasi WhatsApp ke Tim Lapangan?</p>
+            
+            <div class="p-5 text-xs text-gray-600 leading-relaxed bg-white">
+                <p class="m-0">Apakah Anda setuju menerbitkan tugas ini dan mengirim notifikasi WhatsApp ke Tim Lapangan?</p>
             </div>
-            <div class="flex justify-end gap-2 px-5 pb-4">
-                <button type="button" onclick="closeModalKonfirmWA()" class="px-3 py-1.5 text-xs text-gray-600 bg-white border border-gray-300 rounded cursor-pointer">Batal</button>
-                <button type="button" onclick="submitSupervisorForm()" class="px-4 py-1.5 text-xs text-white bg-[#1ab394] rounded hover:bg-[#18a689] font-bold border-0 cursor-pointer">Ya, Kirim</button>
+            
+            <div class="flex justify-end gap-2 px-5 pb-4 bg-white">
+                <button type="button" onclick="closeModalKonfirmWA()" class="px-3 py-1.5 text-xs text-gray-600 bg-white border border-gray-300 rounded cursor-pointer font-semibold hover:bg-gray-100 transition shadow-3xs">
+                    Batal
+                </button>
+                <button type="button" onclick="submitSupervisorForm()" class="px-4 py-1.5 text-xs text-white bg-[#1ab394] rounded hover:bg-[#18a689] font-bold border-0 cursor-pointer transition shadow-xs">
+                    Ya, Kirim
+                </button>
             </div>
+
         </div>
     </div>
 
@@ -421,8 +541,91 @@
         });
 
         // ══════════════════════════════════════════════════════
-        // MODAL CONFIGURATION
+        // HISTORI AJAX MODAL LOGIC
         // ══════════════════════════════════════════════════════
+        function openHistoriModal(taskId) {
+            var spekBox = document.getElementById('histori-spek-content');
+            var timelineBox = document.getElementById('histori-timeline');
+            
+            spekBox.innerHTML = '<div class="text-center py-2 text-gray-400 italic"><i class="fa fa-spinner fa-spin mr-1"></i> Memuat ringkasan spesifikasi...</div>';
+            timelineBox.innerHTML = '<div class="text-center py-2 text-gray-400 italic"><i class="fa fa-spinner fa-spin mr-1"></i> Memuat log histori...</div>';
+            
+            document.body.style.overflow = 'hidden';
+            document.getElementById('histori-modal').classList.remove('hidden');
+
+            fetch('/api/task-history/' + taskId)
+                .then(function(res) { return res.json(); })
+                .then(function(data) {
+                    if (data.aset) {
+                        spekBox.innerHTML = `
+                            <div class="grid grid-cols-2 gap-2 font-medium text-[11px]">
+                                <div><span class="text-gray-400">Kategori Alat:</span> ${data.aset.jenis_alat || '—'}</div>
+                                <div><span class="text-gray-400">No SAP:</span> ${data.aset.no_sap || '—'}</div>
+                                <div><span class="text-gray-400">No Aset:</span> ${data.aset.no_aset || '—'}</div>
+                                <div><span class="text-gray-400">Kode RFID/QR:</span> <span class="font-mono text-[10px] bg-white border border-gray-200 px-1 rounded">${data.aset.rfid_code || '—'}</span></div>
+                            </div>
+                        `;
+                    } else {
+                        spekBox.innerHTML = '<div class="text-gray-400 italic py-1 text-center">Barang belum di-input / diproses oleh tim lapangan.</div>';
+                    }
+
+                    if (data.logs && data.logs.length > 0) {
+                        timelineBox.innerHTML = data.logs.map(function(log) {
+                            return `
+                                <li class="relative">
+                                    <span class="absolute -left-[21px] top-1 bg-blue-500 w-2 h-2 rounded-full ring-4 ring-white"></span>
+                                    <div class="flex justify-between items-center text-[11px]">
+                                        <span class="font-bold text-gray-700 uppercase">${log.status_activity}</span>
+                                        <span class="text-gray-400 font-mono text-[10px]">${log.formatted_time}</span>
+                                    </div>
+                                    <p class="m-0 text-gray-500 mt-0.5 text-[11px] italic">Oleh: ${log.actor_name} ${log.notes ? ' — "' + log.notes + '"' : ''}</p>
+                                </li>
+                            `;
+                        }).join('');
+                    } else {
+                        timelineBox.innerHTML = '<div class="text-gray-400 italic text-center py-2">Belum ada rekaman log perjalanan tugas.</div>';
+                    }
+                })
+                .catch(function() {
+                    spekBox.innerHTML = '<div class="text-red-500 text-center text-[11px]">Gagal memuat data spesifikasi.</div>';
+                    timelineBox.innerHTML = '<div class="text-red-500 text-center text-[11px]">Gagal memuat histori.</div>';
+                });
+        }
+
+        function closeHistoriModal() {
+            document.getElementById('histori-modal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        // ══════════════════════════════════════════════════════
+        // MODAL ALUR WORKFLOW CONFIGURATION
+        // ══════════════════════════════════════════════════════
+        function triggerKonfirmWA() {
+            if (!document.getElementById('task-deskripsi').value.trim()) {
+                alert('Kolom Instruksi wajib diisi.');
+                return;
+            }
+            if (checkpointTags.length === 0) {
+                alert('Tambahkan minimal 1 checkpoint kerja.');
+                return;
+            }
+            
+            document.getElementById('assign-modal').classList.add('hidden');
+            document.getElementById('modal-konfirm-wa').classList.remove('hidden');
+        }
+
+        function closeModalKonfirmWA() { 
+            document.getElementById('modal-konfirm-wa').classList.add('hidden'); 
+            document.getElementById('assign-modal').classList.remove('hidden');
+        }
+
+        function submitSupervisorForm() {
+            document.getElementById('modal-konfirm-wa').classList.add('hidden');
+            document.getElementById('assign-modal').classList.add('hidden');
+            document.body.style.overflow = '';
+            document.getElementById('supervisor-task-form').submit();
+        }
+
         function openAssignModal() {
             document.getElementById('supervisor-task-form').action = "/aset/store";
             document.getElementById('method-field-placeholder').innerHTML = '';
@@ -433,6 +636,7 @@
             checkpointTags = [];
             renderCheckpointTags();
 
+            document.body.style.overflow = 'hidden';
             document.getElementById('assign-modal').classList.remove('hidden');
             setTimeout(function() {
                 document.getElementById('task-deskripsi').focus();
@@ -448,6 +652,7 @@
 
             checkpointTags = [];
             renderCheckpointTags();
+            document.body.style.overflow = 'hidden';
             document.getElementById('assign-modal').classList.remove('hidden');
 
             var container = document.getElementById('cp-tags-container');
@@ -469,31 +674,18 @@
         function closeAssignModal() {
             document.getElementById('assign-modal').classList.add('hidden');
             checkpointTags = [];
+            document.body.style.overflow = '';
         }
 
         function confirmHapus(taskId) {
             document.getElementById('form-hapus-target').action = '/aset/delete/' + taskId;
+            document.body.style.overflow = 'hidden';
             document.getElementById('modal-hapus').classList.remove('hidden');
         }
-        function closeModalHapus() { document.getElementById('modal-hapus').classList.add('hidden'); }
 
-        function triggerKonfirmWA() {
-            if (!document.getElementById('task-deskripsi').value.trim()) {
-                alert('Kolom Instruksi wajib diisi.');
-                return;
-            }
-            if (checkpointTags.length === 0) {
-                alert('Tambahkan minimal 1 checkpoint kerja.');
-                return;
-            }
-            document.getElementById('modal-konfirm-wa').classList.remove('hidden');
-        }
-        function closeModalKonfirmWA() { document.getElementById('modal-konfirm-wa').classList.add('hidden'); }
-
-        function submitSupervisorForm() {
-            closeModalKonfirmWA();
-            closeAssignModal();
-            document.getElementById('supervisor-task-form').submit();
+        function closeModalHapus() { 
+            document.getElementById('modal-hapus').classList.add('hidden'); 
+            document.body.style.overflow = '';
         }
 
         // ══════════════════════════════════════════════════════
@@ -501,7 +693,7 @@
         // ══════════════════════════════════════════════════════
         var kondisiLabel = {
             'baru': 'Baru', 'baik': 'Baik',
-            'rusak_ringan': 'Rusak Ringan', 'rusak_berat': 'Rusak Berat'
+            'rusak_ringan': 'Rusak Ringan', 'rusak_berat': 'Rumak Berat'
         };
 
         function openFotoModal(taskId) {
@@ -521,11 +713,16 @@
                     '</a>';
                 grid.appendChild(div);
             });
+            document.body.style.overflow = 'hidden';
             document.getElementById('foto-modal').classList.remove('hidden');
         }
-        function closeFotoModal() { document.getElementById('foto-modal').classList.add('hidden'); }
 
-        // ── THERMAL PRINTER CORE DIVISION (UPDATED FOR TECHNICAL SUPPORT) ──
+        function closeFotoModal() { 
+            document.getElementById('foto-modal').classList.add('hidden'); 
+            document.body.style.overflow = '';
+        }
+
+        // ── THERMAL PRINTER DIVISION ──
         function printQrLabel(qrCodeText, sapNumber, assetNumber) {
             var win = window.open('', '_blank', 'width=450,height=450');
             var url = 'https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=' + encodeURIComponent(qrCodeText);
@@ -550,12 +747,15 @@
             win.document.close();
         }
 
-        // Overlay backdrop auto close listener
-        ['modal-hapus','modal-konfirm-wa','assign-modal','foto-modal'].forEach(function(id) {
+        // Overlay backdrop auto-close handlers
+        ['modal-hapus','modal-konfirm-wa','assign-modal','foto-modal','histori-modal'].forEach(function(id) {
             var el = document.getElementById(id);
             if (el) {
                 el.addEventListener('click', function(e) {
-                    if (e.target === this) this.classList.add('hidden');
+                    if (e.target === this) {
+                        this.classList.add('hidden');
+                        document.body.style.overflow = '';
+                    }
                 });
             }
         });

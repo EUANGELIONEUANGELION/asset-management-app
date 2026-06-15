@@ -51,7 +51,7 @@
                     </div>
                 @endif
 
-                {{-- ── CHECKPOINT KERJA WAJIB ── --}}
+                {{-- ── CHECKPOINT KERJA WAJIB (BERSIH TOTAL DAN AMAN DARI PARSE ERROR BJIIR) ── --}}
                 <div class="bg-white border border-gray-200 rounded p-5 shadow-xs">
                     <h4 class="text-xs font-bold text-gray-500 uppercase mb-3 flex items-center gap-2 tracking-wide">
                         <i class="fa fa-list-ul text-blue-500"></i> Verifikasi Checkpoint Kerja Wajib <span class="text-red-500">*</span>
@@ -68,17 +68,9 @@
                             <p class="text-xs text-gray-400 italic bg-gray-50 p-3 rounded text-center">Tidak ada rincian checkpoint khusus dari supervisor.</p>
                         @endforelse
                     </div>
-
-                    <div class="mt-3 pt-3 border-t border-gray-100">
-                        <div class="text-[10px] font-bold text-gray-400 uppercase mb-2">Tambah Temuan Checkpoint Baru (Opsional):</div>
-                        <div id="wrapper-checkpoint-baru" class="space-y-2"></div>
-                        <button type="button" onclick="tambahCheckpointBaru()" class="mt-2 bg-gray-100 text-gray-600 border border-gray-300 px-3 py-1.5 text-xs rounded font-medium cursor-pointer hover:bg-gray-200 transition shadow-3xs">
-                            <i class="fa fa-plus mr-1 text-inspiniaPrimary"></i> Tambah Baris Catatan Checkpoint
-                        </button>
-                    </div>
                 </div>
 
-                {{-- ── DATA IDENTIFIKASI UTAMA ASET (AUTO-GET BACKEND REFILL) ── --}}
+                {{-- ── DATA IDENTIFIKASI UTAMA ASET ── --}}
                 <div class="bg-white border border-gray-200 rounded p-5 shadow-xs">
                     <h4 class="text-xs font-bold text-gray-500 uppercase mb-4 flex items-center gap-2 tracking-wide">
                         <i class="fa fa-tag text-green-500"></i> Atribut Logistik &amp; Identifikasi Utama
@@ -138,7 +130,7 @@
                     </div>
                 </div>
 
-                {{-- ── SMART FORM INPUT SPESIFIKASI DINAMIS ── --}}
+                {{-- ── SMART FORM INPUT SPESIFIKASI DINAMIS DROPDOWN OPTIMIZED ── --}}
                 <div id="smart-spec-container" class="bg-white border border-gray-200 rounded p-5 shadow-xs hidden transition-all duration-300">
                     <h4 id="smart-spec-title" class="text-xs font-bold text-blue-700 uppercase mb-4 flex items-center gap-2 tracking-wide"></h4>
                     <div id="smart-spec-fields" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
@@ -216,63 +208,59 @@
     </div>
 </div>
 
-{{-- ── CORE SMART JS FIELD CONTROLLER ENGINE ── --}}
+{{-- ── CORE SMART JS FIELD CONTROLLER ENGINE DROPDOWN OPTIMIZED ── --}}
 <script>
     const VALUES_REFRESH_DATABASE = {!! json_encode($oldAttributes) !!};
 
     const SCHEMA_FIELDS_DATABASE = {
         "Notebook": [
-            { label: "Tipe Processor", name: "spec_processor", type: "text", placeholder: "Contoh: Intel i5-1135G7" },
-            { label: "Kapasitas RAM", name: "spec_ram", type: "text", placeholder: "Contoh: 16 GB DDR4" },
-            { label: "Kapasitas Penyimpanan / SSD", name: "spec_storage", type: "text", placeholder: "Contoh: 512 GB NVMe" },
-            { label: "Model Kartu Grafis / VGA", name: "spec_vga", type: "text", placeholder: "Contoh: Intel Iris Xe Graphics" },
-            { label: "Ukuran Layar", name: "spec_ukuran_layar", type: "text", placeholder: "Contoh: 14 Inch" },
-            { label: "Sistem Operasi", name: "spec_sistem_operasi", type: "text", placeholder: "Contoh: Windows 11 Pro" },
-            { label: "Kapasitas Baterai", name: "spec_baterai", type: "text", placeholder: "Contoh: 3 Cell 42Wh" },
-            { label: "Serial Number Pabrik", name: "serial_number", type: "text", placeholder: "Ketik S/N Manufaktur" }
+            { label: "Tipe Processor", name: "spec_processor", options: ["Intel Core i3", "Intel Core i5", "Intel Core i7", "AMD Ryzen 3", "AMD Ryzen 5", "AMD Ryzen 7"] },
+            { label: "Kapasitas RAM", name: "spec_ram", options: ["4 GB DDR4", "8 GB DDR4", "16 GB DDR4", "32 GB DDR4", "8 GB DDR5", "16 GB DDR5"] },
+            { label: "Kapasitas Penyimpanan / SSD", name: "spec_storage", options: ["256 GB NVMe SSD", "512 GB NVMe SSD", "1 TB NVMe SSD"] },
+            { label: "Model Kartu Grafis / VGA", name: "spec_vga", options: ["Intel UHD Graphics", "Intel Iris Xe Graphics", "AMD Radeon Graphics", "NVIDIA GTX 1650", "NVIDIA RTX 3050"] },
+            { label: "Ukuran Layar", name: "spec_ukuran_layar", options: ["13.3 Inch", "14.0 Inch", "15.6 Inch"] },
+            { label: "Sistem Operasi", name: "spec_sistem_operasi", options: ["Windows 10 Pro", "Windows 11 Pro", "Linux Ubuntu"] },
+            { label: "Serial Number Pabrik", name: "serial_number", type: "text", placeholder: "Ketik S/N Manufaktur Pabrik..." }
         ],
         "Komputer": [
-            { label: "Tipe Processor Desktop", name: "spec_processor", type: "text", placeholder: "Contoh: Core i7-12700" },
-            { label: "Kapasitas RAM Desktop", name: "spec_ram", type: "text", placeholder: "Contoh: 32 GB" },
-            { label: "Kapasitas Penyimpanan / HDD/SSD", name: "spec_storage", type: "text", placeholder: "Contoh: 1 TB SSD + 2 TB HDD" },
-            { label: "Model VGA Dedicated", name: "spec_vga", type: "text", placeholder: "Contoh: NVIDIA RTX 3060" },
-            { label: "Kapasitas Power Supply (PSU)", name: "spec_psu", type: "text", placeholder: "Contoh: 550W 80 Plus Gold" },
-            { label: "Sistem Operasi Installed", name: "spec_sistem_operasi", type: "text", placeholder: "Contoh: Windows 10 Pro" },
-            { label: "Serial Number Unit", name: "serial_number", type: "text", placeholder: "S/N Casing / Motherboard" }
+            { label: "Tipe Processor Desktop", name: "spec_processor", options: ["Intel Core i5", "Intel Core i7", "Intel Core i9", "AMD Ryzen 5", "AMD Ryzen 7"] },
+            { label: "Kapasitas RAM Desktop", name: "spec_ram", options: ["8 GB", "16 GB", "32 GB", "64 GB"] },
+            { label: "Kapasitas Penyimpanan / HDD/SSD", name: "spec_storage", options: ["512 GB SSD", "1 TB SSD", "512 GB SSD + 1 TB HDD", "1 TB SSD + 2 TB HDD"] },
+            { label: "Model VGA Dedicated", name: "spec_vga", options: ["Integrated Graphics", "NVIDIA GTX 1660", "NVIDIA RTX 3060", "NVIDIA RTX 4060", "AMD Radeon RX 6600"] },
+            { label: "Kapasitas Power Supply (PSU)", name: "spec_psu", options: ["400W Standard", "500W 80 Plus", "550W 80 Plus Gold", "650W 80 Plus Gold", "750W 80 Plus Gold"] },
+            { label: "Sistem Operasi Installed", name: "spec_sistem_operasi", options: ["Windows 10 Pro", "Windows 11 Pro", "Linux Enterprise"] },
+            { label: "Serial Number Unit", name: "serial_number", type: "text", placeholder: "S/N Casing / Motherboard..." }
         ],
         "Mikrotik": [
-            { label: "Serial Number Perangkat", name: "serial_number", type: "text", placeholder: "Ketik S/N Mikrotik" },
-            { label: "IP Address Perangkat", name: "ip_address", type: "text", placeholder: "Contoh: 192.168.88.1" },
-            { label: "Mac Address Port Utama", name: "mac_address", type: "text", placeholder: "Contoh: AA:BB:CC:DD:EE:FF" },
-            { label: "Jumlah Port LAN (Ethernet)", name: "jumlah_port_lan", type: "number", placeholder: "Contoh: 5, 8, 24" },
-            { label: "Jumlah Port SFP / SFP+", name: "jumlah_port_sfp", type: "number", placeholder: "Contoh: 2" },
-            { label: "Versi RouterOS Default", name: "versi_routeros", type: "text", placeholder: "Contoh: RouterOS v7.12" }
+            { label: "IP Address Perangkat", name: "ip_address", options: ["192.168.1.1", "192.168.88.1", "10.10.10.1", "Dynamic DHCP"] },
+            { label: "Jumlah Port LAN (Ethernet)", name: "jumlah_port_lan", options: ["5 Port", "8 Port", "10 Port", "24 Port", "48 Port"] },
+            { label: "Jumlah Port SFP / SFP+", name: "jumlah_port_sfp", options: ["None", "1 Port", "2 Port", "4 Port"] },
+            { label: "Versi RouterOS Default", name: "versi_routeros", options: ["RouterOS v6.x Stable", "RouterOS v7.x Stable", "RouterOS v7.12", "RouterOS v7.15"] },
+            { label: "Serial Number Perangkat", name: "serial_number", type: "text", placeholder: "Ketik S/N Kode Board Mikrotik..." },
+            { label: "Mac Address Port Utama", name: "mac_address", type: "text", placeholder: "Contoh Mac: AA:BB:CC:DD:EE:FF" }
         ],
         "Monitor": [
-            { label: "Ukuran Layar Monitor", name: "spec_ukuran_layar", type: "text", placeholder: "Contoh: 24 Inch" },
-            { label: "Resolusi Layar Maksimal", name: "spec_resolusi", type: "text", placeholder: "Contoh: 1920x1080 Full HD" },
-            { label: "Refresh Rate Layar", name: "spec_refresh_rate", type: "text", placeholder: "Contoh: 75 Hz / 144 Hz" },
-            { label: "Jenis Panel Layar", name: "spec_jenis_panel", type: "text", placeholder: "Contoh: IPS, VA, TN" },
-            { label: "Warna Unit Perangkat", name: "spec_warna", type: "text", placeholder: "Contoh: Hitam" },
-            { label: "Ketersediaan Port Input", name: "spec_port", type: "text", placeholder: "Contoh: 1x HDMI, 1x DisplayPort" },
-            { label: "Serial Number Monitor", name: "serial_number", type: "text", placeholder: "S/N di belakang panel display" }
+            { label: "Ukuran Layar Monitor", name: "spec_ukuran_layar", options: ["19.5 Inch", "21.5 Inch", "23.8 Inch", "27.0 Inch", "32.0 Inch"] },
+            { label: "Resolusi Layar Maksimal", name: "spec_resolusi", options: ["1366x768 HD", "1920x1080 Full HD", "2560x1440 2K", "3840x2160 4K UktraHD"] },
+            { label: "Refresh Rate Layar", name: "spec_refresh_rate", options: ["60 Hz", "75 Hz", "100 Hz", "144 Hz", "165 Hz"] },
+            { label: "Jenis Panel Layar", name: "spec_jenis_panel", options: ["IPS Panel", "VA Panel", "TN Panel", "OLED"] },
+            { label: "Ketersediaan Port Input", name: "spec_port", options: ["1x VGA + 1x HDMI", "1x HDMI + 1x DisplayPort", "2x HDMI + 1x DisplayPort", "Type-C Display Only"] },
+            { label: "Serial Number Monitor", name: "serial_number", type: "text", placeholder: "S/N stiker belakang panel display..." }
         ],
         "Printer": [
-            { label: "Jenis Printer", name: "jenis_printer", type: "text", placeholder: "Contoh: Inkjet, Laserjet, Dot Matrix" },
-            { label: "Warna Cetak Output", name: "warna_monokrom", type: "text", placeholder: "Warna atau Monokrom" },
-            { label: "Metode Cetak Label", name: "metode_cetak", type: "text", placeholder: "Thermal / Ink Tank" },
-            { label: "Resolusi Maksimal Cetak", name: "resolusi_cetak", type: "text", placeholder: "Contoh: 1200 x 1200 dpi" },
-            { label: "Konektivitas Interface", name: "konektivitas", type: "text", placeholder: "Contoh: USB, Wi-Fi, Ethernet" },
-            { label: "IP Address Printer Network", name: "ip_address", type: "text", placeholder: "Contoh: 192.168.1.250 (Opsional)" },
-            { label: "Serial Number Mesin Printer", name: "serial_number", type: "text", placeholder: "S/N Frame Printer" }
+            { label: "Jenis Printer", name: "jenis_printer", options: ["Ink Tank System", "LaserJet Monokrom", "LaserJet Color", "Dot Matrix Office", "Thermal Label Sticker"] },
+            { label: "Warna Cetak Output", name: "warna_monokrom", options: ["Cetak Warna (Color)", "Monokrom (Hitam Putih Sahaja)"] },
+            { label: "Konektivitas Interface", name: "konektivitas", options: ["USB Only", "USB + Wi-Fi Wireless", "USB + LAN Network", "Full Interface (USB+LAN+Wi-Fi)"] },
+            { label: "IP Address Printer Network", name: "ip_address", type: "text", placeholder: "Ketik IP Printer Statis (Kosongkan jika USB)" },
+            { label: "Serial Number Mesin Printer", name: "serial_number", type: "text", placeholder: "S/N barcode mesin printer..." }
         ],
         "Switch Hub": [
-            { label: "Jumlah Port Switch", name: "jumlah_port", type: "number", placeholder: "Contoh: 16, 24, 48" },
-            { label: "Kecepatan Transfer Port", name: "kecepatan_port", type: "text", placeholder: "Contoh: 10/100/1000 Mbps" },
-            { label: "Jenis Management Switch", name: "managed_unmanaged", type: "text", placeholder: "Managed / Unmanaged" },
-            { label: "Dukungan Fitur PoE", name: "poe", type: "text", placeholder: "PoE Aktif / Non-PoE" },
-            { label: "IP Address Switch Hub", name: "ip_address", type: "text", placeholder: "Ketik IP Manajemen (jika Managed)" },
-            { label: "Serial Number Switch Hub", name: "serial_number", type: "text", placeholder: "S/N Rackmount" }
+            { label: "Jumlah Port Switch", name: "jumlah_port", options: ["8 Port", "16 Port", "24 Port", "48 Port"] },
+            { label: "Kecepatan Transfer Port", name: "kecepatan_port", options: ["10/100 Mbps Fast", "10/100/1000 Mbps Gigabit", "10 Gbps SFP Uplink"] },
+            { label: "Jenis Management Switch", name: "managed_unmanaged", options: ["Unmanaged (Plug and Play)", "Smart Managed L2", "Fully Managed L3"] },
+            { label: "Dukungan Fitur PoE", name: "poe", options: ["Non-PoE Standard", "PoE Aktif (802.3af/at)", "PoE+ High Power"] },
+            { label: "IP Address Switch Hub", name: "ip_address", type: "text", placeholder: "IP manajemen switch (Kosongkan jika Unmanaged)" },
+            { label: "Serial Number Switch Hub", name: "serial_number", type: "text", placeholder: "S/N stiker rackmount unit..." }
         ]
     };
 
@@ -289,20 +277,63 @@
             return;
         }
 
-        title.innerHTML = `<i class="fa fa-laptop"></i> Spesifikasi Khusus Kategori: ${jenisTerpilih}`;
+        title.innerHTML = `<i class="fa fa-desktop"></i> Spesifikasi Terpilih Kategori: ${jenisTerpilih}`;
         container.classList.remove('hidden');
 
         SCHEMA_FIELDS_DATABASE[jenisTerpilih].forEach(field => {
             const valueLama = VALUES_REFRESH_DATABASE[field.name] ? VALUES_REFRESH_DATABASE[field.name] : "";
 
             const blockDiv = document.createElement('div');
-            blockDiv.className = "flex flex-col";
-            blockDiv.innerHTML = `
-                <label class="font-semibold text-gray-600 text-xs mb-1">${field.label} <span class="text-red-500">*</span></label>
-                <input type="${field.type || 'text'}" name="${field.name}" value="${valueLama}" required placeholder="${field.placeholder}" class="w-full border border-gray-300 rounded px-3 py-1.5 text-xs focus:outline-none focus:border-inspiniaPrimary">
-            `;
+            blockDiv.className = "flex flex-col space-y-1.5";
+
+            if (field.options) {
+                let optionsHtml = `<option value="">-- Pilih ${field.label} --</option>`;
+                let isCustomValue = valueLama !== "" && !field.options.includes(valueLama);
+
+                field.options.forEach(opt => {
+                    const selected = (valueLama === opt) ? 'selected' : '';
+                    optionsHtml += `<option value="${opt}" ${selected}>${opt}</option>`;
+                });
+                
+                // Tambahkan jangkar pilihan tulis kustom bjiir
+                const customSelected = isCustomValue ? 'selected' : '';
+                optionsHtml += `<option value="CUSTOM_OPTION_TRIGGER" ${customSelected}>[Tulis Custom...]</option>`;
+
+                blockDiv.innerHTML = `
+                    <label class="font-semibold text-gray-600 text-xs mb-1">${field.label} <span class="text-red-500">*</span></label>
+                    <select id="select-${field.name}" onchange="toggleCustomInputField(this, '${field.name}')" required class="w-full bg-white border border-gray-300 rounded px-3 py-1.5 text-xs text-gray-700 focus:outline-none focus:border-inspiniaPrimary font-medium cursor-pointer">
+                        ${optionsHtml}
+                    </select>
+                    <input type="text" id="custom-input-${field.name}" name="${field.name}" value="${isCustomValue ? valueLama : ''}" placeholder="Ketik manual ${field.label} baru..." class="w-full border border-teal-400 bg-teal-50/10 rounded px-3 py-1.5 text-xs focus:outline-none ${isCustomValue ? '' : 'hidden'}" ${isCustomValue ? 'required' : ''}>
+                `;
+            } else {
+                blockDiv.innerHTML = `
+                    <label class="font-semibold text-gray-600 text-xs mb-1">${field.label} <span class="text-red-500">*</span></label>
+                    <input type="${field.type || 'text'}" name="${field.name}" value="${valueLama}" required placeholder="${field.placeholder}" class="w-full border border-gray-300 rounded px-3 py-1.5 text-xs focus:outline-none focus:border-inspiniaPrimary">
+                `;
+            }
             fieldsWrapper.appendChild(blockDiv);
         });
+    }
+
+    // INTERAKTIF TOGGLE CONTROLLER: Sembunyikan select name, alihkan name murni ke input text kustom
+    function toggleCustomInputField(selectEl, fieldName) {
+        const customInp = document.getElementById(`custom-input-${fieldName}`);
+        if (!customInp) return;
+
+        if (selectEl.value === "CUSTOM_OPTION_TRIGGER") {
+            customInp.classList.remove('hidden');
+            customInp.setAttribute('required', 'required');
+            customInp.focus();
+            // Putus name select agar data string yang dikirim murni berasal dari input custom text
+            selectEl.removeAttribute('name');
+        } else {
+            customInp.classList.add('hidden');
+            customInp.removeAttribute('required');
+            customInp.value = "";
+            // Kembalikan name murni ke select dropdown bawaan
+            selectEl.setAttribute('name', fieldName);
+        }
     }
 
     window.addEventListener('DOMContentLoaded', () => {
@@ -320,18 +351,6 @@
             label.classList.remove('line-through', 'text-gray-400', 'font-normal');
             label.classList.add('text-gray-700', 'font-semibold');
         }
-    }
-
-    function tambahCheckpointBaru() {
-        var wrapper = document.getElementById('wrapper-checkpoint-baru');
-        var div = document.createElement('div');
-        div.className = 'flex items-center gap-2 checkpoint-row-baru mt-1.5';
-        div.innerHTML = `
-            <input type="checkbox" name="new_checked_points[]" value="1" checked class="w-4 h-4 accent-green-500 cursor-pointer flex-shrink-0">
-            <input type="text" name="new_checkpoints[]" required placeholder="Tulis rincian tugas tambahan wajib..." class="flex-1 border border-gray-300 rounded px-2.5 py-1.5 text-xs focus:outline-none focus:border-inspiniaPrimary text-gray-700 font-semibold bg-white shadow-3xs">
-            <button type="button" onclick="this.closest('.checkpoint-row-baru').remove()" class="bg-red-500 text-white px-2.5 py-1.5 text-xs rounded border-0 cursor-pointer hover:bg-red-600 flex-shrink-0 transition"><i class="fa fa-minus"></i></button>
-        `;
-        wrapper.appendChild(div);
     }
 
     var selectedFiles = [];

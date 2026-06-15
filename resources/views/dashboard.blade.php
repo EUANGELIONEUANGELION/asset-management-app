@@ -22,7 +22,7 @@
 
             <div class="space-y-4">
                 <p class="leading-relaxed text-gray-600">
-                    Sistem Otentikasi Terpusat untuk aplikasi **Asset Management** berbasis template **INSPINIA** berhasil diintegrasikan secara penuh menggunakan pangkalan data lokal Anda.
+                    Sistem Otentikasi Terpusat untuk aplikasi **Asset Management** berhasil diintegrasikan secara penuh menggunakan pangkalan data lokal Anda.
                 </p>
                 
                 <div class="bg-gray-50 border border-gray-200 p-4 rounded text-xs font-mono text-gray-600 space-y-1 shadow-inner">
