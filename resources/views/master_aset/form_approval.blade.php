@@ -16,7 +16,7 @@
         </a>
     </div>
 
-    {{-- ── SCROLLABLE CONTAINER AREA (HANYA AREA PENINJAUAN INI YANG BISA DI-SCROLL) ── --}}
+    {{-- ── SCROLLABLE CONTAINER AREA ── --}}
     <div class="flex-1 overflow-y-auto p-6">
         <div class="max-w-4xl mx-auto space-y-5">
 
@@ -86,128 +86,177 @@
                 </div>
             @endif
 
-            {{-- ── PROGRESS & EVALUASI LIST CHECKPOINT TUGAS (FIXED TEXT MERAH AMAN) ── --}}
-            <div class="bg-white border border-gray-200 rounded p-5 shadow-xs">
-                <h4 class="text-xs font-bold text-gray-400 uppercase mb-3 flex items-center gap-2 tracking-wide">
-                    <i class="fa fa-list-ul text-blue-400"></i> Evaluasi Checkpoint Hasil Kerja Tim
-                </h4>
-                @php
-                    $totalCp  = $checkpoints->count();
-                    $tuntasCp = $checkpoints->where('is_checked', true)->count();
-                    $persenCp = $totalCp > 0 ? round(($tuntasCp / $totalCp) * 100) : 0;
-                @endphp
+            {{-- FORM UTAMA UNTUK MENGIRIM CENTANG ATASAN & KEPUTUSAN RE-ASSIGNMENT BJIIR --}}
+            <form action="/aset/verify/{{ $assignment->id }}" method="POST" class="space-y-5 m-0">
+                @csrf
 
-                {{-- Penayangan Progress Bar --}}
-                <div class="mb-4 bg-gray-50 p-3 rounded border border-gray-100">
-                    <div class="flex justify-between text-[10px] text-gray-500 mb-1 font-medium">
-                        <span>Penyelesaian Target Checkpoint Lapangan</span>
-                        <span class="font-bold {{ $persenCp === 100 ? 'text-green-600' : 'text-orange-500' }}">
-                            {{ $tuntasCp }} dari {{ $totalCp }} Selesai ({{ $persenCp }}%)
-                        </span>
-                    </div>
-                    <div class="w-full bg-gray-200 rounded-full h-1.5">
-                        <div class="h-1.5 rounded-full transition-all duration-500 {{ $persenCp === 100 ? 'bg-green-600' : 'bg-orange-400' }}" style="width: {{ $persenCp }}%"></div>
-                    </div>
-                </div>
-
-                {{-- List Rows Item Kontrol Checkpoint --}}
-                <div class="bg-gray-50 p-4 rounded border border-gray-100 space-y-2 max-h-60 overflow-y-auto">
-                    @forelse($checkpoints as $cp)
-                        <div class="text-xs flex items-center justify-between gap-2 p-1.5 rounded {{ $cp->is_checked ? 'text-green-600' : 'text-red-500 bg-red-50/40' }}">
-                            <div class="flex items-center gap-2 min-w-0">
-                                <i class="fa {{ $cp->is_checked ? 'fa-check-circle text-green-500' : 'fa-times-circle text-red-500' }} flex-shrink-0"></i>
-                                <span class="{{ $cp->is_checked ? 'line-through text-green-500' : 'font-medium' }} truncate">{{ $cp->nama_poin }}</span>
-                            </div>
-                            <strong class="text-[10px] uppercase tracking-wide flex-shrink-0 ml-auto">
-                                {{ $cp->is_checked ? 'TUNTAS' : 'BELUM' }}
-                            </strong>
-                        </div>
-                    @empty
-                        <p class="text-xs text-gray-400 italic m-0">Tidak ada rincian checkpoint khusus dari supervisor.</p>
-                    @endforelse
-                </div>
-            </div>
-
-            {{-- ── PENINJAUAN FOTO BUKTI DOKUMENTASI FISIK LAPANGAN ── --}}
-            @if(isset($fotos) && $fotos->count() > 0)
+                {{-- ── PROGRESS & EVALUASI LIST CHECKPOINT TUGAS (DUAL CHECKLIST INTERAKTIF) ── --}}
                 <div class="bg-white border border-gray-200 rounded p-5 shadow-xs">
                     <h4 class="text-xs font-bold text-gray-400 uppercase mb-3 flex items-center gap-2 tracking-wide">
-                        <i class="fa fa-camera text-amber-400"></i> Foto Kondisi Fisik Lampiran Berkas
-                        <span class="bg-amber-100 text-amber-700 text-[10px] px-2 py-0.5 rounded font-bold">{{ $fotos->count() }} file</span>
+                        <i class="fa fa-list-ul text-blue-400"></i> Evaluasi Checkpoint Hasil Kerja Tim &amp; Centang Ulang Atasan
                     </h4>
-                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 bg-gray-50/50 p-3 rounded border border-gray-100">
-                        @foreach($fotos as $foto)
-                            <a href="{{ asset('storage/' . $foto->url_foto) }}" target="_blank" class="block group relative rounded overflow-hidden shadow-3xs border border-gray-200 bg-white">
-                                <img src="{{ asset('storage/' . $foto->url_foto) }}" class="w-full h-28 object-cover group-hover:scale-105 transition duration-300 cursor-zoom-in">
-                                <div class="absolute bottom-0 inset-x-0 bg-black/60 text-white text-[9px] py-1 text-center font-bold tracking-wide uppercase">
-                                    {{ $foto->kondisi }}
-                                </div>
-                            </a>
-                        @endforeach
-                    </div>
-                    
-                    @php $fotoInfo = $fotos->first(); @endphp
-                    @if($fotoInfo && $fotoInfo->keterangan)
-                        <div class="mt-3 text-xs text-gray-600 bg-amber-50/50 rounded p-3 border border-amber-200/60 leading-relaxed">
-                            <span class="font-bold text-amber-800"><i class="fa fa-commenting"></i> Catatan Fisik Tambahan Tim:</span> "{{ $fotoInfo->keterangan }}"
+                    @php
+                        $totalCp  = $checkpoints->count();
+                        $tuntasCp = $checkpoints->where('is_checked_tim', true)->count();
+                        $persenCp = $totalCp > 0 ? round(($tuntasCp / $totalCp) * 100) : 0;
+                    @endphp
+
+                    {{-- Penayangan Progress Bar --}}
+                    <div class="mb-4 bg-gray-50 p-3 rounded border border-gray-100">
+                        <div class="flex justify-between text-[10px] text-gray-500 mb-1 font-medium">
+                            <span>Penyelesaian Target Checkpoint Lapangan</span>
+                            <span class="font-bold {{ $persenCp === 100 ? 'text-green-600' : 'text-orange-500' }}">
+                                {{ $tuntasCp }} dari {{ $totalCp }} Selesai ({{ $persenCp }}%)
+                            </span>
                         </div>
-                    @endif
-                </div>
-            @endif
-
-            {{-- ── FORM KEPUTUSAN FINAL PERSETUJUAN SUPERVISOR ── --}}
-            <div class="bg-white border border-gray-200 rounded p-5 shadow-xs">
-                <h4 class="text-xs font-bold text-gray-400 uppercase mb-4 flex items-center gap-2 tracking-wide">
-                    <i class="fa fa-gavel text-orange-400"></i> Tindakan Pengesahan Keputusan
-                </h4>
-
-                <form action="/aset/verify/{{ $assignment->id }}" method="POST" class="space-y-4 m-0">
-                    @csrf
-                    <div>
-                        <label class="font-bold text-gray-600 text-xs uppercase block mb-1">Tentukan Keputusan Final <span class="text-red-500">*</span></label>
-                        <select name="status_keputusan" required id="select-keputusan" onchange="toggleCatatanWajib(this.value)" class="w-full bg-white border border-gray-300 rounded px-3 py-2 text-xs focus:outline-none focus:border-orange-400 font-semibold cursor-pointer">
-                            <option value="acc"> SETUJUI — Status READY, sah masuk inventaris Technical Support</option>
-                            <option value="tolak"> TOLAK / REVISI — Kembalikan draf ke form pengisian tim lapangan</option>
-                        </select>
+                        <div class="w-full bg-gray-200 rounded-full h-1.5">
+                            <div class="h-1.5 rounded-full transition-all duration-500 {{ $persenCp === 100 ? 'bg-green-600' : 'bg-orange-400' }}" style="width: {{ $persenCp }}%"></div>
+                        </div>
                     </div>
 
-                    <div>
+                    {{-- List Rows Item Kontrol Checkpoint Silang Dua Arah bjiir --}}
+                    <div class="border border-gray-200 rounded overflow-hidden">
+                        <table class="w-full text-left text-xs border-collapse">
+                            <thead>
+                                <tr class="bg-gray-50 border-b border-gray-200 text-gray-600 font-semibold uppercase tracking-wider">
+                                    <th class="p-3">Nama Poin Tugas</th>
+                                    <th class="p-3 text-center" style="width: 130px;">Inputan Tim</th>
+                                    <th class="p-3 text-center bg-blue-50/50 text-blue-700" style="width: 160px;">Centang Ulang SV <span class="text-red-500">*</span></th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-100 bg-white font-medium text-gray-700">
+                                @forelse($checkpoints as $cp)
+                                <tr class="hover:bg-gray-50/50">
+                                    <td class="p-3 font-semibold text-gray-600">{{ $cp->nama_poin }}</td>
+                                    
+                                    {{-- Kolom Kiri: Indikator Hasil Kerja Tim Lapangan --}}
+                                    <td class="p-3 text-center">
+                                        @if($cp->is_checked_tim)
+                                            <span class="bg-green-50 text-green-600 border border-green-200 px-2.5 py-0.5 rounded-full font-bold text-[10px] uppercase inline-flex items-center gap-1">
+                                                <i class="fa fa-check"></i> Selesai
+                                            </span>
+                                        @else
+                                            <span class="bg-red-50 text-red-500 border border-red-200 px-2.5 py-0.5 rounded-full font-bold text-[10px] uppercase inline-flex items-center gap-1">
+                                                <i class="fa fa-times"></i> Belum
+                                            </span>
+                                        @endif
+                                    </td>
+
+                                    {{-- Kolom Kanan: Kotak Centang Atasan Untuk Validasi Ulang bjiir --}}
+                                    <td class="p-3 text-center bg-blue-50/20">
+                                        <label class="inline-flex items-center gap-2 cursor-pointer select-none">
+                                            <input type="checkbox" 
+                                                   name="svp_checkpoints[]" 
+                                                   value="{{ $cp->id }}" 
+                                                   class="form-checkbox h-4 w-4 text-blue-600 rounded cursor-pointer focus:ring-0 focus:ring-offset-0 border-gray-300"
+                                                   {{ $cp->is_checked_svp ? 'checked' : '' }}>
+                                            <span class="text-[11px] font-bold text-gray-500">Valid</span>
+                                        </label>
+                                    </td>
+                                </tr>
+                                @empty
+                                <tr>
+                                    <td colspan="3" class="p-4 text-center text-gray-400 italic">Tidak ada rincian checkpoint khusus.</td>
+                                </tr>
+                                @endforelse
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                {{-- ── PENINJAUAN FOTO BUKTI DOKUMENTASI FISIK LAPANGAN ── --}}
+                @if(isset($fotos) && $fotos->count() > 0)
+                    <div class="bg-white border border-gray-200 rounded p-5 shadow-xs">
+                        <h4 class="text-xs font-bold text-gray-400 uppercase mb-3 flex items-center gap-2 tracking-wide">
+                            <i class="fa fa-camera text-amber-400"></i> Foto Kondisi Fisik Lampiran Berkas
+                            <span class="bg-amber-100 text-amber-700 text-[10px] px-2 py-0.5 rounded font-bold">{{ $fotos->count() }} file</span>
+                        </h4>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 bg-gray-50/50 p-3 rounded border border-gray-100">
+                            @foreach($fotos as $foto)
+                                <a href="{{ asset('storage/' . $foto->url_foto) }}" target="_blank" class="block group relative rounded overflow-hidden shadow-3xs border border-gray-200 bg-white">
+                                    <img src="{{ asset('storage/' . $foto->url_foto) }}" class="w-full h-28 object-cover group-hover:scale-105 transition duration-300 cursor-zoom-in">
+                                    <div class="absolute bottom-0 inset-x-0 bg-black/60 text-white text-[9px] py-1 text-center font-bold tracking-wide uppercase">
+                                        {{ $foto->kondisi }}
+                                    </div>
+                                </a>
+                            @endforeach
+                        </div>
+                        
+                        @php $fotoInfo = $fotos->first(); @endphp
+                        @if($fotoInfo && $fotoInfo->keterangan)
+                            <div class="mt-3 text-xs text-gray-600 bg-amber-50/50 rounded p-3 border border-amber-200/60 leading-relaxed">
+                                <span class="font-bold text-amber-800"><i class="fa fa-commenting"></i> Catatan Fisik Tambahan Tim:</span> "{{ $fotoInfo->keterangan }}"
+                            </div>
+                        @endif
+                    </div>
+                @endif
+
+                {{-- ── FORM KEPUTUSAN FINAL PERSETUJUAN SUPERVISOR & RE-ASSIGNMENT AREA ── --}}
+                <div class="bg-white border border-gray-200 rounded p-5 shadow-xs grid grid-cols-1 md:grid-cols-3 gap-5">
+                    
+                    <div class="md:col-span-2 space-y-3">
                         <label class="font-bold text-gray-600 text-xs uppercase block mb-1">
                             Catatan Koreksi Evaluasi 
                             <span id="label-wajib" class="text-red-500 font-bold hidden">(Wajib diisi untuk draf tolak revisi)</span>
                         </label>
-                        <textarea name="catatan" id="textarea-catatan" rows="3" placeholder="Tulis instruksi tambahan pasca-acc atau alasan detail penolakan..." class="w-full border border-gray-300 rounded px-3 py-2 text-xs focus:outline-none focus:border-orange-400 resize-none"></textarea>
+                        <textarea name="catatan" id="textarea-catatan" rows="4" placeholder="Tulis instruksi tambahan pasca-acc atau alasan detail penolakan..." class="w-full border border-gray-300 rounded px-3 py-2 text-xs focus:outline-none focus:border-orange-400 resize-none"></textarea>
                     </div>
 
-                    <div class="flex gap-3 pt-2 border-t border-gray-50">
-                        <button type="submit" class="bg-orange-500 hover:bg-orange-600 text-white px-6 py-2 rounded text-xs font-bold cursor-pointer border-0 shadow-sm transition">
-                            <i class="fa fa-gavel mr-1"></i> Simpan Keputusan Final
-                        </button>
-                        <a href="{{ route('master_aset.index') }}" class="px-4 py-2 text-xs text-gray-600 bg-white border border-gray-300 rounded no-underline hover:bg-gray-50 transition flex items-center justify-center">
-                            Batal
-                        </a>
+                    <div class="bg-gray-50 border border-gray-200 p-4 rounded space-y-3 flex flex-col justify-between">
+                        <div>
+                            <label class="font-bold text-gray-600 text-xs uppercase block mb-1">Tentukan Keputusan Final <span class="text-red-500">*</span></label>
+                            <select name="status_keputusan" required id="select-keputusan" onchange="toggleDecisionEngine(this.value)" class="w-full bg-white border border-gray-300 rounded px-3 py-2 text-xs focus:outline-none focus:border-orange-400 font-semibold cursor-pointer">
+                                <option value="acc"> SETUJUI — Status READY, sah masuk inventaris</option>
+                                <option value="tolak"> TOLAK / REVISI — Kembalikan draf ke pelaksana</option>
+                            </select>
+                        </div>
+
+                        {{-- DROPDOWN RE-ASSIGNMENT: Muncul jika keputusan adalah TOLAK bjiir! --}}
+                        <div id="box-reassign-dropdown" class="hidden animate-fadeIn mt-2">
+                            <label class="font-bold text-red-600 text-[10px] uppercase block mb-1">Alihkan Tugas Ke Anggota Lain?</label>
+                            <select name="reassign_to" class="w-full bg-white border border-red-300 rounded px-3 py-2 text-xs font-semibold text-gray-700 cursor-pointer focus:outline-none">
+                                <option value="">-- Tetap Petugas Lama --</option>
+                                @foreach(\App\Models\User::whereIn('role', ['tim', 'officer', 'staff', 'technical support'])->get() as $u)
+                                    <option value="{{ $u->id }}" {{ $assignment->assigned_to === $u->id ? 'disabled class=bg-gray-100' : '' }}>{{ $u->nama }}</option>
+                                @endforeach
+                            </select>
+                        </div>
                     </div>
-                </form>
-            </div>
+                </div>
+
+                {{-- BUTTONS CONTROL CONTROLLER --}}
+                <div class="flex gap-3 pt-2 border-t border-gray-50 justify-end">
+                    <a href="{{ route('master_aset.index') }}" class="px-4 py-2 text-xs text-gray-600 bg-white border border-gray-300 rounded no-underline hover:bg-gray-50 transition flex items-center justify-center font-semibold shadow-3xs">
+                        Batal
+                    </a>
+                    <button type="submit" class="bg-orange-500 hover:bg-orange-600 text-white px-6 py-2 rounded text-xs font-bold cursor-pointer border-0 shadow-sm transition">
+                        <i class="fa fa-gavel mr-1"></i> Simpan Keputusan Final
+                    </button>
+                </div>
+            </form>
 
         </div>
     </div>
 </div>
 
 <script>
-    // JS CONTROL: Otomatisasi penguncian validasi input saat merubah status keputusan
-    function toggleCatatanWajib(val) {
+    // JS CONTROL SYSTEM INTEGRATION BJIIR
+    function toggleDecisionEngine(val) {
         var label = document.getElementById('label-wajib');
         var textarea = document.getElementById('textarea-catatan');
+        var reassignBox = document.getElementById('box-reassign-dropdown');
+        
         if (val === 'tolak') {
             label.classList.remove('hidden');
             textarea.setAttribute('required', 'required');
             textarea.placeholder = 'Wajib menulis alasan penolakan secara rinci agar tim paham poin perbaikannya...';
+            reassignBox.classList.remove('hidden');
             textarea.focus();
         } else {
             label.classList.add('hidden');
             textarea.removeAttribute('required');
             textarea.placeholder = 'Tulis catatan persetujuan penunjang (opsional)...';
+            reassignBox.classList.add('hidden');
         }
     }
 </script>

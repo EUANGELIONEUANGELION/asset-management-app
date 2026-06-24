@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>  @yield('title', 'Dashboard')</title>
+    <title>@yield('title', 'Dashboard')</title>
 
     <script src="https://cdn.tailwindcss.com"></script>
 
@@ -34,16 +34,19 @@
         body { font-family: "open sans", "Helvetica Neue", Helvetica, Arial, sans-serif; }
         #toast-container > .toast-success { background-color: #1ab394 !important; }
         #toast-container > .toast-warning { background-color: #f8ac59 !important; }
+        #toast-container > .toast-error { background-color: #ed5565 !important; }
     </style>
 </head>
 
 <body class="bg-inspiniaBg text-sm text-inspiniaMuted flex h-screen overflow-hidden relative select-none">
 
+    {{-- ── SIDEBAR NAVIGATION NAVIGATION LAJUR VERTIKAL SAKRAL ── --}}
     <nav class="w-[220px] bg-inspiniaSidebar h-screen flex-shrink-0 flex flex-col justify-between overflow-hidden z-20 shadow-lg">
         <div class="w-full">
+            {{-- DATA PROFILE USER KANTOR --}}
             <div class="p-6 bg-inspiniaDarkBg block">
                 <div class="mb-2">
-                    <div class="w-12 h-12 rounded-full bg-teal-600 border-2 border-teal-400 flex items-center justify-center text-white text-lg font-bold shadow-inner">
+                    <div class="w-12 h-12 rounded-full bg-teal-600 border-2 border-teal-400 flex items-center justify-center text-white text-lg font-bold shadow-inner select-none">
                         {{ strtoupper(substr(Auth::user()->nama, 0, 2)) }}
                     </div>
                 </div>
@@ -55,6 +58,7 @@
                 </div>
             </div>
 
+            {{-- LINK MENU LINK UTAMANYA BJIIR --}}
             <ul class="text-gray-300 font-medium list-none p-0 m-0">
                 <li class="{{ Request::is('dashboard') ? 'bg-inspiniaDarkBg border-l-4 border-inspiniaPrimary text-white font-bold' : 'hover:bg-[#293846] hover:text-white transition duration-150' }}">
                     <a href="{{ url('/dashboard') }}" class="px-5 py-3 flex items-center space-x-3 block no-underline text-inherit">
@@ -63,19 +67,28 @@
                     </a>
                 </li>
                 
-                @if(Auth::user()->role === 'supervisor' || Auth::user()->role === 'tim'|| Auth::user()->role === 'admin')
+                @if(in_array(Auth::user()->role, ['supervisor', 'tim', 'admin']))
                     <li class="{{ Request::is('master-aset*') ? 'bg-inspiniaDarkBg border-l-4 border-inspiniaPrimary text-white font-bold' : 'hover:bg-[#293846] hover:text-white transition duration-150' }}">
                         <a href="{{ url('/master-aset') }}" class="px-5 py-3 flex items-center space-x-3 block no-underline text-inherit">
                             <i class="fa fa-tasks w-4 text-center"></i>
-                            <span>Task Assignment Aset</span>
+                            <span>Aset Masuk</span>
                         </a>
                     </li>
                 @endif
 
-                <li class="hover:bg-[#293846] hover:text-white transition duration-150">
-                    <a href="#" class="px-5 py-3 flex items-center space-x-3 block no-underline text-inherit">
+                {{-- ── BARIS MENU KIRIM BARANG FIX AMAN REALTIME NYALA BJIIR ── --}}
+                <li class="{{ (Request::is('distribution*') || Request::is('kirim-barang*')) ? 'bg-inspiniaDarkBg border-l-4 border-inspiniaPrimary text-white font-bold' : 'hover:bg-[#293846] hover:text-white transition duration-150' }}">
+                    <a href="{{ route('distribution.index') }}" class="px-5 py-3 flex items-center space-x-3 block no-underline text-inherit">
                         <i class="fa fa-exchange w-4 text-center"></i>
-                        <span>Perpindahan</span>
+                        <span>Kirim Barang</span>
+                    </a>
+                </li>
+
+                {{-- ── MENU TAMBAHAN: PEMINJAMAN LAPTOP ── --}}
+                <li class="{{ Request::is('lending*') ? 'bg-inspiniaDarkBg border-l-4 border-inspiniaPrimary text-white font-bold' : 'hover:bg-[#293846] hover:text-white transition duration-150' }}">
+                    <a href="{{ route('lending.index') }}" class="px-5 py-3 flex items-center space-x-3 block no-underline text-inherit">
+                        <i class="fa fa-laptop w-4 text-center"></i>
+                        <span>Peminjaman Laptop</span>
                     </a>
                 </li>
 
@@ -86,17 +99,16 @@
                     </a>
                 </li>
 
-            
-@if(Auth::user()->role === 'admin')
-    <li class="{{ Request::is('user-management*') ? 'bg-inspiniaDarkBg border-l-4 border-inspiniaPrimary text-white font-bold' : 'hover:bg-[#293846] hover:text-white transition duration-150' }}">
-        <a href="{{ url('/user-management') }}" class="px-5 py-3 flex items-center space-x-3 block no-underline text-inherit">
-            <i class="fa fa-users w-4 text-center"></i>
-            <span>User Management</span>
-        </a>
-    </li>
-@endif
+                @if(Auth::user()->role === 'admin')
+                    <li class="{{ Request::is('user-management*') ? 'bg-inspiniaDarkBg border-l-4 border-inspiniaPrimary text-white font-bold' : 'hover:bg-[#293846] hover:text-white transition duration-150' }}">
+                        <a href="{{ url('/user-management') }}" class="px-5 py-3 flex items-center space-x-3 block no-underline text-inherit">
+                            <i class="fa fa-users w-4 text-center"></i>
+                            <span>User Management</span>
+                        </a>
+                    </li>
+                @endif
 
-                <li class="hover:bg-[#293846] hover:text-white transition duration-150">
+                <li class="{{ Request::is('history-log*') ? 'bg-inspiniaDarkBg border-l-4 border-inspiniaPrimary text-white font-bold' : 'hover:bg-[#293846] hover:text-white transition duration-150' }}">
                     <a href="#" class="px-5 py-3 flex items-center space-x-3 block no-underline text-inherit">
                         <i class="fa fa-history w-4 text-center"></i>
                         <span>History Log</span>
@@ -105,16 +117,18 @@
             </ul>
         </div>
 
-        <div class="p-4 bg-inspiniaDarkBg text-[10px] text-gray-500 text-center border-t border-gray-700/30 flex-shrink-0">
+        <div class="p-4 bg-inspiniaDarkBg text-[10px] text-gray-500 text-center border-t border-gray-700/30 flex-shrink-0 select-none">
             TS Asset System v1.1
         </div>
     </nav>
 
+    {{-- ── CONTENT PENAMPANG UTAMA ── --}}
     <div id="page-wrapper" class="flex-1 flex flex-col bg-inspiniaBg h-screen overflow-hidden">
         
-        <div class="bg-white border-b border-[#e7eaec] px-6 py-3 flex justify-between items-center shadow-xs flex-shrink-0 z-10">
+        {{-- TOPBAR BAR --}}
+        <div class="bg-white border-b border-[#e7eaec] px-6 py-3 flex justify-between items-center shadow-xs flex-shrink-0 z-10 select-none">
             <div class="flex items-center space-x-4">
-                <button class="bg-inspiniaPrimary text-white px-3 py-1.5 rounded hover:bg-inspiniaPrimaryHover transition shadow-sm text-xs border-0 cursor-pointer">
+                <button type="button" class="bg-inspiniaPrimary text-white px-3 py-1.5 rounded hover:bg-inspiniaPrimaryHover transition shadow-sm text-xs border-0 cursor-pointer outline-none">
                     <i class="fa fa-bars"></i>
                 </button>
                 <div class="text-xs font-semibold text-gray-400 uppercase tracking-wider hidden sm:block">
@@ -136,16 +150,19 @@
             </ul>
         </div>
 
+        {{-- INJEKSI SUB-VIEW BLADE KONTROL HARIANKU BJIIR --}}
         <main class="flex-1 flex flex-col overflow-hidden relative">
             @yield('content')
         </main>
 
-        <div class="bg-white border-t border-[#e7eaec] px-6 py-3 flex justify-between text-xs text-gray-500 flex-shrink-0 z-10">
+        {{-- FOOTER BAR --}}
+        <div class="bg-white border-t border-[#e7eaec] px-6 py-3 flex justify-between text-xs text-gray-500 flex-shrink-0 z-10 select-none">
             <div><strong>Copyright</strong> TS Framework &copy; 2026</div>
             <div class="text-right">Platform PHP: <strong>8.2.12</strong></div>
         </div>
     </div>
 
+    {{-- ── POP-UP MODAL ENGINE: DIALOG POP-UP CONFIRM LOGOUT ── --}}
     <div id="logout-modal" class="fixed inset-0 bg-black/50 z-[100] flex items-center justify-center hidden opacity-0 transition-opacity duration-300 backdrop-blur-xs p-4">
         <div class="bg-white rounded border border-gray-200 shadow-2xl w-full max-w-sm overflow-hidden transform scale-95 transition-transform duration-300">
             <div class="bg-[#f8ac59] px-4 py-3 flex items-center space-x-2 text-white flex-shrink-0">
@@ -166,6 +183,7 @@
         </div>
     </div>
 
+    {{-- DRIVER SCRIPTS AUTOMATIC TOASTR GATEWAY BJIIR --}}
     <script>
         const modal = document.getElementById('logout-modal');
         const modalContent = modal.querySelector('.transform');
@@ -188,12 +206,20 @@
 
         function executeLogout() {
             closeLogoutModal();
+            toastr.withOptions = { "timeOut": "1000" };
             toastr.warning("Memutus sesi koneksi Anda...", "Sesi Berakhir");
             setTimeout(() => document.getElementById('logout-form').submit(), 600);
         }
 
+        // INTEGRASI SYSTEM TOASTR DENGAN CORE REDIRECT ROUTING CONTROLLER
         $(document).ready(function() {
-            toastr.options = { "closeButton": true, "progressBar": true, "positionClass": "toast-top-right", "timeOut": "4000" };
+            toastr.options = { 
+                "closeButton": true, 
+                "progressBar": true, 
+                "positionClass": "toast-top-right", 
+                "timeOut": "4000",
+                "extendedTimeOut": "1000"
+            };
             @if(session('toast_success')) toastr.success("{{ session('toast_success') }}"); @endif
             @if(session('toast_warning')) toastr.warning("{{ session('toast_warning') }}"); @endif
             @if(session('toast_error')) toastr.error("{{ session('toast_error') }}"); @endif

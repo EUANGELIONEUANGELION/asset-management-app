@@ -78,18 +78,7 @@
                     class="w-full bg-inspiniaPrimary text-white py-2 px-3 rounded text-sm font-medium hover:bg-inspiniaPrimaryHover transition duration-150 block shadow-sm">
                     Login
                 </button>
-
-                <div class="py-2">
-                    <a href="#" class="text-xs text-inspiniaPrimary hover:underline"><small>Forgot password?</small></a>
-                </div>
-                
-                <p class="text-xs text-center text-gray-400"><small>Do not have an account?</small></p>
-                <a class="w-full bg-white text-inspiniaMuted border border-[#e5e6e7] py-1.5 px-3 rounded text-xs font-medium hover:bg-gray-50 transition duration-150 block text-center shadow-xs" 
-                   href="#">
-                   Create an account
-                </a>
-            </form>
-            
+            </form>  
             <p class="mt-8 text-xs text-gray-400"> 
                 <small>TS Asset Management Framework based on Inspinia &copy; 2026</small> 
             </p>

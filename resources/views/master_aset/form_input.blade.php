@@ -16,7 +16,7 @@
         </a>
     </div>
 
-    {{-- Pembacaan Awal Atribut EAV Draf Lama & Berkas Foto (ANTI-NULL SAFE GATE) --}}
+    {{-- Pembacaan Awal Atribut EAV Draf Lama & Berkas Foto --}}
     @php
         $oldAttributes = \DB::table('asset_attributes')
             ->where('aset_id', $assignment->aset_id)
@@ -36,7 +36,7 @@
     {{-- ── SCROLLABLE CONTAINER AREA (HANYA AREA FORM INI YANG DI-SCROLL) ── --}}
     <div class="flex-1 overflow-y-auto p-6">
         <div class="max-w-5xl mx-auto">
-            <form id="smart-asset-form" action="/aset/submit-data/{{ $assignment->id }}" method="POST" enctype="multipart/form-data" class="m-0 space-y-5">
+            <form id="smart-asset-form" action="{{ route('master_aset.submitAssetData', $assignment->id) }}" method="POST" enctype="multipart/form-data" class="m-0 space-y-5">
                 @csrf
 
                 {{-- ── INSTRUKSI SUPERVISOR ── --}}
@@ -51,22 +51,31 @@
                     </div>
                 @endif
 
-                {{-- ── CHECKPOINT KERJA WAJIB (BERSIH TOTAL DAN AMAN DARI PARSE ERROR BJIIR) ── --}}
+                {{-- ── CHECKPOINT KERJA WAJIB (FIXED: SEKARANG BISA DICENTANG BEBAS OLEH TIM LAPANGAN) ── --}}
                 <div class="bg-white border border-gray-200 rounded p-5 shadow-xs">
                     <h4 class="text-xs font-bold text-gray-500 uppercase mb-3 flex items-center gap-2 tracking-wide">
                         <i class="fa fa-list-ul text-blue-500"></i> Verifikasi Checkpoint Kerja Wajib <span class="text-red-500">*</span>
                     </h4>
-                    <div class="text-[11px] text-gray-400 mb-3">Harap centang semua tugas penunjang di bawah ini yang telah diselesaikan secara fisik di lapangan.</div>
+                    <div class="text-[11px] text-gray-400 mb-4">Harap centang semua tugas penunjang di bawah ini yang telah selesai dikerjakan secara fisik di lapangan bjiir.</div>
 
-                    <div class="space-y-2" id="wrapper-checkpoint-tim">
-                        @forelse($checkpoints as $cp)
-                            <div class="flex items-center gap-2 checkpoint-row p-1.5 rounded hover:bg-gray-50/50 transition border border-transparent hover:border-gray-100">
-                                <input type="checkbox" name="checked_points[]" value="{{ $cp->id }}" {{ $cp->is_checked ? 'checked' : '' }} onchange="toggleStrikethrough(this)" class="w-4 h-4 text-teal-600 accent-teal-500 cursor-pointer flex-shrink-0 focus:ring-0">
-                                <input type="text" name="checkpoint_names[{{ $cp->id }}]" value="{{ $cp->nama_poin }}" readonly class="flex-1 bg-transparent border-0 text-xs focus:outline-none checkpoint-label {{ $cp->is_checked ? 'line-through text-gray-400 font-normal' : 'text-gray-700 font-semibold' }}">
-                            </div>
-                        @empty
-                            <p class="text-xs text-gray-400 italic bg-gray-50 p-3 rounded text-center">Tidak ada rincian checkpoint khusus dari supervisor.</p>
-                        @endforelse
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="wrapper-checkpoint-tim">
+                        @foreach($checkpoints as $cp)
+                            <label class="checkpoint-row flex items-start gap-3 p-3 bg-gray-50 border border-gray-200 rounded-lg cursor-pointer hover:bg-blue-50/40 hover:border-blue-300 transition group select-none">
+                                <div class="flex items-center h-5">
+                                    <input type="checkbox" 
+                                           name="checked_points[]" 
+                                           value="{{ $cp->id }}" 
+                                           onchange="toggleStrikethrough(this)"
+                                           class="form-checkbox h-4 w-4 text-blue-600 border-gray-300 rounded cursor-pointer focus:ring-0 focus:ring-offset-0"
+                                           {{ $cp->is_checked_tim ? 'checked' : '' }}>
+                                </div>
+                                <div class="text-xs leading-normal">
+                                    <span class="checkpoint-label font-semibold text-gray-700 transition-all duration-200 {{ $cp->is_checked_tim ? 'line-through text-gray-400 font-normal' : '' }}">
+                                        {{ $cp->nama_poin }}
+                                    </span>
+                                </div>
+                            </label>
+                        @endforeach
                     </div>
                 </div>
 
@@ -120,13 +129,6 @@
                             <label class="font-bold text-gray-600 text-xs uppercase block mb-1">Supplier / Vendor Pengadaan <span class="text-red-500">*</span></label>
                             <input type="text" name="supplier" value="{{ old('supplier', $oldAttributes['supplier'] ?? '') }}" required placeholder="Nama Vendor Pengadaan" class="w-full border border-gray-300 rounded px-3 py-2 text-xs focus:outline-none focus:border-inspiniaPrimary">
                         </div>
-                    </div>
-
-                    <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mt-4 pt-4 border-t border-gray-50 text-gray-600">
-                        <div><label class="font-bold text-xs uppercase block mb-1">Nama Pengguna Aset <span class="text-red-500">*</span></label><input type="text" name="nama_pengguna" value="{{ old('nama_pengguna', $oldAttributes['nama_pengguna'] ?? '') }}" required placeholder="Nama Karyawan Pemakai" class="w-full border border-gray-300 rounded px-3 py-2 text-xs focus:outline-none focus:border-inspiniaPrimary"></div>
-                        <div><label class="font-bold text-xs uppercase block mb-1">Lokasi Gedung / Site <span class="text-red-500">*</span></label><input type="text" name="lokasi" value="{{ old('lokasi', $oldAttributes['lokasi'] ?? '') }}" required placeholder="Contoh: Gedung Karangpilang" class="w-full border border-gray-300 rounded px-3 py-2 text-xs focus:outline-none focus:border-inspiniaPrimary"></div>
-                        <div><label class="font-bold text-xs uppercase block mb-1">Nama Ruangan <span class="text-red-500">*</span></label><input type="text" name="ruang" value="{{ old('ruang', $oldAttributes['ruang'] ?? '') }}" required placeholder="Contoh: Ruang IT Server" class="w-full border border-gray-300 rounded px-3 py-2 text-xs focus:outline-none focus:border-inspiniaPrimary"></div>
-                        <div><label class="font-bold text-xs uppercase block mb-1">Departemen / Sektor <span class="text-red-500">*</span></label><input type="text" name="departemen" value="{{ old('departemen', $oldAttributes['departemen'] ?? '') }}" required placeholder="Contoh: IT Infrastructure" class="w-full border border-gray-300 rounded px-3 py-2 text-xs focus:outline-none focus:border-inspiniaPrimary"></div>
                     </div>
                 </div>
 
@@ -208,13 +210,13 @@
     </div>
 </div>
 
-{{-- ── CORE SMART JS FIELD CONTROLLER ENGINE DROPDOWN OPTIMIZED ── --}}
+{{-- ── CORE SMART JS FIELD CONTROLLER ENGINE ── --}}
 <script>
     const VALUES_REFRESH_DATABASE = {!! json_encode($oldAttributes) !!};
 
     const SCHEMA_FIELDS_DATABASE = {
         "Notebook": [
-            { label: "Tipe Processor", name: "spec_processor", options: ["Intel Core i3", "Intel Core i5", "Intel Core i7", "AMD Ryzen 3", "AMD Ryzen 5", "AMD Ryzen 7"] },
+            { label: "Tipe Processor", name: "spec_processor", options: ["Intel Core i3", "Intel Core i5", "Intel Core i7", "AMD Riviera 3", "AMD Ryzen 5", "AMD Ryzen 7"] },
             { label: "Kapasitas RAM", name: "spec_ram", options: ["4 GB DDR4", "8 GB DDR4", "16 GB DDR4", "32 GB DDR4", "8 GB DDR5", "16 GB DDR5"] },
             { label: "Kapasitas Penyimpanan / SSD", name: "spec_storage", options: ["256 GB NVMe SSD", "512 GB NVMe SSD", "1 TB NVMe SSD"] },
             { label: "Model Kartu Grafis / VGA", name: "spec_vga", options: ["Intel UHD Graphics", "Intel Iris Xe Graphics", "AMD Radeon Graphics", "NVIDIA GTX 1650", "NVIDIA RTX 3050"] },
@@ -241,7 +243,7 @@
         ],
         "Monitor": [
             { label: "Ukuran Layar Monitor", name: "spec_ukuran_layar", options: ["19.5 Inch", "21.5 Inch", "23.8 Inch", "27.0 Inch", "32.0 Inch"] },
-            { label: "Resolusi Layar Maksimal", name: "spec_resolusi", options: ["1366x768 HD", "1920x1080 Full HD", "2560x1440 2K", "3840x2160 4K UktraHD"] },
+            { label: "Resolusi Layar Maksimal", name: "spec_resolusi", options: ["1366x768 HD", "1920x1080 Full HD", "2560x1440 2K", "3840x2160 4K UltraHD"] },
             { label: "Refresh Rate Layar", name: "spec_refresh_rate", options: ["60 Hz", "75 Hz", "100 Hz", "144 Hz", "165 Hz"] },
             { label: "Jenis Panel Layar", name: "spec_jenis_panel", options: ["IPS Panel", "VA Panel", "TN Panel", "OLED"] },
             { label: "Ketersediaan Port Input", name: "spec_port", options: ["1x VGA + 1x HDMI", "1x HDMI + 1x DisplayPort", "2x HDMI + 1x DisplayPort", "Type-C Display Only"] },
@@ -295,7 +297,6 @@
                     optionsHtml += `<option value="${opt}" ${selected}>${opt}</option>`;
                 });
                 
-                // Tambahkan jangkar pilihan tulis kustom bjiir
                 const customSelected = isCustomValue ? 'selected' : '';
                 optionsHtml += `<option value="CUSTOM_OPTION_TRIGGER" ${customSelected}>[Tulis Custom...]</option>`;
 
@@ -316,7 +317,6 @@
         });
     }
 
-    // INTERAKTIF TOGGLE CONTROLLER: Sembunyikan select name, alihkan name murni ke input text kustom
     function toggleCustomInputField(selectEl, fieldName) {
         const customInp = document.getElementById(`custom-input-${fieldName}`);
         if (!customInp) return;
@@ -325,13 +325,11 @@
             customInp.classList.remove('hidden');
             customInp.setAttribute('required', 'required');
             customInp.focus();
-            // Putus name select agar data string yang dikirim murni berasal dari input custom text
             selectEl.removeAttribute('name');
         } else {
             customInp.classList.add('hidden');
             customInp.removeAttribute('required');
             customInp.value = "";
-            // Kembalikan name murni ke select dropdown bawaan
             selectEl.setAttribute('name', fieldName);
         }
     }

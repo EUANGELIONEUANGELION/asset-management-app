@@ -37,7 +37,7 @@
                 </div>
                 <div class="flex gap-2">
                     <button type="submit" class="flex-1 bg-inspiniaPrimary text-white px-3 py-1.5 rounded text-xs font-semibold hover:bg-inspiniaPrimaryHover border-0 cursor-pointer shadow-3xs transition">
-                        <i class="fa fa-filter"></i> Saring Data
+                        <i class="fa fa-filter"></i> Filter Data
                     </button>
                     @if(request()->has('search') || request()->has('filter_role'))
                         <a href="{{ route('user_management.index') }}" class="bg-gray-100 text-gray-600 border border-gray-300 px-3 py-1.5 rounded text-xs font-semibold no-underline flex items-center justify-center hover:bg-gray-200 transition">

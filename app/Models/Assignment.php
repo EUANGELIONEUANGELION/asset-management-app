@@ -4,6 +4,8 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\HasOne;
 
 class Assignment extends Model
 {
@@ -13,42 +15,70 @@ class Assignment extends Model
 
     protected $fillable = [
         'aset_id',
-        'template_id',
         'assigned_by',
         'assigned_to',
         'jenis_tugas',
         'status',
         'deskripsi',
         'assigned_at',
+        'confirmed_at',
+        'completed_at',
+        'atribut_distribusi',
+        'catatan_supervisor',
+        'progress_percent',
+        'response_time_logs',
     ];
 
     /**
-     * HARUS bernama 'aset' (huruf kecil semua)
+     * Auto-casting kolom ke tipe data yang sesuai.
      */
-    public function aset()
+    protected $casts = [
+        'atribut_distribusi' => 'array',
+        'progress_percent'   => 'integer',
+        'response_time_logs' => 'integer',
+        'assigned_at'        => 'datetime',
+        'confirmed_at'       => 'datetime',
+        'completed_at'       => 'datetime',
+    ];
+
+    // ════════════════════════════════════════════════════════════════════════
+    // RELASI
+    // ════════════════════════════════════════════════════════════════════════
+
+    /**
+     * Aset yang terikat ke assignment ini.
+     */
+    public function aset(): BelongsTo
     {
         return $this->belongsTo(Aset::class, 'aset_id');
     }
 
     /**
-     * HARUS bernama 'receiver' (huruf kecil semua)
+     * User pelaksana tugas (Tim Lapangan).
      */
-    public function receiver()
+    public function receiver(): BelongsTo
     {
         return $this->belongsTo(User::class, 'assigned_to');
     }
 
     /**
-     * HARUS bernama 'supervisor' (huruf kecil semua)
+     * User pembuat tugas (Supervisor / Admin).
      */
-    public function supervisor()
+    public function sender(): BelongsTo
     {
         return $this->belongsTo(User::class, 'assigned_by');
     }
 
-    // Supervisor pemberi tugas
-public function assigner()
+    /**
+     * Detail perpindahan aset jika jenis_tugas adalah mutasi/distribusi.
+     */
+    public function perpindahanAsetDetail(): HasOne
+    {
+        return $this->hasOne(PerpindahanAset::class, 'assignment_id');
+    }
+
+    public function peminjaman(): HasOne
 {
-    return $this->belongsTo(User::class, 'assigned_by');
+    return $this->hasOne(Peminjaman::class, 'assignment_id');
 }
 }
