@@ -1,0 +1,4433 @@
+aset_id,attribute_name,attribute_value
+1,jenis,Printer
+1,jenis_printer,Ink Tank System
+1,warna_monokrom,Cetak Warna (Color)
+2,jenis,Komputer
+2,spec_processor,Intel Core i3
+2,spec_ram,4 GB
+2,spec_storage,512 GB NVMe SSD
+3,jenis,Monitor
+3,spec_ukuran_layar,19.5 Inch
+4,jenis,UPS
+5,jenis,Komputer
+5,spec_processor,Intel Core i5
+5,spec_ram,4 GB
+5,spec_storage,512 GB NVMe SSD
+6,jenis,Monitor
+6,spec_ukuran_layar,19.5 Inch
+7,jenis,Printer
+7,jenis_printer,Dot Matrix Office
+7,warna_monokrom,Monokrom (Hitam Putih)
+8,jenis,UPS
+9,jenis,Komputer
+9,spec_processor,Intel Core i3
+9,spec_ram,4 GB
+9,spec_storage,1 TB NVMe SSD
+10,jenis,Monitor
+10,spec_ukuran_layar,19.5 Inch
+11,jenis,UPS
+12,jenis,Printer
+12,jenis_printer,LaserJet Monokrom
+12,warna_monokrom,Monokrom (Hitam Putih)
+13,jenis,Notebook
+13,spec_processor,Intel Core i5
+13,spec_ram,4 GB DDR4
+13,spec_storage,1 TB NVMe SSD
+14,jenis,Notebook
+14,spec_processor,Intel Core i5
+14,spec_ram,4 GB DDR4
+14,spec_storage,1 TB NVMe SSD
+15,jenis,Notebook
+16,jenis,Notebook
+16,spec_processor,"Intel celeron CPU N3350, 1.1GHz"
+16,spec_ram,4 GB DDR4
+16,spec_storage,512 GB NVMe SSD
+17,jenis,Notebook
+17,spec_processor,Intel Core i5
+17,spec_ram,4 GB DDR4
+17,spec_storage,1 TB NVMe SSD
+18,jenis,Notebook
+18,spec_processor,Intel Core i3
+18,spec_ram,4 GB DDR4
+18,spec_storage,256 GB NVMe SSD
+19,jenis,Notebook
+19,spec_processor,Intel Core i3
+19,spec_ram,8 GB DDR4
+19,spec_storage,1 TB NVMe SSD
+20,jenis,Notebook
+20,spec_processor,Intel Core i5
+20,spec_ram,4 GB DDR4
+20,spec_storage,1 TB NVMe SSD
+21,jenis,Notebook
+21,spec_processor,Intel Core i5
+21,spec_ram,4 GB DDR4
+21,spec_storage,512 GB NVMe SSD
+22,jenis,Komputer
+22,spec_processor,Intel Core i5
+22,spec_ram,4 GB
+22,spec_storage,512 GB NVMe SSD
+23,jenis,Notebook
+23,spec_processor,Intel Core i3
+23,spec_ram,4 GB DDR4
+23,spec_storage,512 GB NVMe SSD
+24,jenis,Notebook
+24,spec_processor,"Intel celeron CPU N3350, 1.1GHz"
+24,spec_ram,4 GB DDR4
+24,spec_storage,512 GB NVMe SSD
+25,jenis,Notebook
+25,spec_processor,Intel Core i7
+25,spec_ram,4 GB DDR4
+25,spec_storage,512 GB NVMe SSD
+26,jenis,Notebook
+26,spec_processor,Intel Core i5
+26,spec_ram,4 GB DDR4
+26,spec_storage,1 TB NVMe SSD
+27,jenis,Komputer
+27,spec_processor,Intel Core i5
+27,spec_ram,4 GB
+27,spec_storage,512 GB NVMe SSD
+28,jenis,Notebook
+28,spec_processor,"AMD A8-6410 APU, 2.0GHz"
+28,spec_ram,4 GB DDR4
+28,spec_storage,512 GB NVMe SSD
+29,jenis,Notebook
+29,spec_processor,Intel Core i3
+29,spec_ram,4 GB DDR4
+29,spec_storage,256 GB NVMe SSD
+30,jenis,Notebook
+30,spec_processor,Intel Core i3
+30,spec_ram,4 GB DDR4
+30,spec_storage,512 GB NVMe SSD
+31,jenis,Notebook
+31,spec_processor,Intel Core i3
+31,spec_ram,4 GB DDR4
+31,spec_storage,256 GB NVMe SSD
+32,jenis,Notebook
+32,spec_processor,Intel Core i3
+32,spec_ram,8 GB DDR4
+32,spec_storage,1 TB NVMe SSD
+33,jenis,UPS
+34,jenis,UPS
+35,jenis,Notebook
+35,spec_processor,Intel Core i5
+35,spec_ram,4 GB DDR4
+35,spec_storage,512 GB NVMe SSD
+36,jenis,Printer
+36,jenis_printer,LaserJet Monokrom
+36,warna_monokrom,Monokrom (Hitam Putih)
+37,jenis,Printer
+37,jenis_printer,Ink Tank System
+37,warna_monokrom,Cetak Warna (Color)
+38,jenis,Komputer
+38,spec_processor,Intel Core i3
+38,spec_ram,4 GB
+38,spec_storage,512 GB NVMe SSD
+39,jenis,UPS
+40,jenis,Monitor
+40,spec_ukuran_layar,19.5 Inch
+41,jenis,Monitor
+41,spec_ukuran_layar,19.5 Inch
+42,jenis,Komputer
+43,jenis,Komputer
+43,spec_processor,Intel Core i3
+43,spec_storage,512 GB NVMe SSD
+44,jenis,UPS
+45,jenis,UPS
+46,jenis,UPS
+47,jenis,Notebook
+47,spec_processor,Intel Core i3
+47,spec_ram,4 GB DDR4
+47,spec_storage,512 GB NVMe SSD
+48,jenis,Monitor
+48,spec_ukuran_layar,19.5 Inch
+49,jenis,Printer
+49,jenis_printer,LaserJet Monokrom
+49,warna_monokrom,Monokrom (Hitam Putih)
+50,jenis,UPS
+51,jenis,Komputer
+51,spec_processor,Intel Core i3
+51,spec_ram,4 GB
+51,spec_storage,512 GB NVMe SSD
+52,jenis,Monitor
+52,spec_ukuran_layar,19.5 Inch
+53,jenis,Printer
+53,jenis_printer,Dot Matrix Office
+53,warna_monokrom,Monokrom (Hitam Putih)
+54,jenis,UPS
+55,jenis,Komputer
+55,spec_processor,Intel Core i3
+55,spec_ram,4 GB
+55,spec_storage,1 TB NVMe SSD
+56,jenis,Monitor
+56,spec_ukuran_layar,19.5 Inch
+57,jenis,UPS
+58,jenis,Notebook
+58,spec_processor,Intel Core i5
+58,spec_ram,4 GB DDR4
+58,spec_storage,512 GB NVMe SSD
+59,jenis,Printer
+59,jenis_printer,LaserJet Monokrom
+59,warna_monokrom,Monokrom (Hitam Putih)
+60,jenis,Komputer
+60,spec_processor,Intel Core i5
+60,spec_ram,4 GB
+60,spec_storage,1 TB NVMe SSD
+61,jenis,Monitor
+61,spec_ukuran_layar,19.5 Inch
+62,jenis,UPS
+63,jenis,Switch Hub
+63,jumlah_port,8 Port
+64,jenis,Komputer
+64,spec_processor,Intel Core i3
+64,spec_ram,4 GB
+64,spec_storage,512 GB NVMe SSD
+65,jenis,Monitor
+65,spec_ukuran_layar,19.5 Inch
+66,jenis,UPS
+67,jenis,Komputer
+67,spec_processor,Intelcore 2Duo E7400 2.80 GHz
+67,spec_ram,4 GB
+67,spec_storage,512 GB NVMe SSD
+68,jenis,Monitor
+68,spec_ukuran_layar,19.5 Inch
+69,jenis,Printer
+69,jenis_printer,Ink Tank System
+69,warna_monokrom,Monokrom (Hitam Putih)
+70,jenis,Komputer
+70,spec_processor,Intel Core i5
+70,spec_ram,4 GB
+70,spec_storage,512 GB NVMe SSD
+71,jenis,Monitor
+71,spec_ukuran_layar,19.5 Inch
+72,jenis,UPS
+73,jenis,Komputer
+73,spec_processor,Intel Core i5
+73,spec_ram,4 GB
+73,spec_storage,256 GB NVMe SSD
+74,jenis,Monitor
+74,spec_ukuran_layar,19.5 Inch
+75,jenis,UPS
+76,jenis,Printer
+76,jenis_printer,LaserJet Monokrom
+76,warna_monokrom,Monokrom (Hitam Putih)
+77,jenis,Komputer
+77,spec_processor,Intel Core i5
+77,spec_ram,4 GB
+77,spec_storage,512 GB NVMe SSD
+78,jenis,Monitor
+78,spec_ukuran_layar,19.5 Inch
+79,jenis,UPS
+80,jenis,Komputer
+80,spec_processor,Intel Core i5
+80,spec_ram,4 GB
+80,spec_storage,256 GB NVMe SSD
+81,jenis,Monitor
+81,spec_ukuran_layar,19.5 Inch
+82,jenis,UPS
+83,jenis,Komputer
+83,spec_processor,Intel Core i5
+83,spec_ram,4 GB
+83,spec_storage,256 GB NVMe SSD
+84,jenis,Monitor
+84,spec_ukuran_layar,19.5 Inch
+85,jenis,UPS
+86,jenis,Scanner
+87,jenis,Komputer
+87,spec_processor,Intel Core i3
+88,jenis,Monitor
+88,spec_ukuran_layar,19.5 Inch
+89,jenis,Komputer
+89,spec_processor,Core 2 duo
+89,spec_ram,3034 MB
+89,spec_storage,256 GB NVMe SSD
+90,jenis,Monitor
+90,spec_ukuran_layar,19.5 Inch
+91,jenis,Komputer
+91,spec_processor,Intel Core i5
+91,spec_ram,4 GB
+91,spec_storage,1 TB NVMe SSD
+92,jenis,Monitor
+92,spec_ukuran_layar,19.5 Inch
+93,jenis,Komputer
+93,spec_processor,Intel Core i3
+93,spec_ram,4 GB
+93,spec_storage,512 GB NVMe SSD
+94,jenis,Monitor
+94,spec_ukuran_layar,19.5 Inch
+95,jenis,Komputer
+95,spec_processor,"Core 2 Duo e7500, 2.9 GHz"
+95,spec_ram,3072 MB
+95,spec_storage,256 GB NVMe SSD
+96,jenis,UPS
+97,jenis,Printer
+97,jenis_printer,LaserJet Monokrom
+97,warna_monokrom,Monokrom (Hitam Putih)
+98,jenis,Notebook
+98,spec_processor,Intel Core i7
+98,spec_ram,8 GB DDR4
+98,spec_storage,1 TB NVMe SSD
+99,jenis,Switch Hub
+99,jumlah_port,8 Port
+99,kecepatan_port,10/100 Mbps Fast
+100,jenis,Printer
+100,jenis_printer,LaserJet Monokrom
+100,warna_monokrom,Cetak Warna (Color)
+101,jenis,Notebook
+101,spec_processor,Intel Core i5
+101,spec_ram,4 GB DDR4
+101,spec_storage,1 TB NVMe SSD
+102,jenis,Monitor
+102,spec_ukuran_layar,19.5 Inch
+103,jenis,Komputer
+103,spec_processor,Intel Core i3
+103,spec_ram,4 GB
+103,spec_storage,512 GB NVMe SSD
+104,jenis,UPS
+105,jenis,Switch Hub
+105,jumlah_port,8 Port
+105,kecepatan_port,10/100 Mbps Fast
+106,jenis,UPS
+107,jenis,Komputer
+108,jenis,Monitor
+108,spec_ukuran_layar,19.5 Inch
+109,jenis,Notebook
+109,spec_processor,Intel Core i5
+109,spec_ram,4 GB DDR4
+109,spec_storage,512 GB NVMe SSD
+110,jenis,UPS
+111,jenis,Komputer
+111,spec_processor,Intel Core i5
+111,spec_ram,4 GB
+111,spec_storage,512 GB NVMe SSD
+112,jenis,Monitor
+112,spec_ukuran_layar,19.5 Inch
+113,jenis,Monitor
+113,spec_ukuran_layar,19.5 Inch
+114,jenis,Komputer
+114,spec_processor,Intel Core i5
+114,spec_ram,4 GB
+114,spec_storage,512 GB NVMe SSD
+115,jenis,UPS
+116,jenis,Monitor
+116,spec_ukuran_layar,19.5 Inch
+117,jenis,Komputer
+117,spec_processor,Intel Core i5
+117,spec_ram,4 GB
+117,spec_storage,512 GB NVMe SSD
+118,jenis,UPS
+119,jenis,Monitor
+119,spec_ukuran_layar,19.5 Inch
+120,jenis,Komputer
+120,spec_processor,Intel Core i5
+120,spec_ram,4 GB
+120,spec_storage,512 GB NVMe SSD
+121,jenis,UPS
+122,jenis,Printer
+122,jenis_printer,LaserJet Monokrom
+122,warna_monokrom,Monokrom (Hitam Putih)
+123,jenis,Monitor
+123,spec_ukuran_layar,19.5 Inch
+124,jenis,Komputer
+124,spec_processor,Intel Core i3
+124,spec_ram,4 GB
+124,spec_storage,256 GB NVMe SSD
+125,jenis,Notebook
+125,spec_processor,Intel Core i5
+125,spec_ram,4 GB DDR4
+125,spec_storage,512 GB NVMe SSD
+126,jenis,Notebook
+126,spec_processor,Intel Core i5
+126,spec_ram,4 GB DDR4
+126,spec_storage,512 GB NVMe SSD
+127,jenis,Notebook
+127,spec_processor,AMD
+127,spec_ram,4 GB DDR4
+127,spec_storage,1 TB NVMe SSD
+128,jenis,Scanner
+129,jenis,Printer
+129,jenis_printer,LaserJet Monokrom
+129,warna_monokrom,Monokrom (Hitam Putih)
+130,jenis,Monitor
+130,spec_ukuran_layar,19.5 Inch
+131,jenis,Komputer
+131,spec_processor,Intel Core i3
+131,spec_ram,4 GB
+131,spec_storage,512 GB NVMe SSD
+132,jenis,UPS
+133,jenis,Monitor
+133,spec_ukuran_layar,19.5 Inch
+134,jenis,Komputer
+134,spec_processor,Intel Core i3
+134,spec_ram,4 GB
+134,spec_storage,512 GB NVMe SSD
+135,jenis,UPS
+136,jenis,Monitor
+136,spec_ukuran_layar,19.5 Inch
+137,jenis,Komputer
+137,spec_processor,Intel Core i5
+137,spec_ram,4 GB
+137,spec_storage,512 GB NVMe SSD
+138,jenis,UPS
+139,jenis,Notebook
+139,spec_processor,Intel Core i5
+139,spec_ram,4 GB DDR4
+139,spec_storage,1 TB NVMe SSD
+140,jenis,UPS
+141,jenis,Printer
+141,jenis_printer,LaserJet Monokrom
+141,warna_monokrom,Monokrom (Hitam Putih)
+142,jenis,Komputer
+142,spec_processor,Intel Core i5
+142,spec_ram,4 GB
+142,spec_storage,512 GB NVMe SSD
+143,jenis,Monitor
+143,spec_ukuran_layar,19.5 Inch
+144,jenis,Printer
+144,jenis_printer,LaserJet Monokrom
+144,warna_monokrom,Monokrom (Hitam Putih)
+145,jenis,UPS
+146,jenis,Komputer
+146,spec_processor,Intel Core i3
+146,spec_ram,4 GB
+146,spec_storage,256 GB NVMe SSD
+147,jenis,Monitor
+147,spec_ukuran_layar,19.5 Inch
+148,jenis,Printer
+148,jenis_printer,Ink Tank System
+148,warna_monokrom,Monokrom (Hitam Putih)
+149,jenis,UPS
+150,jenis,Komputer
+150,spec_processor,Intel Core i3
+150,spec_ram,4 GB
+150,spec_storage,1 TB NVMe SSD
+151,jenis,Monitor
+151,spec_ukuran_layar,19.5 Inch
+152,jenis,UPS
+153,jenis,Notebook
+153,spec_processor,Intel Core i5
+153,spec_ram,4 GB DDR4
+153,spec_storage,512 GB NVMe SSD
+154,jenis,Printer
+154,jenis_printer,Ink Tank System
+154,warna_monokrom,Cetak Warna (Color)
+155,jenis,Notebook
+155,spec_processor,Intel Core i5
+155,spec_ram,4 GB DDR4
+155,spec_storage,512 GB NVMe SSD
+156,jenis,Komputer
+156,spec_processor,Intel Core i3
+156,spec_ram,4 GB
+156,spec_storage,512 GB NVMe SSD
+157,jenis,Monitor
+157,spec_ukuran_layar,19.5 Inch
+158,jenis,UPS
+159,jenis,Komputer
+159,spec_processor,Intel Core i5
+159,spec_ram,4 GB
+159,spec_storage,512 GB NVMe SSD
+160,jenis,Monitor
+160,spec_ukuran_layar,19.5 Inch
+161,jenis,Printer
+161,jenis_printer,LaserJet Monokrom
+161,warna_monokrom,Monokrom (Hitam Putih)
+162,jenis,UPS
+163,jenis,Komputer
+163,spec_processor,Intel Core i5
+163,spec_ram,4 GB
+163,spec_storage,512 GB NVMe SSD
+164,jenis,Monitor
+164,spec_ukuran_layar,19.5 Inch
+165,jenis,UPS
+166,jenis,Komputer
+166,spec_processor,Intel Core i5
+166,spec_ram,4 GB
+166,spec_storage,512 GB NVMe SSD
+167,jenis,Monitor
+167,spec_ukuran_layar,19.5 Inch
+168,jenis,UPS
+169,jenis,Komputer
+169,spec_processor,Intel Core i3
+169,spec_ram,4 GB
+169,spec_storage,1 TB NVMe SSD
+170,jenis,Monitor
+170,spec_ukuran_layar,19.5 Inch
+171,jenis,UPS
+172,jenis,Komputer
+172,spec_processor,Intel Core i3
+172,spec_ram,4 GB
+172,spec_storage,1 TB NVMe SSD
+173,jenis,Monitor
+173,spec_ukuran_layar,19.5 Inch
+174,jenis,Printer
+174,jenis_printer,Ink Tank System
+174,warna_monokrom,Cetak Warna (Color)
+175,jenis,Printer
+175,jenis_printer,Dot Matrix Office
+175,warna_monokrom,Monokrom (Hitam Putih)
+176,jenis,UPS
+177,jenis,Scanner
+178,jenis,Komputer
+178,spec_processor,Intel Core i3
+178,spec_ram,4 GB
+178,spec_storage,512 GB NVMe SSD
+179,jenis,Monitor
+179,spec_ukuran_layar,19.5 Inch
+180,jenis,UPS
+181,jenis,Printer
+181,jenis_printer,LaserJet Monokrom
+181,warna_monokrom,Monokrom (Hitam Putih)
+182,jenis,Notebook
+182,spec_processor,Intel Core i5
+182,spec_ram,4 GB DDR4
+182,spec_storage,512 GB NVMe SSD
+183,jenis,Printer
+183,jenis_printer,LaserJet Monokrom
+183,warna_monokrom,Monokrom (Hitam Putih)
+184,jenis,Komputer
+184,spec_processor,Intel Dual-Core CPU E5500
+184,spec_ram,4 GB
+184,spec_storage,256 GB NVMe SSD
+185,jenis,Printer
+185,jenis_printer,LaserJet Monokrom
+185,warna_monokrom,Monokrom (Hitam Putih)
+186,jenis,Komputer
+186,spec_processor,Intel Core i5
+186,spec_ram,4 GB
+186,spec_storage,512 GB NVMe SSD
+187,jenis,Monitor
+187,spec_ukuran_layar,19.5 Inch
+188,jenis,Printer
+188,jenis_printer,LaserJet Monokrom
+188,warna_monokrom,Monokrom (Hitam Putih)
+189,jenis,UPS
+190,jenis,Switch Hub
+190,jumlah_port,24 Port
+191,jenis,Monitor
+191,spec_ukuran_layar,19.5 Inch
+192,jenis,Komputer
+192,spec_processor,Intel Core i5
+192,spec_ram,4 GB
+192,spec_storage,512 GB NVMe SSD
+193,jenis,UPS
+194,jenis,Notebook
+194,spec_processor,Intel Core i5
+194,spec_ram,4 GB DDR4
+194,spec_storage,1 TB NVMe SSD
+195,jenis,Monitor
+195,spec_ukuran_layar,19.5 Inch
+196,jenis,Komputer
+196,spec_processor,Intel Core i3
+196,spec_ram,4 GB
+196,spec_storage,512 GB NVMe SSD
+197,jenis,UPS
+198,jenis,Scanner
+199,jenis,Printer
+199,jenis_printer,LaserJet Monokrom
+199,warna_monokrom,Monokrom (Hitam Putih)
+200,jenis,Printer
+200,jenis_printer,LaserJet Monokrom
+200,warna_monokrom,Monokrom (Hitam Putih)
+201,jenis,Monitor
+201,spec_ukuran_layar,19.5 Inch
+202,jenis,Komputer
+202,spec_processor,Intel Core i3
+202,spec_ram,8 GB
+202,spec_storage,512 GB NVMe SSD
+203,jenis,UPS
+204,jenis,Printer
+204,jenis_printer,LaserJet Monokrom
+204,warna_monokrom,Monokrom (Hitam Putih)
+205,jenis,Notebook
+205,spec_processor,Intel Core i5
+205,spec_ram,4 GB DDR4
+205,spec_storage,512 GB NVMe SSD
+206,jenis,Notebook
+206,spec_processor,Intel Core i3
+206,spec_ram,4 GB DDR4
+206,spec_storage,256 GB NVMe SSD
+207,jenis,Notebook
+207,spec_processor,Intel Core i3
+207,spec_ram,8 GB DDR4
+207,spec_storage,1 TB NVMe SSD
+208,jenis,Notebook
+208,spec_processor,Intel Core i5
+208,spec_ram,4 GB DDR4
+208,spec_storage,512 GB NVMe SSD
+209,jenis,Notebook
+209,spec_processor,Intel Core i5
+209,spec_ram,4 GB DDR4
+209,spec_storage,256 GB NVMe SSD
+210,jenis,Printer
+210,jenis_printer,Ink Tank System
+210,warna_monokrom,Cetak Warna (Color)
+211,jenis,Monitor
+211,spec_ukuran_layar,19.5 Inch
+212,jenis,Komputer
+212,spec_processor,AMD A8 3.1GHz
+212,spec_ram,4 GB
+212,spec_storage,512 GB NVMe SSD
+213,jenis,Printer
+213,jenis_printer,Ink Tank System
+213,warna_monokrom,Cetak Warna (Color)
+214,jenis,Monitor
+214,spec_ukuran_layar,19.5 Inch
+215,jenis,Komputer
+215,spec_processor,Intel Core i3
+215,spec_ram,4 GB
+215,spec_storage,230 GB
+216,jenis,Printer
+216,jenis_printer,LaserJet Monokrom
+216,warna_monokrom,Monokrom (Hitam Putih)
+217,jenis,Scanner
+218,jenis,Komputer
+218,spec_processor,Intel Core i5
+218,spec_ram,4 GB
+218,spec_storage,512 GB NVMe SSD
+219,jenis,Monitor
+219,spec_ukuran_layar,19.5 Inch
+220,jenis,UPS
+221,jenis,Komputer
+221,spec_processor,Intel Core i3
+221,spec_ram,4 GB
+221,spec_storage,1 TB NVMe SSD
+222,jenis,Monitor
+222,spec_ukuran_layar,19.5 Inch
+223,jenis,UPS
+224,jenis,Printer
+224,jenis_printer,LaserJet Monokrom
+224,warna_monokrom,Monokrom (Hitam Putih)
+225,jenis,Scanner
+226,jenis,Komputer
+226,spec_processor,Intel Core i3
+226,spec_ram,4 GB
+226,spec_storage,1 TB NVMe SSD
+227,jenis,UPS
+228,jenis,Monitor
+228,spec_ukuran_layar,19.5 Inch
+229,jenis,Printer
+229,jenis_printer,LaserJet Monokrom
+229,warna_monokrom,Monokrom (Hitam Putih)
+230,jenis,Komputer
+230,spec_processor,Intel Core i3
+230,spec_ram,4 GB
+230,spec_storage,512 GB NVMe SSD
+231,jenis,UPS
+232,jenis,Monitor
+232,spec_ukuran_layar,19.5 Inch
+233,jenis,Monitor
+233,spec_ukuran_layar,19.5 Inch
+234,jenis,Monitor
+234,spec_ukuran_layar,19.5 Inch
+235,jenis,Komputer
+235,spec_processor,Intel Core i3
+235,spec_ram,8 GB
+235,spec_storage,1 TB NVMe SSD
+236,jenis,UPS
+237,jenis,Komputer
+237,spec_processor,Intel Core i3
+237,spec_ram,8 GB
+237,spec_storage,512 GB NVMe SSD
+238,jenis,Printer
+238,jenis_printer,LaserJet Monokrom
+238,warna_monokrom,Monokrom (Hitam Putih)
+239,jenis,Monitor
+239,spec_ukuran_layar,19.5 Inch
+240,jenis,Komputer
+240,spec_processor,Intel Core i3
+240,spec_ram,4 GB
+240,spec_storage,512 GB NVMe SSD
+241,jenis,Monitor
+241,spec_ukuran_layar,19.5 Inch
+242,jenis,Printer
+242,jenis_printer,LaserJet Monokrom
+242,warna_monokrom,Monokrom (Hitam Putih)
+243,jenis,UPS
+244,jenis,Komputer
+244,spec_processor,Intel Core i3
+244,spec_ram,4 GB
+244,spec_storage,512 GB NVMe SSD
+245,jenis,Monitor
+245,spec_ukuran_layar,19.5 Inch
+246,jenis,UPS
+247,jenis,Komputer
+247,spec_processor,Intel Core i3
+247,spec_ram,4 GB
+247,spec_storage,512 GB NVMe SSD
+248,jenis,Monitor
+248,spec_ukuran_layar,15.6 Inch
+249,jenis,Printer
+249,jenis_printer,LaserJet Monokrom
+249,warna_monokrom,Monokrom (Hitam Putih)
+250,jenis,UPS
+251,jenis,Komputer
+251,spec_processor,Intel Core i3
+251,spec_ram,4 GB
+251,spec_storage,512 GB NVMe SSD
+252,jenis,Monitor
+252,spec_ukuran_layar,19.5 Inch
+253,jenis,UPS
+254,jenis,Komputer
+254,spec_processor,Intel Core i3
+254,spec_ram,4 GB
+254,spec_storage,256 GB NVMe SSD
+255,jenis,Monitor
+255,spec_ukuran_layar,19.5 Inch
+256,jenis,Printer
+256,jenis_printer,LaserJet Monokrom
+256,warna_monokrom,Monokrom (Hitam Putih)
+257,jenis,UPS
+258,jenis,Notebook
+258,spec_processor,Intel Core i7
+258,spec_ram,16 GB DDR4
+258,spec_storage,1 TB NVMe SSD
+259,jenis,Komputer
+259,spec_processor,Intel Core i3
+259,spec_ram,4 GB
+259,spec_storage,1 TB NVMe SSD
+260,jenis,Monitor
+260,spec_ukuran_layar,19.5 Inch
+261,jenis,UPS
+262,jenis,Komputer
+262,spec_processor,Intel Core i3
+262,spec_ram,4 GB
+262,spec_storage,512 GB NVMe SSD
+263,jenis,Monitor
+263,spec_ukuran_layar,15.6 Inch
+264,jenis,Komputer
+264,spec_processor,Intel Core i3
+264,spec_ram,4 GB
+264,spec_storage,512 GB NVMe SSD
+265,jenis,Monitor
+265,spec_ukuran_layar,19.5 Inch
+266,jenis,Printer
+266,jenis_printer,LaserJet Monokrom
+266,warna_monokrom,Monokrom (Hitam Putih)
+267,jenis,UPS
+268,jenis,Komputer
+268,spec_processor,Intel Core i3
+268,spec_ram,4 GB
+268,spec_storage,1 TB NVMe SSD
+269,jenis,Monitor
+269,spec_ukuran_layar,19.5 Inch
+270,jenis,Notebook
+270,spec_processor,Intel Core i5
+270,spec_ram,4 GB DDR4
+270,spec_storage,HDD SSD 512GB Solid State Drive
+271,jenis,Komputer
+271,spec_processor,Intel Core i5
+271,spec_ram,4 GB
+271,spec_storage,512 GB NVMe SSD
+272,jenis,Monitor
+272,spec_ukuran_layar,19.5 Inch
+273,jenis,Printer
+273,jenis_printer,Dot Matrix Office
+273,warna_monokrom,Monokrom (Hitam Putih)
+274,jenis,UPS
+275,jenis,Printer
+275,jenis_printer,LaserJet Monokrom
+275,warna_monokrom,Monokrom (Hitam Putih)
+276,jenis,Komputer
+276,spec_processor,AMD Athlon 64 X2 Dual Core
+276,spec_ram,1 GB
+276,spec_storage,40 GB
+277,jenis,Monitor
+277,spec_ukuran_layar,19.5 Inch
+278,jenis,UPS
+279,jenis,Komputer
+279,spec_processor,Intel Core i3
+279,spec_ram,4 GB
+279,spec_storage,512 GB NVMe SSD
+280,jenis,Monitor
+280,spec_ukuran_layar,19.5 Inch
+281,jenis,UPS
+282,jenis,Komputer
+282,spec_processor,Intel Core i5
+282,spec_ram,4 GB
+282,spec_storage,512 GB NVMe SSD
+283,jenis,Monitor
+283,spec_ukuran_layar,19.5 Inch
+284,jenis,Komputer
+284,spec_processor,Intel Core i3
+284,spec_ram,4 GB
+284,spec_storage,512 GB NVMe SSD
+285,jenis,Monitor
+285,spec_ukuran_layar,19.5 Inch
+286,jenis,UPS
+287,jenis,Komputer
+287,spec_processor,Intel Core i7
+287,spec_ram,4 GB
+287,spec_storage,1 TB NVMe SSD
+288,jenis,Monitor
+288,spec_ukuran_layar,19.5 Inch
+289,jenis,UPS
+290,jenis,Komputer
+290,spec_processor,Intel Core i7
+290,spec_ram,16 GB
+290,spec_storage,1 TB NVMe SSD
+291,jenis,Monitor
+291,spec_ukuran_layar,19.5 Inch
+292,jenis,UPS
+293,jenis,Komputer
+293,spec_processor,Intel Core i3
+293,spec_ram,4 GB
+293,spec_storage,512 GB NVMe SSD
+294,jenis,Monitor
+294,spec_ukuran_layar,19.5 Inch
+295,jenis,UPS
+296,jenis,Switch Hub
+296,jumlah_port,16 Port
+297,jenis,Komputer
+297,spec_processor,Intel Core i3
+297,spec_ram,4 GB
+297,spec_storage,512 GB NVMe SSD
+298,jenis,Monitor
+298,spec_ukuran_layar,19.5 Inch
+299,jenis,Printer
+299,jenis_printer,LaserJet Monokrom
+299,warna_monokrom,Monokrom (Hitam Putih)
+300,jenis,UPS
+301,jenis,UPS
+302,jenis,Monitor
+302,spec_ukuran_layar,19.5 Inch
+303,jenis,Switch Hub
+303,jumlah_port,12 Port
+304,jenis,UPS
+305,jenis,UPS
+306,jenis,Komputer
+306,spec_processor,"AMD A10-7850K Radeon R7 , 12 Compute Cores 4C +8G"
+306,spec_ram,8 GB
+306,spec_storage,2 TB
+307,jenis,Monitor
+307,spec_ukuran_layar,21.5 Inch
+308,jenis,Printer
+308,jenis_printer,Ink Tank System
+308,warna_monokrom,Cetak Warna (Color)
+309,jenis,UPS
+310,jenis,Komputer
+310,spec_processor,Intel Core i5
+310,spec_ram,4 GB
+310,spec_storage,512 GB NVMe SSD
+311,jenis,Monitor
+311,spec_ukuran_layar,19.5 Inch
+312,jenis,UPS
+313,jenis,Komputer
+313,spec_processor,Intel Core i5
+313,spec_ram,4 GB
+313,spec_storage,512 GB NVMe SSD
+314,jenis,Monitor
+314,spec_ukuran_layar,19.5 Inch
+315,jenis,Printer
+315,jenis_printer,LaserJet Monokrom
+315,warna_monokrom,Monokrom (Hitam Putih)
+316,jenis,UPS
+317,jenis,Komputer
+317,spec_processor,Intel Core i5
+317,spec_ram,4 GB
+317,spec_storage,512 GB NVMe SSD
+318,jenis,Monitor
+318,spec_ukuran_layar,19.5 Inch
+319,jenis,Printer
+319,jenis_printer,Dot Matrix Office
+319,warna_monokrom,Monokrom (Hitam Putih)
+320,jenis,UPS
+321,jenis,Komputer
+321,spec_processor,Intel Core i3
+321,spec_ram,4 GB
+321,spec_storage,160 GB
+322,jenis,Monitor
+322,spec_ukuran_layar,19.5 Inch
+323,jenis,Komputer
+323,spec_processor,Intel Core i5
+323,spec_ram,4 GB
+323,spec_storage,256 GB NVMe SSD
+324,jenis,Monitor
+324,spec_ukuran_layar,19.5 Inch
+325,jenis,UPS
+326,jenis,Komputer
+326,spec_processor,Intel Core i3
+326,spec_ram,4 GB
+326,spec_storage,256 GB NVMe SSD
+327,jenis,Monitor
+327,spec_ukuran_layar,19.5 Inch
+328,jenis,UPS
+329,jenis,Notebook
+329,spec_processor,Intel Core i5
+329,spec_ram,4 GB DDR4
+329,spec_storage,512 GB NVMe SSD
+330,jenis,Notebook
+331,jenis,Printer
+331,jenis_printer,Ink Tank System
+331,warna_monokrom,Cetak Warna (Color)
+332,jenis,Komputer
+332,spec_processor,Intel Core i3
+332,spec_ram,4 GB
+332,spec_storage,1 TB NVMe SSD
+333,jenis,Monitor
+333,spec_ukuran_layar,19.5 Inch
+334,jenis,UPS
+335,jenis,Komputer
+335,spec_processor,Intel Core i5
+335,spec_ram,4 GB
+335,spec_storage,512 GB NVMe SSD
+336,jenis,Monitor
+336,spec_ukuran_layar,19.5 Inch
+337,jenis,UPS
+338,jenis,Switch Hub
+338,jumlah_port,24 Port
+339,jenis,Printer
+339,jenis_printer,Ink Tank System
+339,warna_monokrom,Cetak Warna (Color)
+340,jenis,Scanner
+341,jenis,Komputer
+341,spec_processor,Intel Core i5
+342,jenis,Komputer
+342,spec_processor,Intel Core i3
+343,jenis,Komputer
+343,spec_processor,Intel Core i3
+344,jenis,Komputer
+344,spec_processor,Intel Core i3
+345,jenis,Komputer
+345,spec_processor,Intel Core i5
+346,jenis,UPS
+347,jenis,Printer
+347,jenis_printer,Ink Tank System
+347,warna_monokrom,Cetak Warna (Color)
+348,jenis,Notebook
+348,spec_processor,Intel Core i7
+348,spec_ram,8 GB DDR4
+348,spec_storage,512 GB NVMe SSD
+349,jenis,UPS
+350,jenis,Notebook
+350,spec_processor,AMD A10-7300 Redeon R6
+350,spec_ram,4 GB DDR4
+350,spec_storage,512 GB NVMe SSD
+351,jenis,Komputer
+352,jenis,Monitor
+352,spec_ukuran_layar,19.5 Inch
+353,jenis,Notebook
+353,spec_processor,Intel Core i5
+353,spec_ram,8 GB DDR4
+353,spec_storage,1 TB NVMe SSD
+354,jenis,Monitor
+354,spec_ukuran_layar,19.5 Inch
+355,jenis,Monitor
+355,spec_ukuran_layar,19.5 Inch
+356,jenis,Notebook
+356,spec_processor,Intel Core i5
+356,spec_ram,4 GB DDR4
+356,spec_storage,512 GB NVMe SSD
+357,jenis,Notebook
+357,spec_processor,Intel Core i5
+357,spec_ram,4 GB DDR4
+357,spec_storage,1 TB NVMe SSD
+358,jenis,Monitor
+358,spec_ukuran_layar,19.5 Inch
+359,jenis,Komputer
+359,spec_processor,Intel Core i5
+359,spec_ram,4 GB
+359,spec_storage,512 GB NVMe SSD
+360,jenis,UPS
+361,jenis,Notebook
+361,spec_processor,Intel Core i5
+361,spec_ram,8 GB DDR4
+361,spec_storage,512 GB NVMe SSD
+362,jenis,Komputer
+362,spec_processor,Intel Core i3
+362,spec_ram,4 GB
+362,spec_storage,512 GB NVMe SSD
+363,jenis,Monitor
+363,spec_ukuran_layar,19.5 Inch
+364,jenis,Notebook
+365,jenis,Notebook
+365,spec_processor,Intel Core i5
+365,spec_ram,8 GB DDR4
+365,spec_storage,1 TB NVMe SSD
+366,jenis,Printer
+366,jenis_printer,Ink Tank System
+366,warna_monokrom,Cetak Warna (Color)
+367,jenis,Notebook
+367,spec_processor,Intel Core i5
+367,spec_ram,6GB
+367,spec_storage,512 GB NVMe SSD
+368,jenis,Notebook
+368,spec_processor,Intel Core i5
+368,spec_ram,4 GB DDR4
+368,spec_storage,1 TB NVMe SSD
+369,jenis,Notebook
+369,spec_processor,Intel Core i5
+369,spec_ram,8 GB DDR4
+369,spec_storage,512 GB NVMe SSD
+370,jenis,Notebook
+370,spec_processor,Intel Core i5
+370,spec_ram,8 GB DDR4
+370,spec_storage,1 TB NVMe SSD
+371,jenis,Notebook
+371,spec_processor,Intel Core i5
+371,spec_ram,8 GB DDR4
+371,spec_storage,1 TB NVMe SSD
+372,jenis,Notebook
+372,spec_processor,Intel Core i5
+372,spec_ram,8 GB DDR4
+372,spec_storage,1 TB NVMe SSD
+373,jenis,Monitor
+373,spec_ukuran_layar,19.5 Inch
+374,jenis,Notebook
+374,spec_processor,Intel Core i5
+374,spec_ram,8 GB DDR4
+374,spec_storage,1 TB NVMe SSD
+375,jenis,Notebook
+375,spec_processor,Intel Core i5
+375,spec_ram,4 GB DDR4
+375,spec_storage,1 TB NVMe SSD
+376,jenis,Notebook
+376,spec_processor,Intel Core i5
+376,spec_ram,4 GB DDR4
+376,spec_storage,512 GB NVMe SSD
+377,jenis,Printer
+377,jenis_printer,LaserJet Monokrom
+377,warna_monokrom,Cetak Warna (Color)
+378,jenis,Notebook
+379,jenis,Notebook
+379,spec_processor,Intel Core i7
+379,spec_ram,4 GB DDR4
+380,jenis,Monitor
+380,spec_ukuran_layar,19.5 Inch
+381,jenis,Komputer
+381,spec_processor,Intel Core i3
+381,spec_ram,8 GB
+381,spec_storage,512 GB NVMe SSD
+382,jenis,UPS
+383,jenis,Monitor
+383,spec_ukuran_layar,19.5 Inch
+384,jenis,Komputer
+384,spec_processor,Intel Core i3
+384,spec_ram,4 GB
+384,spec_storage,512 GB NVMe SSD
+385,jenis,UPS
+386,jenis,Printer
+386,jenis_printer,LaserJet Monokrom
+386,warna_monokrom,Cetak Warna (Color)
+387,jenis,Notebook
+387,spec_processor,Intel Core i5
+387,spec_ram,4 GB DDR4
+387,spec_storage,1 TB NVMe SSD
+388,jenis,Notebook
+388,spec_processor,Intel Core i5
+388,spec_ram,4 GB DDR4
+388,spec_storage,1 TB NVMe SSD
+389,jenis,Printer
+389,jenis_printer,LaserJet Monokrom
+389,warna_monokrom,Monokrom (Hitam Putih)
+390,jenis,Monitor
+390,spec_ukuran_layar,19.5 Inch
+391,jenis,Komputer
+392,jenis,UPS
+393,jenis,Komputer
+393,spec_processor,Intel Core i7
+393,spec_ram,8 GB
+393,spec_storage,2 TB
+394,jenis,UPS
+395,jenis,Monitor
+395,spec_ukuran_layar,21.5 Inch
+396,jenis,Komputer
+396,spec_processor,Intel Core i3
+396,spec_ram,4 GB
+396,spec_storage,512 GB NVMe SSD
+397,jenis,Monitor
+397,spec_ukuran_layar,19.5 Inch
+398,jenis,UPS
+399,jenis,Printer
+399,jenis_printer,Ink Tank System
+399,warna_monokrom,Cetak Warna (Color)
+400,jenis,Komputer
+400,spec_processor,Intel Core i5
+400,spec_ram,4 GB
+400,spec_storage,700 GB
+401,jenis,Monitor
+401,spec_ukuran_layar,19.5 Inch
+402,jenis,UPS
+403,jenis,Notebook
+403,spec_processor,Intel Core i5
+403,spec_ram,4 GB DDR4
+403,spec_storage,1 TB NVMe SSD
+404,jenis,Notebook
+404,spec_processor,Intel Core i5
+404,spec_ram,4 GB DDR4
+404,spec_storage,1 TB NVMe SSD
+405,jenis,Notebook
+405,spec_processor,Intel Core i5
+405,spec_ram,4 GB DDR4
+405,spec_storage,1 TB NVMe SSD
+406,jenis,Notebook
+406,spec_processor,Intel Core i5
+406,spec_ram,4 GB DDR4
+406,spec_storage,1 TB NVMe SSD
+407,jenis,Notebook
+407,spec_processor,Intel Core i5
+407,spec_ram,4 GB DDR4
+407,spec_storage,121 GB
+408,jenis,Komputer
+408,spec_processor,Intel Core i5
+408,spec_ram,4 GB
+408,spec_storage,512 GB NVMe SSD
+409,jenis,Monitor
+409,spec_ukuran_layar,19.5 Inch
+410,jenis,Printer
+410,jenis_printer,LaserJet Monokrom
+410,warna_monokrom,Monokrom (Hitam Putih)
+411,jenis,Notebook
+411,spec_processor,Intel Core i3
+411,spec_ram,4 GB DDR4
+411,spec_storage,512 GB NVMe SSD
+412,jenis,Notebook
+412,spec_processor,Intel Core i7
+412,spec_ram,8 GB DDR4
+412,spec_storage,1 TB NVMe SSD
+413,jenis,Printer
+413,jenis_printer,Ink Tank System
+413,warna_monokrom,Cetak Warna (Color)
+414,jenis,Monitor
+414,spec_ukuran_layar,19.5 Inch
+415,jenis,Komputer
+415,spec_processor,Intel Core i3
+415,spec_ram,4 GB
+415,spec_storage,1 TB NVMe SSD
+416,jenis,UPS
+417,jenis,Printer
+417,jenis_printer,Ink Tank System
+417,warna_monokrom,Cetak Warna (Color)
+418,jenis,Monitor
+418,spec_ukuran_layar,19.5 Inch
+419,jenis,UPS
+420,jenis,Komputer
+420,spec_processor,Intel Core i3
+420,spec_ram,4 GB
+420,spec_storage,1 TB NVMe SSD
+421,jenis,UPS
+422,jenis,UPS
+423,jenis,Monitor
+423,spec_ukuran_layar,19.5 Inch
+424,jenis,Komputer
+424,spec_processor,Intel Core i3
+424,spec_ram,4 GB
+424,spec_storage,1 TB NVMe SSD
+425,jenis,Monitor
+425,spec_ukuran_layar,19.5 Inch
+426,jenis,Komputer
+426,spec_processor,Intel Core i3
+426,spec_ram,4 GB
+426,spec_storage,512 GB NVMe SSD
+427,jenis,Monitor
+427,spec_ukuran_layar,19.5 Inch
+428,jenis,Komputer
+428,spec_processor,Intel Core i3
+428,spec_ram,4 GB
+428,spec_storage,256 GB NVMe SSD
+429,jenis,Monitor
+429,spec_ukuran_layar,19.5 Inch
+430,jenis,Komputer
+430,spec_processor,Intel Core i3
+430,spec_ram,4 GB
+430,spec_storage,512 GB NVMe SSD
+431,jenis,UPS
+432,jenis,Monitor
+432,spec_ukuran_layar,19.5 Inch
+433,jenis,UPS
+434,jenis,Printer
+434,jenis_printer,Ink Tank System
+434,warna_monokrom,Cetak Warna (Color)
+435,jenis,Komputer
+435,spec_processor,Intel Core i5
+435,spec_ram,4 GB
+435,spec_storage,512 GB NVMe SSD
+436,jenis,Monitor
+436,spec_ukuran_layar,19.5 Inch
+437,jenis,Komputer
+437,spec_processor,Intel Core i3
+437,spec_ram,4 GB
+437,spec_storage,512 GB NVMe SSD
+438,jenis,Monitor
+438,spec_ukuran_layar,19.5 Inch
+439,jenis,UPS
+440,jenis,Komputer
+440,spec_processor,Intel Core i3
+440,spec_ram,4 GB
+440,spec_storage,512 GB NVMe SSD
+441,jenis,Monitor
+441,spec_ukuran_layar,19.5 Inch
+442,jenis,Printer
+442,jenis_printer,LaserJet Monokrom
+442,warna_monokrom,Monokrom (Hitam Putih)
+443,jenis,UPS
+444,jenis,Komputer
+444,spec_processor,Intel Core i3
+444,spec_ram,4 GB
+444,spec_storage,512 GB NVMe SSD
+445,jenis,Monitor
+445,spec_ukuran_layar,19.5 Inch
+446,jenis,UPS
+447,jenis,Komputer
+447,spec_processor,Intel Core i3
+447,spec_ram,4 GB
+447,spec_storage,512 GB NVMe SSD
+448,jenis,Monitor
+448,spec_ukuran_layar,19.5 Inch
+449,jenis,UPS
+450,jenis,Scanner
+451,jenis,Komputer
+451,spec_processor,Intel Core i5
+451,spec_ram,4 GB
+451,spec_storage,512 GB NVMe SSD
+452,jenis,Monitor
+452,spec_ukuran_layar,19.5 Inch
+453,jenis,Printer
+453,jenis_printer,Dot Matrix Office
+453,warna_monokrom,Monokrom (Hitam Putih)
+454,jenis,UPS
+455,jenis,Komputer
+455,spec_processor,Intel Core i3
+455,spec_ram,4 GB
+455,spec_storage,512 GB NVMe SSD
+456,jenis,Monitor
+456,spec_ukuran_layar,19.5 Inch
+457,jenis,Printer
+457,jenis_printer,Ink Tank System
+457,warna_monokrom,Cetak Warna (Color)
+458,jenis,UPS
+459,jenis,UPS
+460,jenis,Komputer
+460,spec_processor,Intel Core i3
+460,spec_ram,4 GB
+460,spec_storage,256 GB NVMe SSD
+461,jenis,Monitor
+461,spec_ukuran_layar,19.5 Inch
+462,jenis,UPS
+463,jenis,Switch Hub
+463,jumlah_port,16 Port
+464,jenis,Notebook
+464,spec_processor,Intel Core i5
+464,spec_ram,4 GB DDR4
+464,spec_storage,512 GB NVMe SSD
+465,jenis,Notebook
+465,spec_processor,Intel Core i5
+465,spec_ram,4 GB DDR4
+465,spec_storage,512 GB NVMe SSD
+466,jenis,Komputer
+466,spec_processor,Intel Core i5
+466,spec_ram,4 GB
+466,spec_storage,512 GB NVMe SSD
+467,jenis,Monitor
+467,spec_ukuran_layar,19.5 Inch
+468,jenis,Printer
+468,jenis_printer,Dot Matrix Office
+468,warna_monokrom,Monokrom (Hitam Putih)
+469,jenis,UPS
+470,jenis,Komputer
+470,spec_processor,Intel Core i5
+470,spec_ram,4 GB
+470,spec_storage,512 GB NVMe SSD
+471,jenis,Monitor
+471,spec_ukuran_layar,19.5 Inch
+472,jenis,Printer
+472,jenis_printer,LaserJet Monokrom
+472,warna_monokrom,Monokrom (Hitam Putih)
+473,jenis,UPS
+474,jenis,Komputer
+474,spec_processor,Intel Core i3
+474,spec_ram,4 GB
+474,spec_storage,512 GB NVMe SSD
+475,jenis,Monitor
+475,spec_ukuran_layar,19.5 Inch
+476,jenis,Printer
+476,jenis_printer,LaserJet Monokrom
+476,warna_monokrom,Monokrom (Hitam Putih)
+477,jenis,UPS
+478,jenis,Scanner
+479,jenis,Komputer
+479,spec_processor,Intel Core i5
+479,spec_ram,4 GB
+479,spec_storage,512 GB NVMe SSD
+480,jenis,Monitor
+480,spec_ukuran_layar,19.5 Inch
+481,jenis,Printer
+481,jenis_printer,LaserJet Monokrom
+481,warna_monokrom,Monokrom (Hitam Putih)
+482,jenis,UPS
+483,jenis,Notebook
+483,spec_processor,Intel Core i5
+483,spec_ram,4 GB DDR4
+483,spec_storage,512 GB NVMe SSD
+484,jenis,Notebook
+484,spec_processor,Intel Core i5
+484,spec_ram,4 GB DDR4
+484,spec_storage,512 GB NVMe SSD
+485,jenis,Komputer
+485,spec_processor,Intel Core i3
+485,spec_ram,4 GB
+485,spec_storage,1 TB NVMe SSD
+486,jenis,Monitor
+486,spec_ukuran_layar,19.5 Inch
+487,jenis,Notebook
+487,spec_processor,Intel Core i5
+487,spec_ram,8 GB DDR4
+487,spec_storage,512 GB NVMe SSD
+488,jenis,Komputer
+488,spec_processor,Intel Core i5
+488,spec_ram,4 GB
+488,spec_storage,480 GB
+489,jenis,Monitor
+489,spec_ukuran_layar,19.5 Inch
+490,jenis,Komputer
+490,spec_processor,Intel Core i5
+490,spec_ram,4 GB
+490,spec_storage,512 GB NVMe SSD
+491,jenis,Monitor
+491,spec_ukuran_layar,19.5 Inch
+492,jenis,Printer
+492,jenis_printer,Dot Matrix Office
+492,warna_monokrom,Monokrom (Hitam Putih)
+493,jenis,UPS
+494,jenis,Komputer
+494,spec_processor,Intel Core i3
+494,spec_ram,4 GB
+494,spec_storage,1 TB NVMe SSD
+495,jenis,Monitor
+495,spec_ukuran_layar,19.5 Inch
+496,jenis,Printer
+496,jenis_printer,LaserJet Monokrom
+496,warna_monokrom,Monokrom (Hitam Putih)
+497,jenis,UPS
+498,jenis,Komputer
+498,spec_processor,Intel Core i3
+498,spec_ram,4 GB
+498,spec_storage,512 GB NVMe SSD
+499,jenis,Monitor
+499,spec_ukuran_layar,19.5 Inch
+500,jenis,UPS
+501,jenis,Komputer
+501,spec_processor,Intel Core i5
+501,spec_ram,4 GB
+501,spec_storage,512 GB NVMe SSD
+502,jenis,Monitor
+502,spec_ukuran_layar,19.5 Inch
+503,jenis,Printer
+503,jenis_printer,LaserJet Monokrom
+503,warna_monokrom,Monokrom (Hitam Putih)
+504,jenis,UPS
+505,jenis,Komputer
+505,spec_processor,Intel Core i3
+505,spec_ram,4 GB
+505,spec_storage,512 GB NVMe SSD
+506,jenis,Monitor
+506,spec_ukuran_layar,19.5 Inch
+507,jenis,Monitor
+507,spec_ukuran_layar,19.5 Inch
+508,jenis,Switch Hub
+508,jumlah_port,24 Port
+509,jenis,Switch Hub
+509,jumlah_port,8 Port
+510,jenis,Switch Hub
+510,jumlah_port,16 Port
+511,jenis,Monitor
+511,spec_ukuran_layar,19.5 Inch
+512,jenis,UPS
+513,jenis,UPS
+514,jenis,Komputer
+514,spec_processor,Intel Core i5
+514,spec_ram,4 GB
+514,spec_storage,512 GB NVMe SSD
+515,jenis,Monitor
+515,spec_ukuran_layar,19.5 Inch
+516,jenis,Printer
+516,jenis_printer,LaserJet Monokrom
+516,warna_monokrom,Monokrom (Hitam Putih)
+517,jenis,UPS
+518,jenis,Scanner
+519,jenis,Komputer
+519,spec_processor,Intel Core i5
+519,spec_ram,4 GB
+519,spec_storage,512 GB NVMe SSD
+520,jenis,Monitor
+520,spec_ukuran_layar,19.5 Inch
+521,jenis,UPS
+522,jenis,Komputer
+522,spec_processor,Intel Core i3
+522,spec_ram,4 GB
+522,spec_storage,512 GB NVMe SSD
+523,jenis,Monitor
+523,spec_ukuran_layar,19.5 Inch
+524,jenis,Printer
+524,jenis_printer,Ink Tank System
+524,warna_monokrom,Cetak Warna (Color)
+525,jenis,UPS
+526,jenis,UPS
+527,jenis,Notebook
+527,spec_processor,Intel Core i5
+527,spec_ram,4 GB DDR4
+527,spec_storage,1 TB NVMe SSD
+528,jenis,UPS
+529,jenis,Komputer
+529,spec_processor,Intel Core i5
+529,spec_ram,4 GB
+529,spec_storage,512 GB NVMe SSD
+530,jenis,Monitor
+530,spec_ukuran_layar,19.5 Inch
+531,jenis,Printer
+531,jenis_printer,LaserJet Monokrom
+531,warna_monokrom,Monokrom (Hitam Putih)
+532,jenis,Komputer
+532,spec_processor,Intel Core i5
+532,spec_ram,4 GB
+532,spec_storage,512 GB NVMe SSD
+533,jenis,Monitor
+533,spec_ukuran_layar,19.5 Inch
+534,jenis,Printer
+534,jenis_printer,Dot Matrix Office
+534,warna_monokrom,Monokrom (Hitam Putih)
+535,jenis,UPS
+536,jenis,Komputer
+536,spec_processor,Intel Core i3
+536,spec_ram,4 GB
+536,spec_storage,512 GB NVMe SSD
+537,jenis,Monitor
+537,spec_ukuran_layar,19.5 Inch
+538,jenis,Printer
+538,jenis_printer,Dot Matrix Office
+538,warna_monokrom,Monokrom (Hitam Putih)
+539,jenis,UPS
+540,jenis,Komputer
+540,spec_processor,Intel Core i3
+540,spec_ram,4 GB
+540,spec_storage,256 GB NVMe SSD
+541,jenis,Monitor
+541,spec_ukuran_layar,19.5 Inch
+542,jenis,Printer
+542,jenis_printer,LaserJet Monokrom
+542,warna_monokrom,Monokrom (Hitam Putih)
+543,jenis,UPS
+544,jenis,Komputer
+544,spec_processor,Intel Core i5
+544,spec_ram,4 GB
+544,spec_storage,512 GB NVMe SSD
+545,jenis,Monitor
+545,spec_ukuran_layar,19.5 Inch
+546,jenis,Printer
+546,jenis_printer,Ink Tank System
+546,warna_monokrom,Cetak Warna (Color)
+547,jenis,UPS
+548,jenis,Komputer
+548,spec_processor,Intel Core i5
+548,spec_ram,4 GB
+548,spec_storage,512 GB NVMe SSD
+549,jenis,Monitor
+549,spec_ukuran_layar,19.5 Inch
+550,jenis,UPS
+551,jenis,Komputer
+551,spec_processor,Intel Core i5
+551,spec_ram,4 GB
+551,spec_storage,512 GB NVMe SSD
+552,jenis,Monitor
+552,spec_ukuran_layar,19.5 Inch
+553,jenis,UPS
+554,jenis,UPS
+555,jenis,Switch Hub
+555,jumlah_port,24 Port
+556,jenis,Komputer
+556,spec_processor,Intel Core i5
+556,spec_ram,4 GB
+556,spec_storage,512 GB NVMe SSD
+557,jenis,Monitor
+557,spec_ukuran_layar,19.5 Inch
+558,jenis,Printer
+558,jenis_printer,Dot Matrix Office
+558,warna_monokrom,Monokrom (Hitam Putih)
+559,jenis,UPS
+560,jenis,Komputer
+560,spec_processor,Intelcore (TM)2 Duo- E7500
+560,spec_ram,4 GB
+561,jenis,Monitor
+561,spec_ukuran_layar,19.5 Inch
+562,jenis,Komputer
+562,spec_processor,Intel Core i3
+562,spec_ram,3GB (2 slot)
+562,spec_storage,256 GB NVMe SSD
+563,jenis,Monitor
+563,spec_ukuran_layar,15.6 Inch
+564,jenis,Notebook
+564,spec_processor,Intel Core i5
+564,spec_ram,4 GB DDR4
+564,spec_storage,512 GB NVMe SSD
+565,jenis,Printer
+565,jenis_printer,Ink Tank System
+565,warna_monokrom,Cetak Warna (Color)
+566,jenis,Komputer
+566,spec_processor,Intel Core i3
+566,spec_ram,4 GB
+566,spec_storage,512 GB NVMe SSD
+567,jenis,Monitor
+567,spec_ukuran_layar,19.5 Inch
+568,jenis,UPS
+569,jenis,Komputer
+569,spec_processor,Intel Core i3
+569,spec_ram,4 GB
+569,spec_storage,512 GB NVMe SSD
+570,jenis,Monitor
+570,spec_ukuran_layar,19.5 Inch
+571,jenis,Printer
+571,jenis_printer,LaserJet Monokrom
+571,warna_monokrom,Monokrom (Hitam Putih)
+572,jenis,UPS
+573,jenis,Komputer
+573,spec_processor,Intel Core i3
+573,spec_ram,3 GB (2 slot)
+573,spec_storage,256 GB NVMe SSD
+574,jenis,Monitor
+574,spec_ukuran_layar,19.5 Inch
+575,jenis,Printer
+575,jenis_printer,Ink Tank System
+575,warna_monokrom,Cetak Warna (Color)
+576,jenis,Printer
+576,jenis_printer,LaserJet Monokrom
+576,warna_monokrom,Monokrom (Hitam Putih)
+577,jenis,Komputer
+577,spec_processor,Intel Core i3
+577,spec_ram,4 GB
+577,spec_storage,512 GB NVMe SSD
+578,jenis,UPS
+579,jenis,Printer
+579,jenis_printer,Dot Matrix Office
+579,warna_monokrom,Monokrom (Hitam Putih)
+580,jenis,Monitor
+580,spec_ukuran_layar,19.5 Inch
+581,jenis,Komputer
+581,spec_processor,Intel Core i3
+581,spec_ram,4 GB
+581,spec_storage,1 TB NVMe SSD
+582,jenis,Monitor
+582,spec_ukuran_layar,19.5 Inch
+583,jenis,Komputer
+583,spec_processor,Intel Core i5
+583,spec_ram,4 GB
+583,spec_storage,1 TB NVMe SSD
+584,jenis,UPS
+585,jenis,Monitor
+585,spec_ukuran_layar,19.5 Inch
+586,jenis,Komputer
+586,spec_processor,Intel Core i5
+586,spec_ram,4 GB
+586,spec_storage,1 TB NVMe SSD
+587,jenis,UPS
+588,jenis,Monitor
+588,spec_ukuran_layar,19.5 Inch
+589,jenis,Komputer
+589,spec_processor,Intel Core i5
+589,spec_ram,4 GB
+589,spec_storage,256 GB NVMe SSD
+590,jenis,UPS
+591,jenis,Monitor
+591,spec_ukuran_layar,19.5 Inch
+592,jenis,Komputer
+592,spec_processor,Intel Core i3
+592,spec_ram,4 GB
+592,spec_storage,512 GB NVMe SSD
+593,jenis,UPS
+594,jenis,UPS
+595,jenis,Komputer
+595,spec_processor,Intel Core i5
+595,spec_ram,4 GB
+595,spec_storage,512 GB NVMe SSD
+596,jenis,Monitor
+596,spec_ukuran_layar,19.5 Inch
+597,jenis,Monitor
+597,spec_ukuran_layar,19.5 Inch
+598,jenis,UPS
+599,jenis,Komputer
+599,spec_processor,Intel Core i5
+599,spec_ram,4 GB
+599,spec_storage,512 GB NVMe SSD
+600,jenis,Monitor
+600,spec_ukuran_layar,19.5 Inch
+601,jenis,Komputer
+601,spec_processor,Intel Core i5
+601,spec_ram,4 GB
+601,spec_storage,512 GB NVMe SSD
+602,jenis,Monitor
+602,spec_ukuran_layar,19.5 Inch
+603,jenis,UPS
+604,jenis,Printer
+604,jenis_printer,Ink Tank System
+604,warna_monokrom,Cetak Warna (Color)
+605,jenis,Printer
+605,jenis_printer,LaserJet Monokrom
+605,warna_monokrom,Monokrom (Hitam Putih)
+606,jenis,Monitor
+606,spec_ukuran_layar,19.5 Inch
+607,jenis,Komputer
+607,spec_processor,Intel Core i5
+607,spec_ram,4 GB
+607,spec_storage,512 GB NVMe SSD
+608,jenis,UPS
+609,jenis,Monitor
+609,spec_ukuran_layar,19.5 Inch
+610,jenis,Komputer
+610,spec_processor,Intel Core i5
+610,spec_ram,4 GB
+610,spec_storage,512 GB NVMe SSD
+611,jenis,UPS
+612,jenis,UPS
+613,jenis,Komputer
+613,spec_processor,Intel Core i3
+613,spec_ram,4 GB
+613,spec_storage,1 TB NVMe SSD
+614,jenis,Monitor
+614,spec_ukuran_layar,19.5 Inch
+615,jenis,Monitor
+615,spec_ukuran_layar,19.5 Inch
+616,jenis,Komputer
+616,spec_processor,Intel Core i3
+616,spec_ram,4 GB
+616,spec_storage,512 GB NVMe SSD
+617,jenis,UPS
+618,jenis,Printer
+618,jenis_printer,LaserJet Monokrom
+618,warna_monokrom,Monokrom (Hitam Putih)
+619,jenis,Monitor
+619,spec_ukuran_layar,19.5 Inch
+620,jenis,Komputer
+620,spec_processor,Intel Core i5
+620,spec_ram,4 GB
+620,spec_storage,1 TB NVMe SSD
+621,jenis,UPS
+622,jenis,UPS
+623,jenis,UPS
+624,jenis,UPS
+625,jenis,Komputer
+625,spec_processor,Intel Core i3
+625,spec_ram,4 GB
+625,spec_storage,512 GB NVMe SSD
+626,jenis,Monitor
+626,spec_ukuran_layar,19.5 Inch
+627,jenis,UPS
+628,jenis,Monitor
+628,spec_ukuran_layar,19.5 Inch
+629,jenis,Komputer
+629,spec_processor,Intel Core i3
+629,spec_ram,4 GB
+629,spec_storage,512 GB NVMe SSD
+630,jenis,UPS
+631,jenis,Printer
+631,jenis_printer,LaserJet Monokrom
+631,warna_monokrom,Monokrom (Hitam Putih)
+632,jenis,Monitor
+632,spec_ukuran_layar,19.5 Inch
+633,jenis,Komputer
+633,spec_processor,Intel Core i5
+633,spec_ram,4 GB
+633,spec_storage,512 GB NVMe SSD
+634,jenis,UPS
+635,jenis,Monitor
+635,spec_ukuran_layar,19.5 Inch
+636,jenis,Printer
+636,jenis_printer,Dot Matrix Office
+636,warna_monokrom,Monokrom (Hitam Putih)
+637,jenis,Komputer
+637,spec_processor,Intel Core i5
+637,spec_ram,4 GB
+637,spec_storage,512 GB NVMe SSD
+638,jenis,Komputer
+638,spec_processor,Intel Core i3
+638,spec_ram,4 GB
+638,spec_storage,512 GB NVMe SSD
+639,jenis,Printer
+639,jenis_printer,Dot Matrix Office
+639,warna_monokrom,Monokrom (Hitam Putih)
+640,jenis,Printer
+640,jenis_printer,LaserJet Monokrom
+640,warna_monokrom,Monokrom (Hitam Putih)
+641,jenis,Monitor
+641,spec_ukuran_layar,19.5 Inch
+642,jenis,Printer
+642,jenis_printer,Dot Matrix Office
+642,warna_monokrom,Monokrom (Hitam Putih)
+643,jenis,Monitor
+643,spec_ukuran_layar,19.5 Inch
+644,jenis,Komputer
+644,spec_ram,4 GB
+644,spec_storage,512 GB NVMe SSD
+645,jenis,UPS
+646,jenis,Monitor
+646,spec_ukuran_layar,19.5 Inch
+647,jenis,UPS
+648,jenis,Monitor
+648,spec_ukuran_layar,19.5 Inch
+649,jenis,Komputer
+649,spec_processor,Intel Core i3
+649,spec_ram,4 GB
+649,spec_storage,512 GB NVMe SSD
+650,jenis,Komputer
+650,spec_processor,Intel Core i3
+650,spec_ram,4 GB
+650,spec_storage,512 GB NVMe SSD
+651,jenis,UPS
+652,jenis,UPS
+653,jenis,Monitor
+653,spec_ukuran_layar,19.5 Inch
+654,jenis,Komputer
+654,spec_processor,Intel Core i5
+654,spec_ram,4 GB
+654,spec_storage,512 GB NVMe SSD
+655,jenis,Notebook
+655,spec_processor,Intel Core i5
+655,spec_ram,4 GB DDR4
+655,spec_storage,1 TB NVMe SSD
+656,jenis,Komputer
+656,spec_processor,Intel Core i5
+656,spec_ram,4 GB
+656,spec_storage,512 GB NVMe SSD
+657,jenis,UPS
+658,jenis,Monitor
+658,spec_ukuran_layar,19.5 Inch
+659,jenis,UPS
+660,jenis,Monitor
+660,spec_ukuran_layar,19.5 Inch
+661,jenis,Printer
+661,jenis_printer,LaserJet Monokrom
+661,warna_monokrom,Monokrom (Hitam Putih)
+662,jenis,Monitor
+662,spec_ukuran_layar,19.5 Inch
+663,jenis,UPS
+664,jenis,Komputer
+664,spec_processor,Intel Core i3
+664,spec_ram,4 GB
+664,spec_storage,1 TB NVMe SSD
+665,jenis,Komputer
+665,spec_processor,Intel Core i3
+665,spec_ram,4 GB
+665,spec_storage,512 GB NVMe SSD
+666,jenis,UPS
+667,jenis,Monitor
+667,spec_ukuran_layar,19.5 Inch
+668,jenis,Komputer
+668,spec_processor,Intel core 2 Duo
+668,spec_ram,1 GB
+668,spec_storage,256 GB NVMe SSD
+669,jenis,UPS
+670,jenis,Komputer
+670,spec_processor,Intel Core i5
+670,spec_ram,4 GB
+670,spec_storage,512 GB NVMe SSD
+671,jenis,Monitor
+671,spec_ukuran_layar,19.5 Inch
+672,jenis,Printer
+672,jenis_printer,LaserJet Monokrom
+672,warna_monokrom,Monokrom (Hitam Putih)
+673,jenis,UPS
+674,jenis,Komputer
+674,spec_processor,Intel Core i3
+674,spec_ram,4 GB
+674,spec_storage,256 GB NVMe SSD
+675,jenis,UPS
+676,jenis,Monitor
+676,spec_ukuran_layar,19.5 Inch
+677,jenis,Monitor
+677,spec_ukuran_layar,19.5 Inch
+678,jenis,Printer
+678,jenis_printer,LaserJet Monokrom
+678,warna_monokrom,Cetak Warna (Color)
+679,jenis,Komputer
+679,spec_processor,Intel Core i5
+679,spec_ram,4 GB
+679,spec_storage,256 GB NVMe SSD
+680,jenis,Notebook
+680,spec_processor,Intel Core i5
+680,spec_ram,1 TB
+680,spec_storage,4 GB
+681,jenis,Notebook
+681,spec_processor,Intel Core i5
+681,spec_ram,4 GB DDR4
+681,spec_storage,512 GB NVMe SSD
+682,jenis,Notebook
+682,spec_processor,Intel Core i5
+682,spec_ram,4 GB DDR4
+682,spec_storage,512 GB NVMe SSD
+683,jenis,Notebook
+683,spec_processor,Intel Core i5
+683,spec_ram,4 GB DDR4
+683,spec_storage,512 GB NVMe SSD
+684,jenis,UPS
+685,jenis,Notebook
+685,spec_processor,Intel Core i7
+685,spec_ram,8 GB DDR4
+685,spec_storage,512 GB NVMe SSD
+686,jenis,Monitor
+686,spec_ukuran_layar,19.5 Inch
+687,jenis,Komputer
+687,spec_processor,Intel Core i3
+687,spec_ram,4 GB
+687,spec_storage,512 GB NVMe SSD
+688,jenis,Komputer
+688,spec_processor,Intel Core i3
+688,spec_ram,4 GB
+688,spec_storage,512 GB NVMe SSD
+689,jenis,Printer
+689,jenis_printer,Dot Matrix Office
+689,warna_monokrom,Monokrom (Hitam Putih)
+690,jenis,UPS
+691,jenis,Monitor
+691,spec_ukuran_layar,19.5 Inch
+692,jenis,Printer
+692,jenis_printer,LaserJet Monokrom
+692,warna_monokrom,Monokrom (Hitam Putih)
+693,jenis,Monitor
+693,spec_ukuran_layar,19.5 Inch
+694,jenis,UPS
+695,jenis,Komputer
+695,spec_processor,Intel Core i3
+695,spec_ram,4 GB
+695,spec_storage,512 GB NVMe SSD
+696,jenis,Komputer
+696,spec_processor,Intel Core i5
+696,spec_ram,4 GB
+696,spec_storage,512 GB NVMe SSD
+697,jenis,UPS
+698,jenis,UPS
+699,jenis,Monitor
+699,spec_ukuran_layar,19.5 Inch
+700,jenis,Komputer
+700,spec_processor,Intel Core i5
+700,spec_ram,4 GB
+700,spec_storage,512 GB NVMe SSD
+701,jenis,Komputer
+701,spec_processor,Intel Core i5
+701,spec_ram,4 GB
+701,spec_storage,512 GB NVMe SSD
+702,jenis,Monitor
+702,spec_ukuran_layar,19.5 Inch
+703,jenis,UPS
+704,jenis,Komputer
+704,spec_processor,Intel Core i3
+704,spec_ram,4 GB
+704,spec_storage,512 GB NVMe SSD
+705,jenis,UPS
+706,jenis,Monitor
+706,spec_ukuran_layar,19.5 Inch
+707,jenis,UPS
+708,jenis,Monitor
+708,spec_ukuran_layar,19.5 Inch
+709,jenis,Printer
+709,jenis_printer,LaserJet Monokrom
+709,warna_monokrom,Monokrom (Hitam Putih)
+710,jenis,Komputer
+710,spec_processor,Intel Core i5
+710,spec_ram,4 GB
+710,spec_storage,512 GB NVMe SSD
+711,jenis,UPS
+712,jenis,Monitor
+712,spec_ukuran_layar,19.5 Inch
+713,jenis,Printer
+713,jenis_printer,Ink Tank System
+713,warna_monokrom,Cetak Warna (Color)
+714,jenis,Monitor
+714,spec_ukuran_layar,19.5 Inch
+715,jenis,Komputer
+715,spec_processor,Intel Core i5
+715,spec_ram,4 GB
+715,spec_storage,512 GB NVMe SSD
+716,jenis,UPS
+717,jenis,Komputer
+717,spec_processor,Intelcoe 2-Duo E700 2.80GHz
+717,spec_ram,4 GB
+717,spec_storage,512 GB NVMe SSD
+718,jenis,Monitor
+718,spec_ukuran_layar,15.6 Inch
+719,jenis,Monitor
+719,spec_ukuran_layar,19.5 Inch
+720,jenis,Komputer
+720,spec_processor,Intel Core i3
+720,spec_ram,4 GB
+720,spec_storage,512 GB NVMe SSD
+721,jenis,Monitor
+721,spec_ukuran_layar,19.5 Inch
+722,jenis,Komputer
+722,spec_processor,Intel Core i5
+722,spec_ram,4 GB
+722,spec_storage,512 GB NVMe SSD
+723,jenis,Monitor
+723,spec_ukuran_layar,19.5 Inch
+724,jenis,Printer
+724,jenis_printer,LaserJet Monokrom
+724,warna_monokrom,Monokrom (Hitam Putih)
+725,jenis,Komputer
+725,spec_processor,Intel Core i3
+725,spec_ram,4 GB
+725,spec_storage,512 GB NVMe SSD
+726,jenis,Monitor
+726,spec_ukuran_layar,19.5 Inch
+727,jenis,UPS
+728,jenis,Komputer
+728,spec_processor,Intel Core i5
+728,spec_ram,4 GB
+728,spec_storage,1 TB NVMe SSD
+729,jenis,Monitor
+729,spec_ukuran_layar,19.5 Inch
+730,jenis,Monitor
+730,spec_ukuran_layar,19.5 Inch
+731,jenis,Komputer
+731,spec_processor,Intel Core i3
+731,spec_ram,4 GB
+731,spec_storage,1 TB NVMe SSD
+732,jenis,Monitor
+732,spec_ukuran_layar,19.5 Inch
+733,jenis,Komputer
+733,spec_processor,Intel Core i3
+733,spec_ram,4 GB
+733,spec_storage,512 GB NVMe SSD
+734,jenis,Monitor
+734,spec_ukuran_layar,19.5 Inch
+735,jenis,UPS
+736,jenis,Komputer
+736,spec_processor,Intel Core i5
+736,spec_ram,4 GB
+736,spec_storage,512 GB NVMe SSD
+737,jenis,Monitor
+737,spec_ukuran_layar,19.5 Inch
+738,jenis,Printer
+738,jenis_printer,Ink Tank System
+738,warna_monokrom,Cetak Warna (Color)
+739,jenis,UPS
+740,jenis,Komputer
+740,spec_processor,Intel Core i5
+740,spec_ram,4 GB
+740,spec_storage,512 GB NVMe SSD
+741,jenis,Monitor
+741,spec_ukuran_layar,19.5 Inch
+742,jenis,UPS
+743,jenis,Komputer
+743,spec_processor,Intel Core i5
+743,spec_ram,4 GB
+743,spec_storage,512 GB NVMe SSD
+744,jenis,Monitor
+744,spec_ukuran_layar,19.5 Inch
+745,jenis,UPS
+746,jenis,Komputer
+746,spec_processor,Intel Core i5
+746,spec_ram,4 GB
+746,spec_storage,512 GB NVMe SSD
+747,jenis,Monitor
+747,spec_ukuran_layar,19.5 Inch
+748,jenis,UPS
+749,jenis,Komputer
+749,spec_processor,Intel Core i3
+749,spec_ram,4 GB
+749,spec_storage,512 GB NVMe SSD
+750,jenis,Monitor
+750,spec_ukuran_layar,19.5 Inch
+751,jenis,UPS
+752,jenis,Komputer
+752,spec_processor,Intel Core i3
+752,spec_ram,4 GB
+752,spec_storage,1 TB NVMe SSD
+753,jenis,Monitor
+753,spec_ukuran_layar,19.5 Inch
+754,jenis,Printer
+754,jenis_printer,LaserJet Monokrom
+754,warna_monokrom,Monokrom (Hitam Putih)
+755,jenis,Komputer
+755,spec_processor,Intel Core i5
+755,spec_ram,4 GB
+755,spec_storage,512 GB NVMe SSD
+756,jenis,Monitor
+756,spec_ukuran_layar,19.5 Inch
+757,jenis,UPS
+758,jenis,Komputer
+758,spec_processor,Intel Core i5
+758,spec_ram,4 GB
+758,spec_storage,512 GB NVMe SSD
+759,jenis,Monitor
+759,spec_ukuran_layar,19.5 Inch
+760,jenis,Printer
+760,jenis_printer,LaserJet Monokrom
+760,warna_monokrom,Monokrom (Hitam Putih)
+761,jenis,UPS
+762,jenis,Komputer
+762,spec_processor,Intel Core i3
+762,spec_ram,4 GB
+762,spec_storage,512 GB NVMe SSD
+763,jenis,Monitor
+763,spec_ukuran_layar,19.5 Inch
+764,jenis,Printer
+764,jenis_printer,LaserJet Monokrom
+764,warna_monokrom,Monokrom (Hitam Putih)
+765,jenis,UPS
+766,jenis,UPS
+767,jenis,Komputer
+767,spec_processor,AMD Radeon A8-7600
+767,spec_ram,4 GB
+767,spec_storage,512 GB NVMe SSD
+768,jenis,Monitor
+768,spec_ukuran_layar,19.5 Inch
+769,jenis,Printer
+769,jenis_printer,LaserJet Monokrom
+769,warna_monokrom,Monokrom (Hitam Putih)
+770,jenis,Switch Hub
+770,jumlah_port,16 Port
+770,kecepatan_port,10/100/1000 Mbps Gigabit
+771,jenis,Komputer
+771,spec_processor,Intel Core i5
+771,spec_ram,4 GB
+771,spec_storage,512 GB NVMe SSD
+772,jenis,Monitor
+772,spec_ukuran_layar,19.5 Inch
+773,jenis,Komputer
+773,spec_processor,Intel Core i3
+773,spec_ram,4 GB
+773,spec_storage,512 GB NVMe SSD
+774,jenis,Monitor
+774,spec_ukuran_layar,19.5 Inch
+775,jenis,Monitor
+775,spec_ukuran_layar,19.5 Inch
+776,jenis,Komputer
+776,spec_processor,Intel Core i3
+776,spec_ram,4 GB
+776,spec_storage,512 GB NVMe SSD
+777,jenis,Monitor
+777,spec_ukuran_layar,19.5 Inch
+778,jenis,Notebook
+778,spec_processor,Intel Core i3
+778,spec_ram,4 GB DDR4
+778,spec_storage,512 GB NVMe SSD
+779,jenis,Komputer
+779,spec_processor,Intel Core i5
+779,spec_ram,4 GB
+779,spec_storage,512 GB NVMe SSD
+780,jenis,Monitor
+780,spec_ukuran_layar,19.5 Inch
+781,jenis,Printer
+781,jenis_printer,LaserJet Monokrom
+781,warna_monokrom,Monokrom (Hitam Putih)
+782,jenis,Scanner
+783,jenis,Scanner
+784,jenis,Komputer
+784,spec_processor,Intel Core i3
+784,spec_ram,4 GB
+784,spec_storage,512 GB NVMe SSD
+785,jenis,UPS
+786,jenis,Komputer
+786,spec_processor,Intel Core i3
+786,spec_ram,4 GB
+786,spec_storage,512 GB NVMe SSD
+787,jenis,Monitor
+787,spec_ukuran_layar,19.5 Inch
+788,jenis,Komputer
+788,spec_processor,Intel Core i5
+788,spec_ram,4 GB
+788,spec_storage,256 GB NVMe SSD
+789,jenis,Monitor
+789,spec_ukuran_layar,19.5 Inch
+790,jenis,Komputer
+790,spec_processor,Intel Core i3
+790,spec_ram,4 GB
+790,spec_storage,512 GB NVMe SSD
+791,jenis,Monitor
+791,spec_ukuran_layar,19.5 Inch
+792,jenis,Monitor
+792,spec_ukuran_layar,19.5 Inch
+793,jenis,Komputer
+793,spec_processor,Intel Core i5
+793,spec_ram,4 GB
+793,spec_storage,512 GB NVMe SSD
+794,jenis,Monitor
+794,spec_ukuran_layar,19.5 Inch
+795,jenis,Komputer
+795,spec_processor,Intel Core i3
+795,spec_ram,4 GB
+795,spec_storage,240 GB SSD WD
+796,jenis,UPS
+797,jenis,Komputer
+797,spec_processor,Intel Core i5
+797,spec_ram,4 GB
+797,spec_storage,512 GB NVMe SSD
+798,jenis,Monitor
+798,spec_ukuran_layar,19.5 Inch
+799,jenis,UPS
+800,jenis,Komputer
+800,spec_processor,Intel Core i3
+800,spec_ram,4 GB
+800,spec_storage,1 TB NVMe SSD
+801,jenis,Monitor
+801,spec_ukuran_layar,19.5 Inch
+802,jenis,Komputer
+802,spec_processor,Intel Core i5
+802,spec_ram,4 GB
+802,spec_storage,1 TB NVMe SSD
+803,jenis,Monitor
+803,spec_ukuran_layar,19.5 Inch
+804,jenis,Printer
+804,jenis_printer,LaserJet Monokrom
+804,warna_monokrom,Monokrom (Hitam Putih)
+805,jenis,UPS
+806,jenis,Komputer
+806,spec_processor,Intel Core i3
+806,spec_ram,4 GB
+806,spec_storage,512 GB NVMe SSD
+807,jenis,Notebook
+807,spec_processor,Intel Core i5
+807,spec_ram,4 GB DDR4
+807,spec_storage,512 GB NVMe SSD
+808,jenis,Notebook
+808,spec_processor,Intel Core i5
+808,spec_ram,4 GB DDR4
+808,spec_storage,1 TB NVMe SSD
+809,jenis,Monitor
+809,spec_ukuran_layar,19.5 Inch
+810,jenis,Komputer
+810,spec_processor,Intel Core i3
+810,spec_ram,4 GB
+810,spec_storage,512 GB NVMe SSD
+811,jenis,Komputer
+811,spec_processor,Intel Core i3
+811,spec_ram,4 GB
+811,spec_storage,512 GB NVMe SSD
+812,jenis,Printer
+812,jenis_printer,LaserJet Monokrom
+812,warna_monokrom,Monokrom (Hitam Putih)
+813,jenis,Komputer
+813,spec_processor,Intel Pentium (D) inside 2.80GHz
+813,spec_ram,4 GB
+813,spec_storage,512 GB NVMe SSD
+814,jenis,Monitor
+814,spec_ukuran_layar,19.5 Inch
+815,jenis,Notebook
+815,spec_processor,Intel Core i3
+815,spec_ram,4 GB DDR4
+815,spec_storage,512 GB NVMe SSD
+816,jenis,Switch Hub
+816,jumlah_port,24 Port
+817,jenis,Switch Hub
+817,jumlah_port,24 Port
+818,jenis,Monitor
+818,spec_ukuran_layar,19.5 Inch
+819,jenis,Printer
+819,jenis_printer,Ink Tank System
+819,warna_monokrom,Cetak Warna (Color)
+820,jenis,UPS
+821,jenis,Notebook
+821,spec_processor,Intel Core i5
+821,spec_ram,4 GB DDR4
+821,spec_storage,1 TB NVMe SSD
+822,jenis,Notebook
+822,spec_processor,Intel Core i7
+822,spec_ram,8 GB DDR4
+822,spec_storage,1 TB NVMe SSD
+823,jenis,Komputer
+823,spec_processor,Intel Core i3
+823,spec_ram,4 GB
+823,spec_storage,1 TB NVMe SSD
+824,jenis,Monitor
+824,spec_ukuran_layar,"28.3"""
+825,jenis,Komputer
+825,spec_processor,Intel Core i3
+825,spec_ram,4 GB
+825,spec_storage,512 GB NVMe SSD
+826,jenis,Monitor
+826,spec_ukuran_layar,19.5 Inch
+827,jenis,Printer
+827,jenis_printer,LaserJet Monokrom
+827,warna_monokrom,Monokrom (Hitam Putih)
+828,jenis,UPS
+829,jenis,Komputer
+829,spec_processor,Intel Core i5
+829,spec_ram,4 GB
+829,spec_storage,512 GB NVMe SSD
+830,jenis,Monitor
+830,spec_ukuran_layar,19.5 Inch
+831,jenis,Printer
+831,jenis_printer,LaserJet Monokrom
+831,warna_monokrom,Monokrom (Hitam Putih)
+832,jenis,UPS
+833,jenis,Printer
+833,jenis_printer,LaserJet Monokrom
+833,warna_monokrom,Monokrom (Hitam Putih)
+834,jenis,Notebook
+834,spec_processor,Intel Core i5
+835,jenis,Komputer
+835,spec_processor,Intel Core i3
+835,spec_ram,4 GB
+835,spec_storage,256 GB NVMe SSD
+836,jenis,Monitor
+836,spec_ukuran_layar,19.5 Inch
+837,jenis,Printer
+837,jenis_printer,Ink Tank System
+837,warna_monokrom,Cetak Warna (Color)
+838,jenis,Printer
+838,jenis_printer,Ink Tank System
+838,warna_monokrom,Cetak Warna (Color)
+839,jenis,Printer
+839,jenis_printer,Ink Tank System
+839,warna_monokrom,Cetak Warna (Color)
+840,jenis,Printer
+840,jenis_printer,Ink Tank System
+840,warna_monokrom,Cetak Warna (Color)
+841,jenis,UPS
+842,jenis,Printer
+842,jenis_printer,Dot Matrix Office
+842,warna_monokrom,Monokrom (Hitam Putih)
+843,jenis,Notebook
+843,spec_processor,Intel Core i5
+843,spec_ram,4 GB DDR4
+843,spec_storage,512 GB NVMe SSD
+844,jenis,Komputer
+844,spec_processor,Intel Core i5
+844,spec_ram,4 GB
+844,spec_storage,512 GB NVMe SSD
+845,jenis,Monitor
+845,spec_ukuran_layar,19.5 Inch
+846,jenis,UPS
+847,jenis,Komputer
+847,spec_processor,Intel Core i3
+847,spec_ram,4 GB
+847,spec_storage,80 GB
+848,jenis,Monitor
+848,spec_ukuran_layar,19.5 Inch
+849,jenis,UPS
+850,jenis,Komputer
+850,spec_processor,Intel Core i5
+850,spec_ram,4 GB
+850,spec_storage,512 GB NVMe SSD
+851,jenis,Monitor
+851,spec_ukuran_layar,19.5 Inch
+852,jenis,Printer
+852,jenis_printer,Dot Matrix Office
+852,warna_monokrom,Monokrom (Hitam Putih)
+853,jenis,UPS
+854,jenis,Printer
+854,jenis_printer,LaserJet Monokrom
+854,warna_monokrom,Monokrom (Hitam Putih)
+855,jenis,Komputer
+855,spec_processor,Intel Core i3
+855,spec_ram,4 GB
+855,spec_storage,512 GB NVMe SSD
+856,jenis,Monitor
+856,spec_ukuran_layar,19.5 Inch
+857,jenis,UPS
+858,jenis,Scanner
+859,jenis,Komputer
+859,spec_processor,Intel Core i3
+859,spec_ram,4 GB
+859,spec_storage,256 GB NVMe SSD
+860,jenis,Monitor
+860,spec_ukuran_layar,19.5 Inch
+861,jenis,Printer
+861,jenis_printer,LaserJet Monokrom
+861,warna_monokrom,Monokrom (Hitam Putih)
+862,jenis,UPS
+863,jenis,Switch Hub
+863,jumlah_port,24 Port
+863,kecepatan_port,10/100/1000 Mbps Gigabit
+864,jenis,Komputer
+864,spec_processor,Intel Core i3
+864,spec_ram,4 GB
+864,spec_storage,512 GB NVMe SSD
+865,jenis,Monitor
+865,spec_ukuran_layar,19.5 Inch
+866,jenis,UPS
+867,jenis,Switch Hub
+867,jumlah_port,16 Port
+867,kecepatan_port,10/100/1000 Mbps Gigabit
+868,jenis,Komputer
+868,spec_processor,Intel Core i3
+868,spec_ram,4 GB
+868,spec_storage,256 GB NVMe SSD
+869,jenis,Monitor
+869,spec_ukuran_layar,19.5 Inch
+870,jenis,Printer
+870,jenis_printer,Dot Matrix Office
+870,warna_monokrom,Monokrom (Hitam Putih)
+871,jenis,UPS
+872,jenis,Printer
+872,jenis_printer,LaserJet Monokrom
+872,warna_monokrom,Monokrom (Hitam Putih)
+873,jenis,Komputer
+873,spec_processor,Intel Core i3
+873,spec_ram,4 GB
+873,spec_storage,256 GB NVMe SSD
+874,jenis,Monitor
+874,spec_ukuran_layar,19.5 Inch
+875,jenis,UPS
+876,jenis,Komputer
+876,spec_processor,Intel Core i3
+876,spec_ram,4 GB
+876,spec_storage,512 GB NVMe SSD
+877,jenis,Monitor
+877,spec_ukuran_layar,19.5 Inch
+878,jenis,UPS
+879,jenis,UPS
+880,jenis,Monitor
+880,spec_ukuran_layar,19.5 Inch
+881,jenis,Komputer
+881,spec_processor,Intel Core i3
+881,spec_ram,4 GB
+881,spec_storage,512 GB NVMe SSD
+882,jenis,UPS
+883,jenis,Monitor
+883,spec_ukuran_layar,19.5 Inch
+884,jenis,Komputer
+884,spec_processor,Intel Core i5
+884,spec_ram,4 GB
+884,spec_storage,512 GB NVMe SSD
+885,jenis,UPS
+886,jenis,Printer
+886,jenis_printer,Dot Matrix Office
+886,warna_monokrom,Monokrom (Hitam Putih)
+887,jenis,Monitor
+887,spec_ukuran_layar,19.5 Inch
+888,jenis,Komputer
+888,spec_processor,Intel Core i3
+888,spec_ram,4 GB
+888,spec_storage,512 GB NVMe SSD
+889,jenis,Printer
+889,jenis_printer,Dot Matrix Office
+889,warna_monokrom,Monokrom (Hitam Putih)
+890,jenis,UPS
+891,jenis,Printer
+891,jenis_printer,LaserJet Monokrom
+891,warna_monokrom,Monokrom (Hitam Putih)
+892,jenis,UPS
+893,jenis,Monitor
+893,spec_ukuran_layar,19.5 Inch
+894,jenis,Komputer
+894,spec_processor,Intel Core i3
+894,spec_ram,4 GB
+894,spec_storage,512 GB NVMe SSD
+895,jenis,Printer
+895,jenis_printer,LaserJet Monokrom
+895,warna_monokrom,Monokrom (Hitam Putih)
+896,jenis,Komputer
+896,spec_processor,Intel Core i3
+896,spec_ram,4 GB
+896,spec_storage,512 GB NVMe SSD
+897,jenis,Monitor
+897,spec_ukuran_layar,19.5 Inch
+898,jenis,UPS
+899,jenis,UPS
+900,jenis,Monitor
+900,spec_ukuran_layar,19.5 Inch
+901,jenis,Komputer
+901,spec_processor,Intel Core i3
+901,spec_ram,4 GB
+901,spec_storage,512 GB NVMe SSD
+902,jenis,UPS
+903,jenis,Komputer
+903,spec_processor,Intel Core i3
+903,spec_ram,4 GB
+903,spec_storage,512 GB NVMe SSD
+904,jenis,Monitor
+904,spec_ukuran_layar,19.5 Inch
+905,jenis,Monitor
+905,spec_ukuran_layar,15.6 Inch
+906,jenis,Komputer
+906,spec_processor,Intel Core 2 Duo
+906,spec_ram,4 GB
+906,spec_storage,80 GB
+907,jenis,Switch Hub
+907,jumlah_port,8 Port
+907,kecepatan_port,10/100/1000 Mbps Gigabit
+908,jenis,Printer
+908,jenis_printer,LaserJet Monokrom
+908,warna_monokrom,Monokrom (Hitam Putih)
+909,jenis,Notebook
+909,spec_processor,Intel Core i5
+909,spec_ram,4 GB DDR4
+909,spec_storage,512 GB NVMe SSD
+910,jenis,Monitor
+910,spec_ukuran_layar,19.5 Inch
+911,jenis,Komputer
+912,jenis,UPS
+913,jenis,Monitor
+913,spec_ukuran_layar,19.5 Inch
+914,jenis,UPS
+915,jenis,Monitor
+915,spec_ukuran_layar,19.5 Inch
+916,jenis,Komputer
+916,spec_processor,Intel Core i5
+916,spec_ram,4 GB
+916,spec_storage,320GB
+917,jenis,UPS
+918,jenis,Komputer
+918,spec_processor,Intel Core i3
+918,spec_ram,4 GB
+918,spec_storage,1 TB NVMe SSD
+919,jenis,UPS
+920,jenis,Monitor
+920,spec_ukuran_layar,19.5 Inch
+921,jenis,Komputer
+921,spec_processor,Intel Core i3
+921,spec_ram,4 GB
+921,spec_storage,512 GB NVMe SSD
+922,jenis,UPS
+923,jenis,Komputer
+923,spec_processor,Intel Core i5
+923,spec_ram,4 GB
+923,spec_storage,512 GB NVMe SSD
+924,jenis,UPS
+925,jenis,Monitor
+925,spec_ukuran_layar,19.5 Inch
+926,jenis,Komputer
+926,spec_processor,Intel Core i3
+926,spec_ram,4 GB
+926,spec_storage,512 GB NVMe SSD
+927,jenis,Monitor
+927,spec_ukuran_layar,19.5 Inch
+928,jenis,UPS
+929,jenis,Komputer
+929,spec_processor,Intel Core i3
+929,spec_ram,4 GB
+929,spec_storage,320GB
+930,jenis,Monitor
+930,spec_ukuran_layar,19.5 Inch
+931,jenis,UPS
+932,jenis,Komputer
+932,spec_processor,Intel Core i3
+932,spec_ram,6GB
+932,spec_storage,320GB
+933,jenis,Monitor
+933,spec_ukuran_layar,19.5 Inch
+934,jenis,UPS
+935,jenis,Scanner
+936,jenis,UPS
+937,jenis,Monitor
+937,spec_ukuran_layar,19.5 Inch
+938,jenis,Komputer
+939,jenis,Komputer
+939,spec_processor,Intel Core i5
+939,spec_ram,4 GB
+939,spec_storage,512 GB NVMe SSD
+940,jenis,UPS
+941,jenis,Proyektor
+942,jenis,Proyektor
+943,jenis,Proyektor
+944,jenis,Proyektor
+945,jenis,Monitor
+945,spec_ukuran_layar,19.5 Inch
+946,jenis,Monitor
+946,spec_ukuran_layar,19.5 Inch
+947,jenis,UPS
+948,jenis,Komputer
+949,jenis,Notebook
+950,jenis,Printer
+950,jenis_printer,Ink Tank System
+950,warna_monokrom,Cetak Warna (Color)
+951,jenis,Monitor
+951,spec_ukuran_layar,19.5 Inch
+952,jenis,Monitor
+952,spec_ukuran_layar,19.5 Inch
+953,jenis,Komputer
+954,jenis,UPS
+955,jenis,Komputer
+955,spec_processor,Intel Core i3
+955,spec_ram,8 GB
+955,spec_storage,512 GB NVMe SSD
+956,jenis,UPS
+957,jenis,UPS
+958,jenis,Notebook
+958,spec_processor,Intel Core i5
+958,spec_ram,4 GB DDR4
+958,spec_storage,1 TB NVMe SSD
+959,jenis,Monitor
+959,spec_ukuran_layar,19.5 Inch
+960,jenis,Printer
+960,jenis_printer,LaserJet Monokrom
+960,warna_monokrom,Monokrom (Hitam Putih)
+961,jenis,Scanner
+962,jenis,Monitor
+962,spec_ukuran_layar,19.5 Inch
+963,jenis,UPS
+964,jenis,Komputer
+964,spec_processor,Intel Core i5
+964,spec_ram,4 GB
+964,spec_storage,512 GB NVMe SSD
+965,jenis,Komputer
+966,jenis,Monitor
+966,spec_ukuran_layar,19.5 Inch
+967,jenis,Komputer
+968,jenis,Monitor
+968,spec_ukuran_layar,19.5 Inch
+969,jenis,UPS
+970,jenis,UPS
+971,jenis,Printer
+971,jenis_printer,LaserJet Monokrom
+971,warna_monokrom,Monokrom (Hitam Putih)
+972,jenis,Printer
+972,jenis_printer,LaserJet Monokrom
+972,warna_monokrom,Monokrom (Hitam Putih)
+973,jenis,UPS
+974,jenis,Printer
+974,jenis_printer,Ink Tank System
+974,warna_monokrom,Cetak Warna (Color)
+975,jenis,Monitor
+975,spec_ukuran_layar,19.5 Inch
+976,jenis,Komputer
+976,spec_processor,Intel Core i3
+976,spec_ram,4 GB
+976,spec_storage,1 TB NVMe SSD
+977,jenis,Proyektor
+978,jenis,UPS
+979,jenis,UPS
+980,jenis,Notebook
+980,spec_ram,8 GB DDR4
+980,spec_storage,512 GB NVMe SSD
+981,jenis,Komputer
+982,jenis,Komputer
+983,jenis,Monitor
+983,spec_ukuran_layar,19.5 Inch
+984,jenis,Monitor
+984,spec_ukuran_layar,19.5 Inch
+985,jenis,UPS
+986,jenis,UPS
+987,jenis,Notebook
+987,spec_processor,Intel Core i5
+987,spec_ram,4 GB DDR4
+987,spec_storage,512 GB NVMe SSD
+988,jenis,Notebook
+988,spec_processor,Intel Core i5
+989,jenis,Notebook
+989,spec_processor,Intel Core i5
+990,jenis,Komputer
+991,jenis,Monitor
+991,spec_ukuran_layar,19.5 Inch
+992,jenis,Komputer
+992,spec_processor,Intel Core i3
+992,spec_ram,4 GB
+992,spec_storage,320GB
+993,jenis,Monitor
+993,spec_ukuran_layar,19.5 Inch
+994,jenis,UPS
+995,jenis,Komputer
+995,spec_processor,Intel Core i3
+995,spec_ram,4 GB
+996,jenis,Monitor
+996,spec_ukuran_layar,19.5 Inch
+997,jenis,UPS
+998,jenis,Komputer
+998,spec_processor,Intel Core i5
+998,spec_ram,4 GB
+998,spec_storage,512 GB NVMe SSD
+999,jenis,Monitor
+999,spec_ukuran_layar,19.5 Inch
+1000,jenis,UPS
+1001,jenis,Printer
+1001,jenis_printer,LaserJet Monokrom
+1001,warna_monokrom,Monokrom (Hitam Putih)
+1002,jenis,Monitor
+1002,spec_ukuran_layar,19.5 Inch
+1003,jenis,Komputer
+1003,spec_processor,Intel Core i5
+1003,spec_ram,4 GB
+1003,spec_storage,512 GB NVMe SSD
+1004,jenis,Monitor
+1004,spec_ukuran_layar,19.5 Inch
+1005,jenis,UPS
+1006,jenis,Printer
+1006,jenis_printer,LaserJet Monokrom
+1006,warna_monokrom,Monokrom (Hitam Putih)
+1007,jenis,Komputer
+1007,spec_processor,Intel Core i3
+1007,spec_ram,4 GB
+1007,spec_storage,512 GB NVMe SSD
+1008,jenis,Monitor
+1008,spec_ukuran_layar,19.5 Inch
+1009,jenis,UPS
+1010,jenis,Komputer
+1010,spec_processor,Intel Core i3
+1010,spec_ram,4 GB
+1010,spec_storage,256 GB NVMe SSD
+1011,jenis,Monitor
+1011,spec_ukuran_layar,19.5 Inch
+1012,jenis,UPS
+1013,jenis,Komputer
+1013,spec_processor,Intel Core i3
+1013,spec_ram,4 GB
+1013,spec_storage,256 GB NVMe SSD
+1014,jenis,Monitor
+1014,spec_ukuran_layar,19.5 Inch
+1015,jenis,UPS
+1016,jenis,Printer
+1016,jenis_printer,LaserJet Monokrom
+1016,warna_monokrom,Monokrom (Hitam Putih)
+1017,jenis,Komputer
+1017,spec_processor,Intel Core i5
+1018,jenis,Monitor
+1018,spec_ukuran_layar,19.5 Inch
+1019,jenis,UPS
+1020,jenis,Printer
+1020,jenis_printer,LaserJet Monokrom
+1020,warna_monokrom,Monokrom (Hitam Putih)
+1021,jenis,Monitor
+1021,spec_ukuran_layar,19.5 Inch
+1022,jenis,Komputer
+1022,spec_processor,Intel Core i3
+1023,jenis,UPS
+1024,jenis,Komputer
+1024,spec_processor,Intel Core i3
+1024,spec_ram,4 GB
+1024,spec_storage,512 GB NVMe SSD
+1025,jenis,Monitor
+1025,spec_ukuran_layar,19.5 Inch
+1026,jenis,UPS
+1027,jenis,Komputer
+1027,spec_processor,Intel Core i5
+1027,spec_ram,4 GB
+1027,spec_storage,512 GB NVMe SSD
+1028,jenis,Monitor
+1028,spec_ukuran_layar,19.5 Inch
+1029,jenis,UPS
+1030,jenis,Printer
+1030,jenis_printer,LaserJet Monokrom
+1030,warna_monokrom,Monokrom (Hitam Putih)
+1031,jenis,Monitor
+1031,spec_ukuran_layar,19.5 Inch
+1032,jenis,Komputer
+1032,spec_processor,Intel Core i3
+1032,spec_ram,4 GB
+1032,spec_storage,512 GB NVMe SSD
+1033,jenis,UPS
+1034,jenis,Scanner
+1035,jenis,Printer
+1035,jenis_printer,LaserJet Monokrom
+1035,warna_monokrom,Monokrom (Hitam Putih)
+1036,jenis,Komputer
+1036,spec_processor,Intel Core i3
+1036,spec_ram,4 GB
+1036,spec_storage,320GB
+1037,jenis,Monitor
+1037,spec_ukuran_layar,19.5 Inch
+1038,jenis,UPS
+1039,jenis,Printer
+1039,jenis_printer,LaserJet Monokrom
+1039,warna_monokrom,Monokrom (Hitam Putih)
+1040,jenis,Monitor
+1040,spec_ukuran_layar,19.5 Inch
+1041,jenis,Komputer
+1041,spec_processor,Intel Core i5
+1041,spec_ram,4 GB
+1041,spec_storage,512 GB NVMe SSD
+1042,jenis,Printer
+1042,jenis_printer,LaserJet Monokrom
+1042,warna_monokrom,Monokrom (Hitam Putih)
+1043,jenis,Komputer
+1043,spec_processor,Intel Core i5
+1043,spec_ram,4 GB
+1043,spec_storage,1 TB NVMe SSD
+1044,jenis,Monitor
+1044,spec_ukuran_layar,19.5 Inch
+1045,jenis,UPS
+1046,jenis,Printer
+1046,jenis_printer,LaserJet Monokrom
+1046,warna_monokrom,Monokrom (Hitam Putih)
+1047,jenis,UPS
+1048,jenis,UPS
+1049,jenis,UPS
+1050,jenis,UPS
+1051,jenis,UPS
+1052,jenis,Notebook
+1052,spec_processor,Intel Core i3
+1053,jenis,Notebook
+1053,spec_processor,Intel Core i3
+1053,spec_ram,8 GB DDR4
+1053,spec_storage,512GB SSD
+1054,jenis,Notebook
+1054,spec_processor,Intel Core i5
+1054,spec_ram,500 gb
+1054,spec_storage,4 GB
+1055,jenis,Notebook
+1055,spec_processor,Intel Core i7
+1055,spec_ram,6 GB
+1055,spec_storage,128GB SSD
+1056,jenis,Notebook
+1056,spec_processor,AMD Ryzen 5
+1056,spec_ram,4 GB DDR4
+1056,spec_storage,8 GB
+1057,jenis,Notebook
+1057,spec_processor,AMD Ryzen 5
+1057,spec_ram,4 GB DDR4
+1057,spec_storage,8 GB
+1058,jenis,Notebook
+1058,spec_processor,Intel Core i5
+1058,spec_ram,256GB SSD
+1058,spec_storage,4 GB
+1059,jenis,Scanner
+1060,jenis,Scanner
+1061,jenis,Notebook
+1061,spec_processor,Intel Core i3
+1061,spec_ram,8 GB DDR4
+1061,spec_storage,512GB SSD
+1062,jenis,Notebook
+1062,spec_processor,Intel Core i5
+1062,spec_ram,4 GB DDR4
+1062,spec_storage,512 GB NVMe SSD
+1063,jenis,Notebook
+1063,spec_processor,Intel Core i5
+1063,spec_ram,4 GB DDR4
+1063,spec_storage,512 GB NVMe SSD
+1064,jenis,Notebook
+1064,spec_processor,Intel Core i3
+1064,spec_ram,4 GB DDR4
+1064,spec_storage,512 GB NVMe SSD
+1065,jenis,Notebook
+1065,spec_processor,Intel Core i5
+1065,spec_ram,8 GB DDR4
+1065,spec_storage,512 GB NVMe SSD
+1066,jenis,Notebook
+1066,spec_processor,Intel Core i5
+1066,spec_ram,4 GB DDR4
+1066,spec_storage,1 TB NVMe SSD
+1067,jenis,Printer
+1067,jenis_printer,LaserJet Monokrom
+1067,warna_monokrom,Monokrom (Hitam Putih)
+1068,jenis,Komputer
+1069,jenis,Monitor
+1069,spec_ukuran_layar,19.5 Inch
+1070,jenis,Komputer
+1071,jenis,Monitor
+1071,spec_ukuran_layar,19.5 Inch
+1072,jenis,Komputer
+1072,spec_processor,Intel Core i3
+1073,jenis,Monitor
+1073,spec_ukuran_layar,19.5 Inch
+1074,jenis,UPS
+1075,jenis,UPS
+1076,jenis,UPS
+1077,jenis,UPS
+1078,jenis,Printer
+1078,jenis_printer,Ink Tank System
+1078,warna_monokrom,Cetak Warna (Color)
+1079,jenis,Notebook
+1079,spec_processor,Intel Core i3
+1079,spec_ram,4 GB DDR4
+1079,spec_storage,512 GB NVMe SSD
+1080,jenis,Printer
+1080,jenis_printer,Ink Tank System
+1080,warna_monokrom,Cetak Warna (Color)
+1081,jenis,Notebook
+1082,jenis,Notebook
+1083,jenis,Notebook
+1084,jenis,Printer
+1084,jenis_printer,Ink Tank System
+1084,warna_monokrom,Cetak Warna (Color)
+1085,jenis,Notebook
+1086,jenis,Notebook
+1087,jenis,Notebook
+1088,jenis,Notebook
+1088,spec_processor,Intel Core i3
+1088,spec_ram,4 GB DDR4
+1088,spec_storage,512 GB NVMe SSD
+1089,jenis,Monitor
+1089,spec_ukuran_layar,19.5 Inch
+1090,jenis,Monitor
+1090,spec_ukuran_layar,19.5 Inch
+1091,jenis,Monitor
+1091,spec_ukuran_layar,19.5 Inch
+1092,jenis,Monitor
+1092,spec_ukuran_layar,19.5 Inch
+1093,jenis,Printer
+1093,jenis_printer,Ink Tank System
+1093,warna_monokrom,Cetak Warna (Color)
+1094,jenis,Notebook
+1094,spec_processor,Intel Core i3
+1094,spec_ram,4 GB DDR4
+1094,spec_storage,512 GB NVMe SSD
+1095,jenis,Notebook
+1095,spec_processor,Intel Core i3
+1095,spec_ram,4 GB DDR4
+1095,spec_storage,512 GB NVMe SSD
+1096,jenis,Printer
+1096,jenis_printer,Ink Tank System
+1096,warna_monokrom,Cetak Warna (Color)
+1097,jenis,UPS
+1098,jenis,Komputer
+1098,spec_processor,AMD
+1099,jenis,Monitor
+1099,spec_ukuran_layar,19.5 Inch
+1100,jenis,Scanner
+1101,jenis,Scanner
+1102,jenis,Printer
+1102,jenis_printer,LaserJet Monokrom
+1102,warna_monokrom,Monokrom (Hitam Putih)
+1103,jenis,UPS
+1104,jenis,Komputer
+1104,spec_processor,Intel Core i5
+1104,spec_ram,4 GB
+1104,spec_storage,256 GB NVMe SSD
+1105,jenis,Monitor
+1105,spec_ukuran_layar,19.5 Inch
+1106,jenis,Monitor
+1106,spec_ukuran_layar,15.6 Inch
+1107,jenis,Komputer
+1107,spec_processor,Intel Core i3
+1107,spec_ram,4 GB
+1107,spec_storage,1 TB NVMe SSD
+1108,jenis,UPS
+1109,jenis,Printer
+1109,jenis_printer,LaserJet Monokrom
+1109,warna_monokrom,Monokrom (Hitam Putih)
+1110,jenis,Komputer
+1110,spec_processor,Intel Core i3
+1110,spec_ram,4 GB
+1110,spec_storage,512 GB NVMe SSD
+1111,jenis,Monitor
+1111,spec_ukuran_layar,19.5 Inch
+1112,jenis,UPS
+1113,jenis,Komputer
+1113,spec_processor,Intel Core i3
+1113,spec_ram,4 GB
+1113,spec_storage,1 TB NVMe SSD
+1114,jenis,Monitor
+1114,spec_ukuran_layar,19.5 Inch
+1115,jenis,UPS
+1116,jenis,Komputer
+1116,spec_processor,Intel Core i5
+1116,spec_ram,4 GB
+1116,spec_storage,512 GB NVMe SSD
+1117,jenis,Monitor
+1117,spec_ukuran_layar,19.5 Inch
+1118,jenis,UPS
+1119,jenis,Scanner
+1120,jenis,Komputer
+1120,spec_processor,Intel Core i5
+1120,spec_ram,4 GB
+1120,spec_storage,512 GB NVMe SSD
+1121,jenis,Monitor
+1121,spec_ukuran_layar,19.5 Inch
+1122,jenis,Printer
+1122,jenis_printer,LaserJet Monokrom
+1122,warna_monokrom,Monokrom (Hitam Putih)
+1123,jenis,UPS
+1124,jenis,Komputer
+1124,spec_processor,Intel Core i5
+1124,spec_ram,4 GB
+1124,spec_storage,512 GB NVMe SSD
+1125,jenis,Monitor
+1125,spec_ukuran_layar,19.5 Inch
+1126,jenis,UPS
+1127,jenis,Komputer
+1127,spec_processor,Intel Core i5
+1127,spec_ram,4 GB
+1127,spec_storage,512 GB NVMe SSD
+1128,jenis,Monitor
+1128,spec_ukuran_layar,19.5 Inch
+1129,jenis,Komputer
+1129,spec_processor,Intel Core i3
+1129,spec_ram,4 GB
+1129,spec_storage,512 GB NVMe SSD
+1130,jenis,Monitor
+1130,spec_ukuran_layar,19.5 Inch
+1131,jenis,UPS
+1132,jenis,Komputer
+1132,spec_processor,Intel Core i3
+1132,spec_ram,4 GB
+1132,spec_storage,1 TB NVMe SSD
+1133,jenis,Monitor
+1133,spec_ukuran_layar,19.5 Inch
+1134,jenis,Komputer
+1134,spec_processor,Intel Core i5
+1134,spec_ram,4 GB
+1134,spec_storage,256 GB NVMe SSD
+1135,jenis,Monitor
+1135,spec_ukuran_layar,19.5 Inch
+1136,jenis,UPS
+1137,jenis,Komputer
+1137,spec_processor,Intel Core i3
+1137,spec_ram,4 GB
+1137,spec_storage,512 GB NVMe SSD
+1138,jenis,Monitor
+1138,spec_ukuran_layar,19.5 Inch
+1139,jenis,Printer
+1139,jenis_printer,LaserJet Monokrom
+1139,warna_monokrom,Monokrom (Hitam Putih)
+1140,jenis,UPS
+1141,jenis,Komputer
+1141,spec_processor,Intel Core i3
+1141,spec_ram,4 GB
+1141,spec_storage,1 TB NVMe SSD
+1142,jenis,Monitor
+1142,spec_ukuran_layar,19.5 Inch
+1143,jenis,UPS
+1144,jenis,Komputer
+1144,spec_processor,Intel Core i3
+1144,spec_ram,4 GB
+1144,spec_storage,1 TB NVMe SSD
+1145,jenis,Monitor
+1145,spec_ukuran_layar,19.5 Inch
+1146,jenis,UPS
+1147,jenis,Komputer
+1147,spec_processor,Intel Core i3
+1147,spec_ram,4 GB
+1147,spec_storage,512 GB NVMe SSD
+1148,jenis,Monitor
+1148,spec_ukuran_layar,19.5 Inch
+1149,jenis,UPS
+1150,jenis,Printer
+1150,jenis_printer,Ink Tank System
+1150,warna_monokrom,Cetak Warna (Color)
+1151,jenis,Monitor
+1151,spec_ukuran_layar,19.5 Inch
+1152,jenis,UPS
+1153,jenis,Komputer
+1153,spec_processor,Intel Core i5
+1153,spec_ram,4 GB
+1153,spec_storage,512 GB NVMe SSD
+1154,jenis,Monitor
+1154,spec_ukuran_layar,19.5 Inch
+1155,jenis,UPS
+1156,jenis,Komputer
+1156,spec_processor,Intel Core i3
+1156,spec_ram,4 GB
+1156,spec_storage,1 TB NVMe SSD
+1157,jenis,Monitor
+1157,spec_ukuran_layar,19.5 Inch
+1158,jenis,UPS
+1159,jenis,Komputer
+1159,spec_processor,AMD FX(tm)-8350 Eight-Core
+1159,spec_ram,16 GB
+1159,spec_storage,2 TB
+1160,jenis,UPS
+1161,jenis,Monitor
+1161,spec_ukuran_layar,21.5 Inch
+1162,jenis,Komputer
+1162,spec_processor,Intel Core i7
+1162,spec_ram,8 GB
+1162,spec_storage,2 TB
+1163,jenis,Monitor
+1163,spec_ukuran_layar,23.8 Inch
+1164,jenis,UPS
+1165,jenis,Komputer
+1165,spec_processor,Intel Core i7
+1165,spec_ram,DDR3 6 GB
+1165,spec_storage,1 TB NVMe SSD
+1166,jenis,Monitor
+1166,spec_ukuran_layar,23.8 Inch
+1167,jenis,UPS
+1168,jenis,Printer
+1168,jenis_printer,Ink Tank System
+1168,warna_monokrom,Cetak Warna (Color)
+1169,jenis,Komputer
+1169,spec_processor,Intel Core i3
+1169,spec_ram,4 GB
+1169,spec_storage,512 GB NVMe SSD
+1170,jenis,Monitor
+1170,spec_ukuran_layar,19.5 Inch
+1171,jenis,Komputer
+1171,spec_processor,Intel Core i7
+1171,spec_ram,DDR3 6 GB
+1171,spec_storage,1 TB NVMe SSD
+1172,jenis,Monitor
+1172,spec_ukuran_layar,23.8 Inch
+1173,jenis,UPS
+1174,jenis,Monitor
+1174,spec_ukuran_layar,19.5 Inch
+1175,jenis,Komputer
+1175,spec_processor,Intel Core i5
+1175,spec_ram,4 GB
+1175,spec_storage,1 TB NVMe SSD
+1176,jenis,UPS
+1177,jenis,Komputer
+1177,spec_processor,Intel Core i3
+1177,spec_ram,4 GB
+1177,spec_storage,160 GB
+1178,jenis,Monitor
+1178,spec_ukuran_layar,19.5 Inch
+1179,jenis,Komputer
+1179,spec_processor,Intel Core i7
+1179,spec_ram,16 GB
+1179,spec_storage,1 TB NVMe SSD
+1180,jenis,Monitor
+1180,spec_ukuran_layar,23.8 Inch
+1181,jenis,UPS
+1182,jenis,Notebook
+1182,spec_processor,Intel Core i5
+1182,spec_ram,4 GB DDR4
+1182,spec_storage,512 GB NVMe SSD
+1183,jenis,Komputer
+1183,spec_processor,Intel Core i3
+1183,spec_ram,4 GB
+1183,spec_storage,512 GB NVMe SSD
+1184,jenis,Monitor
+1184,spec_ukuran_layar,19.5 Inch
+1185,jenis,UPS
+1186,jenis,Notebook
+1186,spec_processor,Intel Core i5
+1186,spec_ram,4 GB DDR4
+1186,spec_storage,512 GB NVMe SSD
+1187,jenis,Komputer
+1187,spec_processor,Intel Core i5
+1187,spec_ram,4 GB
+1187,spec_storage,512 GB NVMe SSD
+1188,jenis,Monitor
+1188,spec_ukuran_layar,19.5 Inch
+1189,jenis,Printer
+1189,jenis_printer,Dot Matrix Office
+1189,warna_monokrom,Monokrom (Hitam Putih)
+1190,jenis,Printer
+1190,jenis_printer,LaserJet Monokrom
+1190,warna_monokrom,Monokrom (Hitam Putih)
+1191,jenis,UPS
+1192,jenis,Switch Hub
+1192,jumlah_port,24 Port
+1192,kecepatan_port,10/100/1000 Mbps Gigabit
+1193,jenis,Switch Hub
+1193,jumlah_port,24 Port
+1193,kecepatan_port,10/100/1000 Mbps Gigabit
+1194,jenis,Notebook
+1194,spec_processor,Intel Core i3
+1194,spec_ram,4 GB DDR4
+1194,spec_storage,512 GB NVMe SSD
+1195,jenis,Printer
+1195,jenis_printer,Ink Tank System
+1195,warna_monokrom,Cetak Warna (Color)
+1196,jenis,UPS
+1197,jenis,Switch Hub
+1197,jumlah_port,24 Port
+1197,kecepatan_port,10/100/1000 Mbps Gigabit
+1198,jenis,Printer
+1198,jenis_printer,Ink Tank System
+1198,warna_monokrom,Cetak Warna (Color)
+1199,jenis,UPS
+1200,jenis,Notebook
+1200,spec_processor,Intel Centrino
+1200,spec_ram,4 GB DDR4
+1200,spec_storage,256 GB NVMe SSD
+1201,jenis,Komputer
+1201,spec_processor,Intel Core i5
+1201,spec_ram,4 GB
+1201,spec_storage,512 GB NVMe SSD
+1202,jenis,Notebook
+1202,spec_processor,Intel Core i5
+1202,spec_ram,6GB
+1202,spec_storage,512GB SSD
+1203,jenis,Notebook
+1203,spec_processor,Intel Core i5
+1203,spec_ram,4 GB DDR4
+1203,spec_storage,512 GB NVMe SSD
+1204,jenis,Printer
+1204,jenis_printer,LaserJet Monokrom
+1204,warna_monokrom,Monokrom (Hitam Putih)
+1205,jenis,Komputer
+1205,spec_processor,Intel Core i3
+1205,spec_ram,4 GB
+1205,spec_storage,1 TB NVMe SSD
+1206,jenis,Monitor
+1206,spec_ukuran_layar,19.5 Inch
+1207,jenis,Komputer
+1207,spec_processor,Intel Core i3
+1207,spec_ram,4 GB
+1207,spec_storage,1 TB NVMe SSD
+1208,jenis,UPS
+1209,jenis,Printer
+1209,jenis_printer,LaserJet Monokrom
+1209,warna_monokrom,Monokrom (Hitam Putih)
+1210,jenis,UPS
+1211,jenis,UPS
+1212,jenis,UPS
+1213,jenis,Komputer
+1213,spec_processor,Intel Core i3
+1213,spec_ram,4 GB
+1213,spec_storage,512 GB NVMe SSD
+1214,jenis,Monitor
+1214,spec_ukuran_layar,19.5 Inch
+1215,jenis,Komputer
+1215,spec_processor,Intel Core i3
+1215,spec_ram,4 GB
+1215,spec_storage,512 GB NVMe SSD
+1216,jenis,Monitor
+1216,spec_ukuran_layar,19.5 Inch
+1217,jenis,Switch Hub
+1217,jumlah_port,48 Port
+1218,jenis,Monitor
+1218,spec_ukuran_layar,19.5 Inch
+1219,jenis,Komputer
+1219,spec_processor,Intel Core i5
+1219,spec_ram,4 GB
+1219,spec_storage,512 GB NVMe SSD
+1220,jenis,Monitor
+1220,spec_ukuran_layar,19.5 Inch
+1221,jenis,Komputer
+1221,spec_processor,Intel Core i5
+1221,spec_ram,4 GB
+1221,spec_storage,512 GB NVMe SSD
+1222,jenis,UPS
+1223,jenis,UPS
+1224,jenis,UPS
+1225,jenis,UPS
+1226,jenis,Komputer
+1226,spec_processor,Intel Core i3
+1226,spec_ram,4 GB
+1226,spec_storage,512 GB NVMe SSD
+1227,jenis,Monitor
+1227,spec_ukuran_layar,19.5 Inch
+1228,jenis,Printer
+1228,jenis_printer,LaserJet Monokrom
+1228,warna_monokrom,Cetak Warna (Color)
+1229,jenis,Printer
+1229,jenis_printer,Dot Matrix Office
+1229,warna_monokrom,Monokrom (Hitam Putih)
+1230,jenis,Printer
+1230,jenis_printer,LaserJet Monokrom
+1230,warna_monokrom,Monokrom (Hitam Putih)
+1231,jenis,Printer
+1231,jenis_printer,LaserJet Monokrom
+1231,warna_monokrom,Monokrom (Hitam Putih)
+1232,jenis,Printer
+1232,jenis_printer,LaserJet Monokrom
+1232,warna_monokrom,Monokrom (Hitam Putih)
+1233,jenis,Switch Hub
+1233,jumlah_port,24 Port
+1233,kecepatan_port,10/100/1000 Mbps Gigabit
+1234,jenis,Komputer
+1234,spec_processor,Intel Core i5
+1234,spec_ram,4 GB
+1234,spec_storage,1 TB NVMe SSD
+1235,jenis,Monitor
+1235,spec_ukuran_layar,19.5 Inch
+1236,jenis,Printer
+1236,jenis_printer,Dot Matrix Office
+1236,warna_monokrom,Monokrom (Hitam Putih)
+1237,jenis,Monitor
+1237,spec_ukuran_layar,19.5 Inch
+1238,jenis,UPS
+1239,jenis,Notebook
+1239,spec_processor,Intel Core i5
+1239,spec_ram,4 GB DDR4
+1239,spec_storage,1 TB NVMe SSD
+1240,jenis,Notebook
+1240,spec_processor,Intel Core i5
+1240,spec_ram,4 GB DDR4
+1240,spec_storage,512 GB NVMe SSD
+1241,jenis,Printer
+1241,jenis_printer,LaserJet Monokrom
+1241,warna_monokrom,Monokrom (Hitam Putih)
+1242,jenis,UPS
+1243,jenis,Printer
+1243,jenis_printer,LaserJet Monokrom
+1243,warna_monokrom,Monokrom (Hitam Putih)
+1244,jenis,Notebook
+1244,spec_processor,Intel Core i5
+1244,spec_ram,4 GB DDR4
+1244,spec_storage,512 GB NVMe SSD
+1245,jenis,Notebook
+1245,spec_processor,Intel Core i5
+1245,spec_ram,8 GB DDR4
+1245,spec_storage,SSD 512GB
+1246,jenis,Komputer
+1246,spec_processor,Intel Core i3
+1246,spec_ram,4 GB
+1246,spec_storage,512 GB NVMe SSD
+1247,jenis,Monitor
+1247,spec_ukuran_layar,15.6 Inch
+1248,jenis,UPS
+1249,jenis,Printer
+1249,jenis_printer,Dot Matrix Office
+1249,warna_monokrom,Monokrom (Hitam Putih)
+1250,jenis,Notebook
+1250,spec_processor,Intel Core i5
+1250,spec_ram,4 GB DDR4
+1250,spec_storage,512 GB NVMe SSD
+1251,jenis,UPS
+1252,jenis,UPS
+1253,jenis,Komputer
+1253,spec_processor,Intel Core i3
+1253,spec_ram,4 GB
+1253,spec_storage,512 GB NVMe SSD
+1254,jenis,Monitor
+1254,spec_ukuran_layar,19.5 Inch
+1255,jenis,Monitor
+1255,spec_ukuran_layar,19.5 Inch
+1256,jenis,Monitor
+1256,spec_ukuran_layar,19.5 Inch
+1257,jenis,Komputer
+1257,spec_processor,Intel Core i3
+1257,spec_ram,4 GB
+1257,spec_storage,512 GB NVMe SSD
+1258,jenis,Printer
+1258,jenis_printer,Ink Tank System
+1258,warna_monokrom,Cetak Warna (Color)
+1259,jenis,UPS
+1260,jenis,Komputer
+1260,spec_processor,Intel Core i3
+1260,spec_ram,4 GB
+1260,spec_storage,1 TB NVMe SSD
+1261,jenis,Printer
+1261,jenis_printer,Ink Tank System
+1261,warna_monokrom,Cetak Warna (Color)
+1262,jenis,Printer
+1262,jenis_printer,Dot Matrix Office
+1262,warna_monokrom,Monokrom (Hitam Putih)
+1263,jenis,UPS
+1264,jenis,Monitor
+1264,spec_ukuran_layar,19.5 Inch
+1265,jenis,Komputer
+1265,spec_processor,Intel Core i5
+1265,spec_ram,4 GB
+1265,spec_storage,1 TB NVMe SSD
+1266,jenis,Printer
+1266,jenis_printer,LaserJet Monokrom
+1266,warna_monokrom,Monokrom (Hitam Putih)
+1267,jenis,Switch Hub
+1267,jumlah_port,24 Port
+1267,kecepatan_port,10/100/1000 Mbps Gigabit
+1268,jenis,UPS
+1269,jenis,UPS
+1270,jenis,Notebook
+1270,spec_processor,AMD Ryzen 5
+1270,spec_ram,8 GB DDR4
+1270,spec_storage,512GB SSD
+1271,jenis,Monitor
+1271,spec_ukuran_layar,19.5 Inch
+1272,jenis,Komputer
+1272,spec_processor,Intel Core i3
+1272,spec_ram,4 GB
+1272,spec_storage,512 GB NVMe SSD
+1273,jenis,Switch Hub
+1273,jumlah_port,24 Port
+1273,kecepatan_port,10/100/1000 Mbps Gigabit
+1274,jenis,Komputer
+1274,spec_processor,Intelcoe 2-Duo E700 2.80GHz
+1274,spec_ram,4 GB
+1274,spec_storage,512 GB NVMe SSD
+1275,jenis,Printer
+1275,jenis_printer,LaserJet Monokrom
+1275,warna_monokrom,Monokrom (Hitam Putih)
+1276,jenis,Komputer
+1276,spec_processor,Intel Core i5
+1276,spec_ram,4 GB
+1276,spec_storage,512 GB NVMe SSD
+1277,jenis,Notebook
+1277,spec_processor,Intel Core i5
+1277,spec_ram,4 GB DDR4
+1277,spec_storage,1 TB NVMe SSD
+1278,jenis,Switch Hub
+1278,jumlah_port,16 Port
+1278,kecepatan_port,10/100/1000 Mbps Gigabit
+1279,jenis,Switch Hub
+1279,jumlah_port,48 Port
+1279,kecepatan_port,10/100/1000 Mbps Gigabit
+1280,jenis,Printer
+1280,jenis_printer,Ink Tank System
+1280,warna_monokrom,Cetak Warna (Color)
+1281,jenis,Switch Hub
+1281,jumlah_port,24 Port
+1281,kecepatan_port,10/100/1000 Mbps Gigabit
+1282,jenis,Komputer
+1282,spec_processor,Intel Core i3
+1282,spec_ram,4 GB
+1282,spec_storage,512 GB NVMe SSD
+1283,jenis,Notebook
+1283,spec_processor,Intel Core i5
+1283,spec_ram,4 GB DDR4
+1283,spec_storage,512 GB NVMe SSD
+1284,jenis,Notebook
+1284,spec_processor,Intel Core i5
+1284,spec_ram,4 GB DDR4
+1284,spec_storage,1 TB NVMe SSD
+1285,jenis,Notebook
+1285,spec_processor,Intel Core i3
+1285,spec_ram,4 GB DDR4
+1285,spec_storage,350 GB
+1286,jenis,Notebook
+1286,spec_processor,Intel Core i5
+1286,spec_ram,4 GB DDR4
+1286,spec_storage,512 GB NVMe SSD
+1287,jenis,Printer
+1287,jenis_printer,Ink Tank System
+1287,warna_monokrom,Cetak Warna (Color)
+1288,jenis,UPS
+1289,jenis,Monitor
+1289,spec_ukuran_layar,19.5 Inch
+1290,jenis,Komputer
+1290,spec_processor,Intel Core i3
+1290,spec_ram,4 GB
+1290,spec_storage,1 TB NVMe SSD
+1291,jenis,Printer
+1291,jenis_printer,Ink Tank System
+1291,warna_monokrom,Cetak Warna (Color)
+1292,jenis,Komputer
+1292,spec_processor,Intel Core i5
+1292,spec_ram,4 GB
+1292,spec_storage,1 TB NVMe SSD
+1293,jenis,UPS
+1294,jenis,UPS
+1295,jenis,Monitor
+1295,spec_ukuran_layar,19.5 Inch
+1296,jenis,Switch Hub
+1296,jumlah_port,24 Port
+1296,kecepatan_port,10/100/1000 Mbps Gigabit
+1297,jenis,Printer
+1297,jenis_printer,Dot Matrix Office
+1297,warna_monokrom,Monokrom (Hitam Putih)
+1298,jenis,Komputer
+1298,spec_processor,Intel Core i3
+1298,spec_ram,4 GB
+1298,spec_storage,512 GB NVMe SSD
+1299,jenis,Komputer
+1299,spec_processor,Intel Core i3
+1299,spec_ram,4 GB
+1299,spec_storage,256 GB NVMe SSD
+1300,jenis,UPS
+1301,jenis,Printer
+1301,jenis_printer,Ink Tank System
+1301,warna_monokrom,Cetak Warna (Color)
+1302,jenis,UPS
+1303,jenis,Komputer
+1303,spec_processor,Intel Core i7
+1303,spec_ram,4 GB
+1303,spec_storage,2 TB
+1304,jenis,Monitor
+1304,spec_ukuran_layar,19.5 Inch
+1305,jenis,Monitor
+1305,spec_ukuran_layar,19.5 Inch
+1306,jenis,Komputer
+1306,spec_processor,Intel Core i5
+1306,spec_ram,4 GB
+1306,spec_storage,1 TB NVMe SSD
+1307,jenis,Printer
+1307,jenis_printer,Ink Tank System
+1307,warna_monokrom,Cetak Warna (Color)
+1308,jenis,UPS
+1309,jenis,Komputer
+1309,spec_processor,Intel Core i3
+1309,spec_ram,4 GB
+1309,spec_storage,512 GB NVMe SSD
+1310,jenis,Monitor
+1310,spec_ukuran_layar,19.5 Inch
+1311,jenis,UPS
+1312,jenis,Notebook
+1312,spec_processor,AMD Ryzen 5
+1312,spec_ram,8 GB DDR4
+1313,jenis,Notebook
+1313,spec_processor,AMD Ryzen 5
+1313,spec_ram,8 GB DDR4
+1313,spec_storage,512 GB NVMe SSD
+1314,jenis,Notebook
+1315,jenis,Notebook
+1316,jenis,Notebook
+1317,jenis,Notebook
+1318,jenis,Notebook
+1319,jenis,Notebook
+1320,jenis,Notebook
+1321,jenis,Notebook
+1322,jenis,Notebook
+1323,jenis,Notebook
+1324,jenis,Notebook
+1325,jenis,Notebook
+1326,jenis,Notebook
+1327,jenis,Notebook
+1328,jenis,Monitor
+1328,spec_ukuran_layar,19.5 Inch
+1329,jenis,Monitor
+1329,spec_ukuran_layar,19.5 Inch
+1330,jenis,Komputer
+1330,spec_processor,Intel Core i3
+1330,spec_ram,4 GB
+1330,spec_storage,512 GB NVMe SSD
+1331,jenis,Monitor
+1331,spec_ukuran_layar,19.5 Inch
+1332,jenis,UPS
+1333,jenis,Notebook
+1333,spec_processor,AMD Ryzen 5
+1333,spec_storage,512 GB NVMe SSD
+1334,jenis,UPS
+1335,jenis,Printer
+1335,jenis_printer,LaserJet Monokrom
+1335,warna_monokrom,Monokrom (Hitam Putih)
+1336,jenis,Notebook
+1336,spec_processor,Intel Core i7
+1336,spec_ram,8 GB DDR4
+1336,spec_storage,512 GB NVMe SSD
+1337,jenis,Notebook
+1337,spec_processor,AMD Ryzen 5
+1337,spec_ram,8 GB DDR4
+1337,spec_storage,512 GB NVMe SSD
+1338,jenis,Notebook
+1338,spec_processor,AMD Ryzen 5
+1338,spec_ram,8 GB DDR4
+1338,spec_storage,512 GB NVMe SSD
+1339,jenis,Komputer
+1339,spec_processor,Intel Core i5
+1340,jenis,Notebook
+1340,spec_processor,Intel Core i5
+1340,spec_ram,4 GB DDR4
+1340,spec_storage,128 GB SSD
+1341,jenis,Notebook
+1341,spec_processor,Intel Core i5
+1341,spec_ram,4 GB DDR4
+1341,spec_storage,128 GB SSD
+1342,jenis,Notebook
+1342,spec_processor,Intel Core i5
+1342,spec_ram,4 GB DDR4
+1342,spec_storage,128 GB SSD
+1343,jenis,Notebook
+1343,spec_processor,Intel Core i5
+1343,spec_ram,4 GB DDR4
+1343,spec_storage,128 GB SSD
+1344,jenis,Notebook
+1344,spec_processor,AMD Ryzen 5
+1344,spec_ram,8 GB DDR4
+1344,spec_storage,512 GB NVMe SSD
+1345,jenis,Notebook
+1346,jenis,Notebook
+1347,jenis,Printer
+1347,jenis_printer,Ink Tank System
+1347,warna_monokrom,Cetak Warna (Color)
+1348,jenis,Notebook
+1349,jenis,Notebook
+1350,jenis,Printer
+1350,jenis_printer,Ink Tank System
+1350,warna_monokrom,Cetak Warna (Color)
+1351,jenis,Notebook
+1351,spec_processor,AMD Ryzen 5
+1351,spec_ram,8 GB DDR4
+1351,spec_storage,512 GB NVMe SSD
+1352,jenis,Notebook
+1352,spec_processor,AMD Ryzen 5
+1352,spec_ram,8 GB DDR4
+1352,spec_storage,512 GB NVMe SSD
+1353,jenis,Printer
+1353,jenis_printer,Ink Tank System
+1353,warna_monokrom,Cetak Warna (Color)
+1354,jenis,Printer
+1354,jenis_printer,LaserJet Monokrom
+1354,warna_monokrom,Monokrom (Hitam Putih)
+1355,jenis,Notebook
+1355,spec_processor,Intel Core i3
+1356,jenis,UPS
+1357,jenis,Notebook
+1358,jenis,Notebook
+1359,jenis,Notebook
+1360,jenis,Proyektor
+1361,jenis,Printer
+1361,jenis_printer,Ink Tank System
+1361,warna_monokrom,Cetak Warna (Color)
+1362,jenis,Notebook
+1363,jenis,Notebook
+1364,jenis,Notebook
+1365,jenis,Printer
+1365,jenis_printer,Ink Tank System
+1365,warna_monokrom,Cetak Warna (Color)
+1366,jenis,Printer
+1366,jenis_printer,Ink Tank System
+1366,warna_monokrom,Cetak Warna (Color)
+1367,jenis,Proyektor
+1368,jenis,Notebook
+1369,jenis,Notebook
+1370,jenis,Notebook
+1371,jenis,Notebook
+1372,jenis,Proyektor
+1373,jenis,Printer
+1373,jenis_printer,Ink Tank System
+1373,warna_monokrom,Cetak Warna (Color)
+1374,jenis,Printer
+1374,jenis_printer,Ink Tank System
+1374,warna_monokrom,Cetak Warna (Color)
+1375,jenis,Printer
+1375,jenis_printer,Ink Tank System
+1375,warna_monokrom,Cetak Warna (Color)
+1376,jenis,Notebook
+1376,spec_processor,Intel Core i3
+1376,spec_ram,8 GB DDR4
+1376,spec_storage,256 GB NVMe SSD
+1377,jenis,Notebook
+1377,spec_processor,Intel Core i3
+1377,spec_ram,8 GB DDR4
+1377,spec_storage,256 GB NVMe SSD
+1378,jenis,UPS
+1379,jenis,Proyektor
+1380,jenis,Notebook
+1380,spec_processor,AMD Ryzen 5
+1380,spec_ram,8 GB DDR4
+1380,spec_storage,256 GB NVMe SSD
+1381,jenis,Notebook
+1381,spec_processor,AMD Ryzen 5
+1381,spec_ram,8 GB DDR4
+1381,spec_storage,256 GB NVMe SSD
+1382,jenis,Notebook
+1382,spec_processor,AMD Ryzen 5
+1382,spec_ram,8 GB DDR4
+1382,spec_storage,512 GB NVMe SSD
+1383,jenis,Notebook
+1383,spec_processor,AMD Ryzen 5
+1383,spec_ram,8 GB DDR4
+1383,spec_storage,512 GB NVMe SSD
+1384,jenis,Notebook
+1384,spec_processor,AMD Ryzen 5
+1384,spec_ram,8 GB DDR4
+1384,spec_storage,512 GB NVMe SSD
+1385,jenis,Printer
+1385,jenis_printer,Ink Tank System
+1385,warna_monokrom,Cetak Warna (Color)
+1386,jenis,Notebook
+1386,spec_processor,Intel Core i5
+1386,spec_ram,8 GB DDR4
+1386,spec_storage,512 GB NVMe SSD
+1387,jenis,Notebook
+1387,spec_processor,Intel Core i5
+1387,spec_ram,8 GB DDR4
+1387,spec_storage,512 GB NVMe SSD
+1388,jenis,Notebook
+1388,spec_processor,Intel Core i3
+1388,spec_ram,8 GB DDR4
+1388,spec_storage,256 GB NVMe SSD
+1389,jenis,Komputer
+1389,spec_processor,Intel Core i3
+1389,spec_storage,1 TB NVMe SSD
+1390,jenis,Monitor
+1390,spec_ukuran_layar,19.5 Inch
+1391,jenis,Notebook
+1391,spec_processor,AMD Ryzen 5
+1391,spec_ram,8 GB DDR4
+1391,spec_storage,512GB SSD
+1392,jenis,Printer
+1392,jenis_printer,Ink Tank System
+1392,warna_monokrom,Cetak Warna (Color)
+1393,jenis,Printer
+1393,jenis_printer,Ink Tank System
+1393,warna_monokrom,Cetak Warna (Color)
+1394,jenis,Printer
+1394,jenis_printer,Ink Tank System
+1394,warna_monokrom,Cetak Warna (Color)
+1395,jenis,Notebook
+1395,spec_processor,Intel Core i5
+1395,spec_ram,8 GB DDR4
+1395,spec_storage,512 GB NVMe SSD
+1396,jenis,Komputer
+1397,jenis,Monitor
+1397,spec_ukuran_layar,19.5 Inch
+1398,jenis,Komputer
+1399,jenis,Monitor
+1399,spec_ukuran_layar,19.5 Inch
+1400,jenis,Komputer
+1401,jenis,Monitor
+1401,spec_ukuran_layar,19.5 Inch
+1402,jenis,Komputer
+1403,jenis,Monitor
+1403,spec_ukuran_layar,19.5 Inch
+1404,jenis,UPS
+1405,jenis,Komputer
+1406,jenis,Monitor
+1406,spec_ukuran_layar,19.5 Inch
+1407,jenis,Printer
+1407,jenis_printer,LaserJet Monokrom
+1407,warna_monokrom,Monokrom (Hitam Putih)
+1408,jenis,Komputer
+1409,jenis,Monitor
+1409,spec_ukuran_layar,19.5 Inch
+1410,jenis,Komputer
+1411,jenis,Monitor
+1411,spec_ukuran_layar,19.5 Inch
+1412,jenis,Komputer
+1413,jenis,Monitor
+1413,spec_ukuran_layar,19.5 Inch
+1414,jenis,Komputer
+1415,jenis,Monitor
+1415,spec_ukuran_layar,19.5 Inch
+1416,jenis,UPS
+1417,jenis,Komputer
+1418,jenis,Monitor
+1418,spec_ukuran_layar,19.5 Inch
+1419,jenis,UPS
+1420,jenis,UPS
+1421,jenis,Notebook
+1422,jenis,Notebook
+1423,jenis,Notebook
+1424,jenis,Printer
+1424,jenis_printer,Ink Tank System
+1424,warna_monokrom,Cetak Warna (Color)
+1425,jenis,Notebook
+1425,spec_processor,AMD Ryzen 5
+1425,spec_ram,8 GB DDR4
+1425,spec_storage,512 GB NVMe SSD
+1426,jenis,UPS
+1427,jenis,Notebook
+1427,spec_processor,Intel Core i7
+1427,spec_ram,16 GB DDR4
+1427,spec_storage,512 GB NVMe SSD
+1428,jenis,Printer
+1428,jenis_printer,LaserJet Monokrom
+1428,warna_monokrom,Monokrom (Hitam Putih)
+1429,jenis,Notebook
+1429,spec_processor,AMD Ryzen 5
+1429,spec_ram,8 GB DDR4
+1429,spec_storage,512 GB NVMe SSD
+1430,jenis,Komputer
+1430,spec_processor,Intel Core i3
+1430,spec_ram,4 GB
+1430,spec_storage,512 GB NVMe SSD
+1431,jenis,UPS
+1432,jenis,Komputer
+1432,spec_processor,Intel Core i3
+1432,spec_ram,4 GB
+1432,spec_storage,512 GB NVMe SSD
+1433,jenis,Notebook
+1433,spec_processor,Intel Core i3
+1433,spec_ram,8 GB DDR4
+1433,spec_storage,256GB M.2 NVMe
+1434,jenis,Notebook
+1434,spec_processor,Intel Core i3
+1434,spec_ram,8 GB DDR4
+1434,spec_storage,256GB M.2 NVMe
+1435,jenis,Komputer
+1435,spec_processor,Intelcore 2 Quad
+1435,spec_ram,4 GB
+1435,spec_storage,256 GB NVMe SSD
+1436,jenis,Monitor
+1436,spec_ukuran_layar,19.5 Inch
+1437,jenis,Komputer
+1437,spec_processor,Intel Core i3
+1437,spec_ram,3 GB
+1437,spec_storage,256 GB NVMe SSD
+1438,jenis,UPS
+1439,jenis,UPS
+1440,jenis,UPS
+1441,jenis,UPS
+1442,jenis,UPS
+1443,jenis,UPS
+1444,jenis,UPS
+1445,jenis,Komputer
+1445,spec_processor,Intel Core i3
+1445,spec_ram,4 GB
+1445,spec_storage,1 TB NVMe SSD
+1446,jenis,Monitor
+1446,spec_ukuran_layar,19.5 Inch
+1447,jenis,Komputer
+1447,spec_processor,Intel Core i3
+1447,spec_ram,4 GB
+1447,spec_storage,1 TB NVMe SSD
+1448,jenis,Monitor
+1448,spec_ukuran_layar,19.5 Inch
+1449,jenis,Komputer
+1449,spec_processor,Intel Core i3
+1449,spec_ram,4 GB
+1449,spec_storage,1 TB NVMe SSD
+1450,jenis,Monitor
+1450,spec_ukuran_layar,19.5 Inch
+1451,jenis,Printer
+1451,jenis_printer,Ink Tank System
+1451,warna_monokrom,Cetak Warna (Color)
+1452,jenis,Printer
+1452,jenis_printer,Dot Matrix Office
+1452,warna_monokrom,Monokrom (Hitam Putih)
+1453,jenis,Monitor
+1453,spec_ukuran_layar,19.5 Inch
+1454,jenis,Printer
+1454,jenis_printer,Dot Matrix Office
+1454,warna_monokrom,Monokrom (Hitam Putih)
+1455,jenis,Printer
+1455,jenis_printer,Dot Matrix Office
+1455,warna_monokrom,Monokrom (Hitam Putih)
+1456,jenis,Monitor
+1456,spec_ukuran_layar,19.5 Inch
+1457,jenis,Printer
+1457,jenis_printer,Dot Matrix Office
+1457,warna_monokrom,Monokrom (Hitam Putih)
+1458,jenis,Notebook
+1458,spec_processor,AMD Ryzen 5
+1458,spec_ram,8 GB DDR4
+1458,spec_storage,512GB SSD M.2 2242 Pcle 3.0x4 NVMe
+1459,jenis,Notebook
+1459,spec_processor,AMD Ryzen 5
+1459,spec_ram,8 GB DDR4
+1459,spec_storage,512GB SSD M.2 2242 Pcle 3.0x4 NVMe
+1460,jenis,UPS
+1461,jenis,UPS
+1462,jenis,UPS
+1463,jenis,UPS
+1464,jenis,Notebook
+1464,spec_processor,Intel Core i7
+1464,spec_ram,4 GB DDR4
+1464,spec_storage,512 GB NVMe SSD
+1465,jenis,Notebook
+1465,spec_processor,Intel Centrino
+1465,spec_ram,4 GB DDR4
+1465,spec_storage,256 GB NVMe SSD
+1466,jenis,Komputer
+1466,spec_processor,Intel Core i3
+1466,spec_ram,4 GB
+1466,spec_storage,1 TB NVMe SSD
+1467,jenis,Monitor
+1467,spec_ukuran_layar,19.5 Inch
+1468,jenis,Printer
+1468,jenis_printer,Ink Tank System
+1468,warna_monokrom,Cetak Warna (Color)
+1469,jenis,Notebook
+1469,spec_processor,Intel Core i5
+1469,spec_ram,4 GB DDR4
+1469,spec_storage,512GB SSD
+1470,jenis,Notebook
+1470,spec_processor,Intel Core i5
+1470,spec_ram,4 GB DDR4
+1470,spec_storage,512GB SSD
+1471,jenis,Komputer
+1471,spec_processor,Intel Core i5
+1471,spec_ram,8 GB
+1471,spec_storage,1 TB NVMe SSD
+1472,jenis,Monitor
+1472,spec_ukuran_layar,19.5 Inch
+1473,jenis,UPS
+1474,jenis,Printer
+1474,jenis_printer,Dot Matrix Office
+1474,warna_monokrom,Monokrom (Hitam Putih)
+1475,jenis,Printer
+1475,jenis_printer,Dot Matrix Office
+1475,warna_monokrom,Monokrom (Hitam Putih)
+1476,jenis,Monitor
+1476,spec_ukuran_layar,23.8 Inch
+1477,jenis,Komputer
+1477,spec_processor,Intel Core i7
+1477,spec_ram,8 GB
+1477,spec_storage,WD BLK 512GB SSD 4th gen & 2TB 7200
+1478,jenis,Monitor
+1478,spec_ukuran_layar,19.5 Inch
+1479,jenis,Komputer
+1479,spec_processor,Intel Core i3
+1479,spec_ram,4 GB
+1479,spec_storage,1 TB NVMe SSD
+1480,jenis,Monitor
+1480,spec_ukuran_layar,19.5 Inch
+1481,jenis,Komputer
+1481,spec_processor,Intel Core i3
+1481,spec_ram,4 GB
+1481,spec_storage,1 TB NVMe SSD
+1482,jenis,Notebook
+1482,spec_processor,Intel Core i5
+1482,spec_ram,4 GB DDR4
+1482,spec_storage,512GB SSD
+1483,jenis,Printer
+1483,jenis_printer,Dot Matrix Office
+1483,warna_monokrom,Monokrom (Hitam Putih)
+1484,jenis,Notebook
+1484,spec_processor,Intel Core i3
+1484,spec_ram,4 GB DDR4
+1484,spec_storage,256 GB NVMe SSD
+1485,jenis,Printer
+1485,jenis_printer,Ink Tank System
+1485,warna_monokrom,Cetak Warna (Color)
+1486,jenis,Komputer
+1486,spec_processor,Intel Core i5
+1486,spec_ram,8 GB
+1486,spec_storage,512 GB NVMe SSD
+1487,jenis,Monitor
+1487,spec_ukuran_layar,19.5 Inch
+1488,jenis,Komputer
+1488,spec_processor,Intel Core i3
+1488,spec_ram,4 GB
+1488,spec_storage,512 GB NVMe SSD
+1489,jenis,Komputer
+1489,spec_processor,Intel Core i5
+1489,spec_ram,4 GB
+1489,spec_storage,512 GB NVMe SSD
+1490,jenis,Monitor
+1490,spec_ukuran_layar,19.5 Inch
+1491,jenis,Komputer
+1491,spec_processor,Intel Core i5
+1491,spec_ram,8 GB
+1491,spec_storage,512 GB NVMe SSD
+1492,jenis,UPS
+1493,jenis,Komputer
+1493,spec_processor,Intel Core i5
+1493,spec_ram,4 GB
+1493,spec_storage,512 GB NVMe SSD
+1494,jenis,Monitor
+1494,spec_ukuran_layar,19.5 Inch
+1495,jenis,Printer
+1495,jenis_printer,Dot Matrix Office
+1495,warna_monokrom,Monokrom (Hitam Putih)
+1496,jenis,UPS
+1497,jenis,Printer
+1497,jenis_printer,LaserJet Monokrom
+1497,warna_monokrom,Monokrom (Hitam Putih)
+1498,jenis,Monitor
+1498,spec_ukuran_layar,19.5 Inch
+1499,jenis,Komputer
+1499,spec_processor,Intel Core i3
+1499,spec_ram,4 GB
+1499,spec_storage,1 TB NVMe SSD
+1500,jenis,Printer
+1500,jenis_printer,Ink Tank System
+1500,warna_monokrom,Cetak Warna (Color)
+1501,jenis,UPS
+1502,jenis,Komputer
+1502,spec_processor,Intel Core i3
+1502,spec_ram,4 GB
+1502,spec_storage,1 TB NVMe SSD
+1503,jenis,Monitor
+1503,spec_ukuran_layar,19.5 Inch
+1504,jenis,UPS
+1505,jenis,Komputer
+1505,spec_processor,Intel Core i5
+1505,spec_ram,4 GB
+1505,spec_storage,1 TB NVMe SSD
+1506,jenis,Monitor
+1506,spec_ukuran_layar,19.5 Inch
+1507,jenis,Printer
+1507,jenis_printer,Ink Tank System
+1507,warna_monokrom,Cetak Warna (Color)
+1508,jenis,Komputer
+1508,spec_processor,Intel® 8 Series
+1508,spec_ram,16 GB
+1508,spec_storage,1 TB NVMe SSD
+1509,jenis,UPS
+1510,jenis,Monitor
+1510,spec_ukuran_layar,19.5 Inch
+1511,jenis,Komputer
+1511,spec_processor,Intel Core i3
+1511,spec_ram,4 GB
+1511,spec_storage,512 GB NVMe SSD
+1512,jenis,UPS
+1513,jenis,Komputer
+1513,spec_processor,Intel Core i3
+1513,spec_ram,4 GB
+1513,spec_storage,512 GB NVMe SSD
+1514,jenis,Monitor
+1514,spec_ukuran_layar,19.5 Inch
+1515,jenis,UPS
+1516,jenis,Printer
+1516,jenis_printer,Ink Tank System
+1516,warna_monokrom,Cetak Warna (Color)
+1517,jenis,Printer
+1517,jenis_printer,Dot Matrix Office
+1517,warna_monokrom,Monokrom (Hitam Putih)
+1518,jenis,Printer
+1518,jenis_printer,Ink Tank System
+1518,warna_monokrom,Cetak Warna (Color)
+1519,jenis,Monitor
+1519,spec_ukuran_layar,19.5 Inch
+1520,jenis,Komputer
+1520,spec_processor,Intel Core i5
+1520,spec_ram,4 GB
+1520,spec_storage,512 GB NVMe SSD
+1521,jenis,Printer
+1521,jenis_printer,Ink Tank System
+1521,warna_monokrom,Cetak Warna (Color)
+1522,jenis,Notebook
+1522,spec_processor,Intel Core i3
+1522,spec_ram,8 GB DDR4
+1522,spec_storage,SSD 256GB
+1523,jenis,UPS
+1524,jenis,Printer
+1524,jenis_printer,Ink Tank System
+1524,warna_monokrom,Cetak Warna (Color)
+1525,jenis,Notebook
+1525,spec_processor,Intel® Pentium® Dual-Core T4200
+1525,spec_ram,4 GB DDR4
+1525,spec_storage,256 GB NVMe SSD
+1526,jenis,Monitor
+1526,spec_ukuran_layar,19.5 Inch
+1527,jenis,Komputer
+1527,spec_processor,Intel Core i3
+1527,spec_ram,4 GB
+1527,spec_storage,512 GB NVMe SSD
+1528,jenis,UPS
+1529,jenis,Notebook
+1529,spec_processor,Intel Core i5
+1529,spec_ram,4 GB DDR4
+1529,spec_storage,256 GB NVMe SSD
+1530,jenis,Monitor
+1530,spec_ukuran_layar,19.5 Inch
+1531,jenis,UPS
+1532,jenis,Komputer
+1532,spec_processor,Intel Core i3
+1532,spec_ram,4 GB
+1532,spec_storage,SSD 240GB WD
+1533,jenis,Monitor
+1533,spec_ukuran_layar,19.5 Inch
+1534,jenis,UPS
+1535,jenis,Printer
+1535,jenis_printer,Ink Tank System
+1535,warna_monokrom,Cetak Warna (Color)
+1536,jenis,Monitor
+1536,spec_ukuran_layar,19.5 Inch
+1537,jenis,Printer
+1537,jenis_printer,Dot Matrix Office
+1537,warna_monokrom,Monokrom (Hitam Putih)
+1538,jenis,UPS
+1539,jenis,UPS
+1540,jenis,Monitor
+1540,spec_ukuran_layar,19.5 Inch
+1541,jenis,Monitor
+1541,spec_ukuran_layar,19.5 Inch
+1542,jenis,Komputer
+1542,spec_processor,Intel Core i5
+1542,spec_ram,4 GB
+1542,spec_storage,512 GB NVMe SSD
+1543,jenis,UPS
+1544,jenis,Monitor
+1544,spec_ukuran_layar,19.5 Inch
+1545,jenis,Komputer
+1545,spec_processor,AMD E1-1200 (Zacate) Dual Core
+1545,spec_ram,4 GB
+1545,spec_storage,512 GB NVMe SSD
+1546,jenis,Printer
+1546,jenis_printer,Ink Tank System
+1546,warna_monokrom,Cetak Warna (Color)
+1547,jenis,Komputer
+1547,spec_processor,Intel Core i5
+1547,spec_ram,4 GB
+1547,spec_storage,512 GB NVMe SSD
+1548,jenis,Monitor
+1548,spec_ukuran_layar,19.5 Inch
+1549,jenis,Printer
+1549,jenis_printer,Ink Tank System
+1549,warna_monokrom,Cetak Warna (Color)
+1550,jenis,Printer
+1550,jenis_printer,LaserJet Monokrom
+1550,warna_monokrom,Monokrom (Hitam Putih)
+1551,jenis,Printer
+1551,jenis_printer,LaserJet Monokrom
+1551,warna_monokrom,Monokrom (Hitam Putih)
+1552,jenis,Printer
+1552,jenis_printer,Ink Tank System
+1552,warna_monokrom,Cetak Warna (Color)
+1553,jenis,Monitor
+1553,spec_ukuran_layar,19.5 Inch
+1554,jenis,Komputer
+1554,spec_processor,Intel Core i3
+1554,spec_ram,4 GB
+1554,spec_storage,SSD 256GB
+1555,jenis,Komputer
+1555,spec_processor,Intel Core i5
+1555,spec_ram,4 GB
+1555,spec_storage,512 GB NVMe SSD
+1556,jenis,Monitor
+1556,spec_ukuran_layar,19.5 Inch
+1557,jenis,Komputer
+1557,spec_processor,Intel Core i5
+1557,spec_ram,4 GB
+1557,spec_storage,512 GB NVMe SSD
+1558,jenis,Monitor
+1558,spec_ukuran_layar,19.5 Inch
+1559,jenis,Komputer
+1559,spec_processor,Intel Core i5
+1559,spec_ram,4 GB
+1559,spec_storage,512 GB NVMe SSD
+1560,jenis,Monitor
+1560,spec_ukuran_layar,19.5 Inch
+1561,jenis,Komputer
+1561,spec_processor,Intel Core i5
+1561,spec_ram,4 GB
+1561,spec_storage,512 GB NVMe SSD
+1562,jenis,Monitor
+1562,spec_ukuran_layar,19.5 Inch
+1563,jenis,Notebook
+1563,spec_processor,Intel Core i5
+1563,spec_ram,4 GB DDR4
+1563,spec_storage,1 TB NVMe SSD
+1564,jenis,Notebook
+1564,spec_processor,AMD Ryzen5 - 5500 U
+1564,spec_ram,8 GB DDR4
+1564,spec_storage,512 GB NVMe SSD
+1565,jenis,Printer
+1565,jenis_printer,LaserJet Monokrom
+1565,warna_monokrom,Monokrom (Hitam Putih)
+1566,jenis,UPS
+1567,jenis,UPS
+1568,jenis,UPS
+1569,jenis,UPS
+1570,jenis,UPS
+1571,jenis,Scanner
+1572,jenis,Notebook
+1572,spec_processor,AMD Ryzen5 - 5500 U
+1572,spec_ram,8 GB DDR4
+1572,spec_storage,SSD 512GB
+1573,jenis,Notebook
+1573,spec_processor,AMD Ryzen5 - 5500 U
+1573,spec_ram,8 GB DDR4
+1573,spec_storage,SSD 512GB
+1574,jenis,Monitor
+1574,spec_ukuran_layar,19.5 Inch
+1575,jenis,Komputer
+1575,spec_processor,Intel Core i5
+1575,spec_ram,4 GB
+1575,spec_storage,512 GB NVMe SSD
+1576,jenis,UPS
+1577,jenis,Komputer
+1577,spec_processor,Intel Core i5
+1577,spec_ram,4 GB
+1577,spec_storage,512 GB NVMe SSD
+1578,jenis,Monitor
+1578,spec_ukuran_layar,19.5 Inch
+1579,jenis,Komputer
+1579,spec_processor,Intel Core i5
+1579,spec_ram,4 GB
+1579,spec_storage,512 GB NVMe SSD
+1580,jenis,Monitor
+1580,spec_ukuran_layar,19.5 Inch
+1581,jenis,Komputer
+1581,spec_processor,Intel Core i5
+1581,spec_ram,4 GB
+1581,spec_storage,512 GB NVMe SSD
+1582,jenis,Monitor
+1582,spec_ukuran_layar,19.5 Inch
+1583,jenis,Komputer
+1583,spec_processor,Intel Core i5
+1583,spec_ram,4 GB
+1583,spec_storage,512 GB NVMe SSD
+1584,jenis,Monitor
+1584,spec_ukuran_layar,19.5 Inch
+1585,jenis,Komputer
+1585,spec_processor,Intel Core i5
+1585,spec_ram,4 GB
+1585,spec_storage,512 GB NVMe SSD
+1586,jenis,Monitor
+1586,spec_ukuran_layar,19.5 Inch
+1587,jenis,Komputer
+1587,spec_processor,Intel Core i5
+1587,spec_ram,4 GB
+1587,spec_storage,512 GB NVMe SSD
+1588,jenis,Monitor
+1588,spec_ukuran_layar,19.5 Inch
+1589,jenis,Notebook
+1589,spec_processor,AMD Ryzen5-5500U
+1589,spec_ram,8 GB DDR4
+1589,spec_storage,512GB SSD
+1590,jenis,Komputer
+1590,spec_processor,Intel Core i5
+1590,spec_ram,4 GB
+1590,spec_storage,512 GB NVMe SSD
+1591,jenis,Monitor
+1591,spec_ukuran_layar,19.5 Inch
+1592,jenis,Komputer
+1592,spec_processor,Intel Core i5
+1592,spec_ram,4 GB
+1592,spec_storage,512 GB NVMe SSD
+1593,jenis,Monitor
+1593,spec_ukuran_layar,19.5 Inch
+1594,jenis,Komputer
+1594,spec_processor,Intel Core i5
+1594,spec_ram,4 GB
+1594,spec_storage,512 GB NVMe SSD
+1595,jenis,Monitor
+1595,spec_ukuran_layar,19.5 Inch
+1596,jenis,Komputer
+1596,spec_processor,Intel Core i5
+1596,spec_ram,4 GB
+1596,spec_storage,512 GB NVMe SSD
+1597,jenis,Monitor
+1597,spec_ukuran_layar,19.5 Inch
+1598,jenis,Komputer
+1598,spec_processor,Intel Core i5
+1598,spec_ram,4 GB
+1598,spec_storage,512 GB NVMe SSD
+1599,jenis,Monitor
+1599,spec_ukuran_layar,19.5 Inch
+1600,jenis,Komputer
+1600,spec_processor,Intel Core i5
+1600,spec_ram,4 GB
+1600,spec_storage,512 GB NVMe SSD
+1601,jenis,Monitor
+1601,spec_ukuran_layar,19.5 Inch
+1602,jenis,Komputer
+1602,spec_processor,Intel Core i5
+1602,spec_ram,4 GB
+1602,spec_storage,512 GB NVMe SSD
+1603,jenis,Monitor
+1603,spec_ukuran_layar,19.5 Inch
+1604,jenis,Notebook
+1604,spec_processor,AMD Ryzen5-5500U
+1604,spec_ram,8 GB DDR4
+1604,spec_storage,512GB SSD
+1605,jenis,Notebook
+1605,spec_processor,Intel Core i3
+1605,spec_ram,8 GB DDR4
+1605,spec_storage,512GB SSD
+1606,jenis,Notebook
+1606,spec_storage,SSD
+1607,jenis,Notebook
+1607,spec_processor,AMD Ryzen 5
+1607,spec_ram,8 GB DDR4
+1607,spec_storage,512GB SSD
+1608,jenis,Notebook
+1608,spec_processor,AMD Ryzen 7
+1608,spec_ram,8 GB DDR4
+1608,spec_storage,512GB SSD
+1609,jenis,Notebook
+1609,spec_processor,AMD Ryzen 3
+1609,spec_ram,8 GB DDR4
+1609,spec_storage,512GB SSD
+1610,jenis,Notebook
+1610,spec_processor,AMD Ryzen 3
+1610,spec_ram,8 GB DDR4
+1610,spec_storage,512GB SSD
+1611,jenis,Notebook
+1611,spec_processor,AMD Ryzen 3
+1611,spec_ram,8 GB DDR4
+1611,spec_storage,512GB SSD
+1612,jenis,Notebook
+1612,spec_processor,AMD Ryzen 3
+1612,spec_ram,8 GB DDR4
+1612,spec_storage,512GB SSD
+1613,jenis,Notebook
+1613,spec_processor,AMD Ryzen 5
+1613,spec_ram,8 GB DDR4
+1613,spec_storage,512GB SSD
+1614,jenis,Notebook
+1614,spec_processor,AMD Ryzen 7
+1614,spec_ram,8 GB DDR4
+1614,spec_storage,512GB SSD
+1615,jenis,Notebook
+1615,spec_processor,AMD Ryzen 3
+1615,spec_ram,8 GB DDR4
+1615,spec_storage,512GB SSD
+1616,jenis,Notebook
+1616,spec_processor,AMD Ryzen 7
+1616,spec_ram,8 GB DDR4
+1616,spec_storage,512GB SSD
+1617,jenis,Notebook
+1617,spec_processor,Intel Core i3
+1617,spec_ram,4 GB DDR4
+1617,spec_storage,512GB SSD
+1618,jenis,Notebook
+1618,spec_processor,AMD Ryzen 3
+1618,spec_ram,8 GB DDR4
+1618,spec_storage,512GB SSD
+1619,jenis,Notebook
+1619,spec_processor,AMD Ryzen 3
+1619,spec_ram,8 GB DDR4
+1619,spec_storage,512GB SSD
+1620,jenis,Notebook
+1620,spec_processor,AMD Ryzen 3
+1620,spec_ram,8 GB DDR4
+1620,spec_storage,512GB SSD
+1621,jenis,UPS
+1622,jenis,Printer
+1622,jenis_printer,LaserJet Monokrom
+1622,warna_monokrom,Monokrom (Hitam Putih)
+1623,jenis,Notebook
+1623,spec_processor,AMD Ryzen 3
+1623,spec_ram,8 GB DDR4
+1623,spec_storage,512GB SSD
+1624,jenis,Notebook
+1624,spec_processor,AMD Ryzen 3
+1624,spec_ram,8 GB DDR4
+1624,spec_storage,512GB SSD
+1625,jenis,Notebook
+1625,spec_processor,AMD Ryzen 3
+1625,spec_ram,8 GB DDR4
+1625,spec_storage,512GB SSD
+1626,jenis,Notebook
+1626,spec_processor,AMD Ryzen 5
+1626,spec_ram,8 GB DDR4
+1626,spec_storage,512GB SSD
+1627,jenis,Notebook
+1627,spec_processor,AMD Ryzen 5
+1627,spec_ram,8 GB DDR4
+1627,spec_storage,512GB SSD
+1628,jenis,Notebook
+1628,spec_processor,AMD Ryzen 5
+1628,spec_ram,8 GB DDR4
+1628,spec_storage,512GB SSD
+1629,jenis,Notebook
+1629,spec_processor,AMD Ryzen 5
+1629,spec_ram,8 GB DDR4
+1629,spec_storage,512GB SSD
+1630,jenis,Notebook
+1630,spec_processor,AMD Ryzen 7
+1630,spec_ram,16 GB DDR4
+1630,spec_storage,512GB SSD
+1631,jenis,Komputer
+1631,spec_ram,8 GB
+1632,jenis,Notebook
+1632,spec_processor,AMD Ryzen 5
+1632,spec_ram,8 GB DDR4
+1632,spec_storage,512GB SSD
+1633,jenis,Scanner
+1634,jenis,Notebook
+1634,spec_processor,AMD Ryzen 7
+1634,spec_ram,8 GB DDR4
+1634,spec_storage,512GB SSD
+1635,jenis,Notebook
+1635,spec_processor,AMD Ryzen 5
+1635,spec_ram,8 GB DDR4
+1635,spec_storage,512GB SSD
+1636,jenis,Notebook
+1637,jenis,Notebook
+1637,spec_processor,AMD Ryzen 5
+1637,spec_ram,8 GB DDR4
+1637,spec_storage,512GB SSD
+1638,jenis,Notebook
+1638,spec_processor,AMD Ryzen 5
+1638,spec_ram,8 GB DDR4
+1638,spec_storage,512GB SSD
+1639,jenis,Notebook
+1639,spec_processor,AMD Ryzen 5
+1639,spec_ram,8 GB DDR4
+1639,spec_storage,512GB SSD
+1640,jenis,Notebook
+1640,spec_processor,AMD Ryzen 5
+1640,spec_ram,8 GB DDR4
+1640,spec_storage,512GB SSD
+1641,jenis,Notebook
+1641,spec_processor,AMD Ryzen 5
+1641,spec_ram,8 GB DDR4
+1641,spec_storage,512 GB NVMe SSD
+1642,jenis,Monitor
+1642,spec_ukuran_layar,19.5 Inch
+1643,jenis,Notebook
+1643,spec_processor,AMD Ryzen 5
+1643,spec_ram,16 GB DDR4
+1643,spec_storage,512GB SSD
+1644,jenis,Notebook
+1644,spec_processor,AMD Ryzen 5
+1644,spec_ram,16 GB DDR4
+1644,spec_storage,512GB SSD
+1645,jenis,Notebook
+1645,spec_processor,AMD Ryzen 7
+1645,spec_ram,16 GB DDR4
+1645,spec_storage,512GB SSD
+1646,jenis,Komputer
+1646,spec_processor,Intel Core i5
+1646,spec_ram,4 GB
+1646,spec_storage,512 GB NVMe SSD
+1647,jenis,Komputer
+1647,spec_processor,Intel Core i5
+1647,spec_ram,4 GB
+1647,spec_storage,512 GB NVMe SSD
+1648,jenis,Printer
+1648,jenis_printer,LaserJet Monokrom
+1648,warna_monokrom,Monokrom (Hitam Putih)
+1649,jenis,Notebook
+1649,spec_processor,AMD Ryzen5-5500U
+1649,spec_ram,8 GB DDR4
+1649,spec_storage,512GB SSD
+1650,jenis,Notebook
+1650,spec_processor,AMD Ryzen7-5700
+1650,spec_ram,8 GB DDR4
+1650,spec_storage,512GB SSD
+1651,jenis,UPS
+1652,jenis,UPS
+1653,jenis,UPS
+1654,jenis,Printer
+1654,jenis_printer,Ink Tank System
+1654,warna_monokrom,Cetak Warna (Color)
+1655,jenis,Notebook
+1655,spec_processor,Intel Core i5
+1655,spec_ram,8 GB DDR4
+1655,spec_storage,512 GB NVMe SSD
+1656,jenis,Notebook
+1656,spec_processor,AMD Ryzen5
+1656,spec_ram,8 TB
+1656,spec_storage,512 GB NVMe SSD
+1657,jenis,Notebook
+1657,spec_processor,Intel Core i7
+1657,spec_ram,16 GB DDR4
+1657,spec_storage,1 TB NVMe SSD
+1658,jenis,Switch Hub
+1658,jumlah_port,24 Port
+1658,kecepatan_port,10/100/1000 Mbps Gigabit
+1659,jenis,Notebook
+1659,spec_processor,AMD Ryzen7-6800HS
+1659,spec_ram,16 GB DDR4
+1659,spec_storage,512GB SSD
+1660,jenis,Notebook
+1660,spec_processor,Intel Core i5
+1660,spec_ram,8 GB DDR4
+1660,spec_storage,512 GB NVMe SSD
+1661,jenis,Komputer
+1661,spec_processor,Intel Core i5
+1661,spec_ram,4 GB
+1661,spec_storage,512GB SSD
+1662,jenis,Monitor
+1662,spec_ukuran_layar,19.5 Inch
+1663,jenis,Notebook
+1663,spec_processor,AMD Ryzen5-5500U
+1663,spec_ram,16 GB DDR4
+1663,spec_storage,512GB SSD
+1664,jenis,Notebook
+1664,spec_processor,AMD Ryzen5-5500U
+1664,spec_ram,8 GB DDR4
+1664,spec_storage,512GB SSD
+1665,jenis,Notebook
+1665,spec_processor,AMD Ryzen5-5500U
+1665,spec_ram,8 GB DDR4
+1665,spec_storage,512GB SSD
+1666,jenis,Notebook
+1666,spec_processor,AMD Ryzen5-5500U
+1666,spec_ram,8 GB DDR4
+1666,spec_storage,512GB SSD
+1667,jenis,Notebook
+1667,spec_processor,AMD Ryzen7-5700
+1667,spec_ram,8 GB DDR4
+1667,spec_storage,512GB SSD
+1668,jenis,Switch Hub
+1668,jumlah_port,24 Port
+1669,jenis,Printer
+1669,jenis_printer,LaserJet Monokrom
+1669,warna_monokrom,Monokrom (Hitam Putih)
+1670,jenis,UPS
+1671,jenis,UPS
+1672,jenis,Printer
+1672,jenis_printer,Ink Tank System
+1672,warna_monokrom,Cetak Warna (Color)
+1673,jenis,Komputer
+1673,spec_processor,AMD Ryzen5-5600G
+1673,spec_ram,16 GB
+1673,spec_storage,512 GB NVMe SSD
+1674,jenis,Monitor
+1674,spec_ukuran_layar,21.5 Inch
+1675,jenis,Komputer
+1675,spec_processor,AMD Ryzen5-5600G
+1675,spec_ram,16 GB
+1675,spec_storage,512 GB NVMe SSD
+1676,jenis,Monitor
+1676,spec_ukuran_layar,21.5 Inch
+1677,jenis,Komputer
+1677,spec_processor,AMD Ryzen5-5600G
+1677,spec_ram,16 GB
+1677,spec_storage,512 GB NVMe SSD
+1678,jenis,Monitor
+1678,spec_ukuran_layar,21.5 Inch
+1679,jenis,Komputer
+1679,spec_processor,AMD Ryzen5-5600G
+1679,spec_ram,16 GB
+1679,spec_storage,512 GB NVMe SSD
+1680,jenis,Monitor
+1680,spec_ukuran_layar,21.5 Inch
+1681,jenis,Komputer
+1681,spec_processor,AMD Ryzen5-5600G
+1681,spec_ram,16 GB
+1681,spec_storage,512 GB NVMe SSD
+1682,jenis,Monitor
+1682,spec_ukuran_layar,21.5 Inch
+1683,jenis,Komputer
+1683,spec_processor,AMD Ryzen5-5600G
+1683,spec_ram,16 GB
+1683,spec_storage,512 GB NVMe SSD
+1684,jenis,Monitor
+1684,spec_ukuran_layar,21.5 Inch
+1685,jenis,Komputer
+1685,spec_processor,AMD Ryzen5-5600G
+1685,spec_ram,16 GB
+1685,spec_storage,512 GB NVMe SSD
+1686,jenis,Monitor
+1686,spec_ukuran_layar,21.5 Inch
+1687,jenis,Komputer
+1687,spec_processor,Intel Core i5
+1687,spec_ram,4 GB
+1687,spec_storage,512 GB NVMe SSD
+1688,jenis,Notebook
+1688,spec_processor,AMD Ryzen 5
+1688,spec_ram,16 GB DDR4
+1688,spec_storage,512GB SSD
+1689,jenis,Notebook
+1689,spec_processor,AMD Ryzen 5
+1689,spec_ram,16 GB DDR4
+1689,spec_storage,512GB SSD
+1690,jenis,Notebook
+1690,spec_processor,AMD Ryzen 5
+1690,spec_ram,16 GB DDR4
+1690,spec_storage,512GB SSD
+1691,jenis,Notebook
+1691,spec_processor,AMD Ryzen 5
+1691,spec_ram,16 GB DDR4
+1691,spec_storage,512GB SSD
+1692,jenis,Notebook
+1692,spec_processor,AMD Ryzen 5
+1692,spec_ram,16 GB DDR4
+1692,spec_storage,512GB SSD
+1693,jenis,Notebook
+1693,spec_processor,AMD Ryzen 5
+1693,spec_ram,16 GB DDR4
+1693,spec_storage,512GB SSD
+1694,jenis,Notebook
+1694,spec_processor,AMD Ryzen 5
+1694,spec_ram,16 GB DDR4
+1694,spec_storage,512GB SSD
+1695,jenis,Notebook
+1695,spec_processor,AMD Ryzen 5
+1695,spec_ram,16 GB DDR4
+1695,spec_storage,512GB SSD
+1696,jenis,Notebook
+1696,spec_processor,AMD Ryzen 5
+1696,spec_ram,16 GB DDR4
+1696,spec_storage,512GB SSD
+1697,jenis,Notebook
+1697,spec_processor,AMD Ryzen 5
+1697,spec_ram,16 GB DDR4
+1697,spec_storage,512GB SSD
+1698,jenis,Notebook
+1698,spec_processor,AMD Ryzen 5
+1698,spec_ram,16 GB DDR4
+1698,spec_storage,512GB SSD
+1699,jenis,Notebook
+1699,spec_processor,AMD Ryzen 5
+1699,spec_ram,16 GB DDR4
+1699,spec_storage,512 GB NVMe SSD
+1700,jenis,Notebook
+1700,spec_processor,AMD Ryzen 5
+1700,spec_ram,16 GB DDR4
+1700,spec_storage,512 GB NVMe SSD
+1701,jenis,Notebook
+1701,spec_processor,AMD Ryzen 5
+1701,spec_ram,16 GB DDR4
+1701,spec_storage,512GB SSD
+1702,jenis,Notebook
+1702,spec_processor,AMD Ryzen 5
+1702,spec_ram,16 GB DDR4
+1702,spec_storage,512GB SSD
+1703,jenis,Notebook
+1703,spec_processor,AMD Ryzen 5
+1703,spec_ram,16 GB DDR4
+1703,spec_storage,512GB SSD
+1704,jenis,Notebook
+1704,spec_processor,AMD Ryzen 5
+1704,spec_ram,16 GB DDR4
+1704,spec_storage,512GB SSD
+1705,jenis,Notebook
+1705,spec_processor,AMD Ryzen 7
+1705,spec_ram,16 GB DDR4
+1705,spec_storage,512GB SSD
+1706,jenis,Notebook
+1706,spec_processor,AMD Ryzen 5
+1706,spec_ram,16 GB DDR4
+1706,spec_storage,512GB SSD
+1707,jenis,Printer
+1707,jenis_printer,Ink Tank System
+1707,warna_monokrom,Cetak Warna (Color)
+1708,jenis,UPS
+1709,jenis,Notebook
+1709,spec_processor,AMD Ryzen 5
+1709,spec_ram,16 GB DDR4
+1709,spec_storage,512GB SSD
+1710,jenis,Printer
+1710,jenis_printer,Dot Matrix Office
+1711,jenis,Notebook
+1711,spec_processor,AMD Ryzen 5
+1711,spec_ram,16 GB DDR4
+1711,spec_storage,512GB SSD
+1712,jenis,Notebook
+1712,spec_processor,AMD Ryzen 5
+1712,spec_ram,16 GB DDR4
+1712,spec_storage,512GB SSD
+1713,jenis,Notebook
+1713,spec_processor,AMD Ryzen 7
+1713,spec_ram,16 GB DDR4
+1713,spec_storage,512GB SSD
+1714,jenis,Komputer
+1714,spec_processor,Intel Core i7
+1714,spec_ram,16 GB
+1714,spec_storage,512 GB NVMe SSD
+1715,jenis,Komputer
+1715,spec_processor,Intel Core i7
+1715,spec_ram,16 GB
+1715,spec_storage,512 GB NVMe SSD
+1716,jenis,Monitor
+1717,jenis,Monitor
+1718,jenis,Komputer
+1718,spec_processor,AMD Ryzen 5
+1718,spec_ram,16 GB
+1718,spec_storage,512 GB NVMe SSD
+1719,jenis,Monitor
+1720,jenis,Printer
+1720,jenis_printer,Ink Tank System
+1720,warna_monokrom,Cetak Warna (Color)
+1721,jenis,Notebook
+1721,spec_processor,AMD Ryzen 5
+1721,spec_ram,16 GB DDR4
+1721,spec_storage,512GB SSD

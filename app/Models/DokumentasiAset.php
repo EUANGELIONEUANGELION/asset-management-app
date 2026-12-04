@@ -5,9 +5,13 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Support\Facades\Storage;
+use Spatie\Activitylog\LogOptions;
+use Spatie\Activitylog\Traits\LogsActivity;
 
 class DokumentasiAset extends Model
 {
+    use LogsActivity;
+
     protected $table = 'dokumentasi_aset';
 
     protected $fillable = [
@@ -23,6 +27,31 @@ class DokumentasiAset extends Model
         'url_foto',
         'created_by',
     ];
+
+    /**
+     * Konfigurasi Spatie Activity Log
+     */
+    public function getActivitylogOptions(): LogOptions
+    {
+        return LogOptions::defaults()
+            ->logOnly([
+                'aset_id',
+                'assignment_id',
+                'approval_id',
+                'perpindahan_id',
+                'preventif_id',
+                'peminjaman_id',
+                'jenis_dokumentasi',
+                'kondisi',
+                'keterangan',
+                'url_foto',
+                'created_by',
+            ])
+            ->logOnlyDirty()
+            ->dontSubmitEmptyLogs()
+            ->useLogName('dokumentasi_aset')
+            ->setDescriptionForEvent(fn(string $eventName) => "Dokumentasi aset telah di-{$eventName}");
+    }
 
     // ── Relasi ──────────────────────────────────────────────────────────────
 

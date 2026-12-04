@@ -5,16 +5,86 @@ namespace App\Http\Controllers;
 use App\Models\User;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Facades\Log;
 use Illuminate\Validation\Rule;
 
 class UserManagementController extends Controller
 {
+    /**
+     * Helper wajib perekaman log aktivitas sistem ke assignment_revision_logs
+     */
+    private function rekamLog(string $action_type, string $catatan, $aset_id = null, $assignment_id = null): void
+    {
+        DB::table('assignment_revision_logs')->insert([
+            'assignment_id'    => $assignment_id,
+            'aset_id'          => $aset_id,
+            'action_type'      => $action_type,
+            'actor_id'         => Auth::id(),
+            'actor_nama'       => Auth::user()->nama ?? Auth::user()->name ?? 'Sistem',
+            'progress_percent' => 100,
+            'catatan'          => $catatan,
+            'created_at'       => now(),
+        ]);
+    }
 
+    /**
+     * Helper pengiriman WhatsApp terpusat menggunakan API BMS Wismilak
+     */
+    private function kirimWa(string $nomorTarget, string $pesan): bool
+    {
+        $nomorTarget = preg_replace('/[^0-9]/', '', $nomorTarget);
+        if (empty($nomorTarget)) {
+            Log::warning('WA Gateway: Nomor tujuan kosong.');
+            return false;
+        }
+
+        if (str_starts_with($nomorTarget, '62')) {
+            $nomorTarget = '0' . substr($nomorTarget, 2);
+        }
+
+        $waConfig = config('services.whatsapp');
+
+        if (empty($waConfig['url'])) {
+            Log::warning('WA Gateway: Endpoint URL belum diatur di file .env atau config.');
+            return false;
+        }
+
+        try {
+            $response = Http::withOptions([
+                'verify'          => false,
+                'timeout'         => (int) ($waConfig['timeout'] ?? 30),
+                'connect_timeout' => (int) ($waConfig['connect_timeout'] ?? 15),
+            ])->asJson()->post($waConfig['url'], [
+                'account' => $waConfig['account'] ?? 'wismilak',
+                'to'      => $nomorTarget,
+                'message' => $pesan,
+            ]);
+
+            if ($response->successful()) {
+                Log::info("WA Sukses Terkirim: {$nomorTarget}");
+                return true;
+            }
+
+            Log::error("WA Gagal: {$response->status()} | {$response->body()}");
+            return false;
+        } catch (\Throwable $e) {
+            Log::error("WA Gateway Exception: {$e->getMessage()}");
+            return false;
+        }
+    }
 
     public function index(Request $request)
     {
+        $currentUser = Auth::user();
+
+        if ($currentUser->role !== 'admin') {
+            $users = User::where('id', $currentUser->id)->get();
+            return view('user_management.index', compact('users'));
+        }
+
         $query = User::query();
 
         if ($request->filled('search')) {
@@ -35,95 +105,133 @@ class UserManagementController extends Controller
         return view('user_management.index', compact('users'));
     }
 
-    /**
-     * Store dengan Pengiriman Kredensial Otomatis via WA Fonnte bjiir!
-     */
     public function store(Request $request)
     {
-        $request->validate([
-            'nama' => 'required|string|max:255',
-            'email' => 'required|string|email|max:255|unique:users',
-            'no_telepon' => 'required|string|max:20',
-            'role' => ['required', Rule::in(['admin', 'supervisor', 'tim'])],
-            'password' => 'required|string|min:6|confirmed', // Ditambahkan 'confirmed' untuk mencocokkan password_confirmation
-        ]);
-
-        // 1. Buat User baru di database MySQL
-        $user = User::create([
-            'nama' => $request->nama,
-            'email' => $request->email,
-            'no_telepon' => $request->no_telepon,
-            'role' => $request->role,
-            'password' => Hash::make($request->password),
-        ]);
-
-        // 2. Rancang Draf Pesan Sakral Notifikasi WhatsApp Kredensial
-        $pesanWa = "*PEMBERITAHUAN KREDENSIAL AKUN — TS ASSET WISMILAK*\n\n";
-        $pesanWa .= "Halo *" . $user->nama . "*,\n";
-        $pesanWa .= "Akun Anda telah resmi didaftarkan oleh Super Admin ke dalam sistem manajemen logistik inventaris.\n\n";
-        $pesanWa .= "Berikut rincian hak akses login Anda:\n";
-        $pesanWa .= "👉 *URL Platform:* " . url('/login') . "\n";
-        $pesanWa .= "👉 *Username / Email:* " . $user->email . "\n";
-        $pesanWa .= "👉 *Password Akses:* " . $request->password . "\n";
-        $pesanWa .= "👉 *Otoritas Hak Akses:* " . strtoupper($user->role) . "\n\n";
-        $pesanWa .= "ℹ️ _Mohon simpan data kredensial ini dengan baik dan segera lakukan penyesuaian jika diperlukan._\n";
-        $pesanWa .= "Copyright © 2026 TS Framework Logistik.";
-
-        // 3. Tembak API Fonnte menggunakan Hardcoded Key Mas bjiir!
-        try {
-            Http::withHeaders([
-                'Authorization' => 'YsS1rkxGMiUDSs9jefno'
-            ])->asForm()->post('https://api.fonnte.com/send', [
-                'target' => $user->no_telepon,
-                'message' => $pesanWa,
-                'delay' => '2',
-            ]);
-        } catch (\Exception $e) {
-            // Jika API Fonnte rewel atau jaringan putus, user tetap terbuat tapi melempar warning manis
-            return redirect()->route('user_management.index')
-                ->with('toast_warning', 'User berhasil dibuat, namun notifikasi WhatsApp gagal terkirim.');
+        if (Auth::user()->role !== 'admin') {
+            abort(403, 'Akses ditolak! Anda tidak memiliki otoritas mendaftarkan user baru.');
         }
 
+        $request->validate([
+            'nama'       => 'required|string|max:255',
+            'email'      => 'required|string|email|max:255|unique:users',
+            'no_telepon' => 'required|string|max:20',
+            'role'       => ['required', Rule::in(['admin', 'supervisor', 'officer', 'tim'])],
+            'password'   => 'required|string|min:6|confirmed',
+        ]);
+
+        DB::transaction(function () use ($request) {
+            $newUser = User::create([
+                'nama'       => trim($request->nama),
+                'email'      => trim($request->email),
+                'no_telepon' => trim($request->no_telepon),
+                'role'       => $request->role,
+                'password'   => Hash::make($request->password),
+            ]);
+
+            $actorNama = Auth::user()->nama ?? Auth::user()->name ?? 'Admin';
+            $catatanLog = "User tambah: \"{$newUser->nama}\" ({$newUser->email}) | Role: " . strtoupper($newUser->role) . " | Status: Aktif | Oleh: {$actorNama}.";
+
+            $this->rekamLog('tambah_user', $catatanLog, null, null);
+        });
+
         return redirect()->route('user_management.index')
-            ->with('toast_success', 'Personil baru berhasil didaftarkan & kredensial otomatis meluncur via WhatsApp!');
+            ->with('toast_success', 'Pengguna baru berhasil didaftarkan!');
     }
 
     public function update(Request $request, $id)
     {
-        $user = User::findOrFail($id);
+        $currentUser = Auth::user();
+        $user        = User::findOrFail($id);
 
-        $request->validate([
-            'nama' => 'required|string|max:255',
-            'email' => ['required', 'string', 'email', 'max:255', Rule::unique('users')->ignore($user->id)],
-            'no_telepon' => 'required|string|max:20',
-            'role' => ['required', Rule::in(['admin', 'supervisor', 'tim'])],
-            'password' => 'nullable|string|min:6|confirmed', // Berlaku juga saat update password kustom
-        ]);
-
-        $user->nama = $request->nama;
-        $user->email = $request->email;
-        $user->no_telepon = $request->no_telepon;
-        $user->role = $request->role;
-
-        if ($request->filled('password')) {
-            $user->password = Hash::make($request->password);
+        if ($currentUser->role !== 'admin' && $user->id !== $currentUser->id) {
+            return redirect()->back()
+                ->with('toast_error', '⚠️ Akses Ditolak! Anda hanya diizinkan memperbarui profil Anda sendiri.');
         }
 
-        $user->save();
+        $rules = [
+            'nama'       => 'required|string|max:255',
+            'email'      => ['required', 'string', 'email', 'max:255', Rule::unique('users')->ignore($user->id)],
+            'no_telepon' => 'required|string|max:20',
+            'password'   => 'nullable|string|min:6|confirmed',
+        ];
 
-        return redirect()->route('user_management.index')->with('toast_success', 'Data profil personil berhasil diperbarui!');
+        if ($currentUser->role === 'admin') {
+            $rules['role'] = ['required', Rule::in(['admin', 'supervisor', 'officer', 'tim'])];
+        }
+
+        $request->validate($rules);
+
+        DB::transaction(function () use ($request, $user, $currentUser) {
+            $namaLama  = $user->nama;
+            $emailLama = $user->email;
+            $roleLama  = $user->role;
+
+            $user->nama       = trim($request->nama);
+            $user->email      = trim($request->email);
+            $user->no_telepon = trim($request->no_telepon);
+
+            if ($currentUser->role === 'admin') {
+                $user->role = $request->role;
+            }
+
+            $passwordChanged = false;
+            if ($request->filled('password')) {
+                $user->password = Hash::make($request->password);
+                $passwordChanged = true;
+            }
+
+            $user->save();
+
+            $actorNama = $currentUser->nama ?? $currentUser->name ?? 'Sistem';
+            $rincianPerubahan = [];
+
+            if ($namaLama !== $user->nama) {
+                $rincianPerubahan[] = "Nama: \"{$namaLama}\" → \"{$user->nama}\"";
+            }
+            if ($emailLama !== $user->email) {
+                $rincianPerubahan[] = "Email: \"{$emailLama}\" → \"{$user->email}\"";
+            }
+            if ($roleLama !== $user->role) {
+                $rincianPerubahan[] = "Role: " . strtoupper($roleLama) . " → " . strtoupper($user->role);
+            }
+            if ($passwordChanged) {
+                $rincianPerubahan[] = "Password diperbarui";
+            }
+
+            $deskripsiUbah = count($rincianPerubahan) > 0 ? implode(' | ', $rincianPerubahan) : 'Profil diperbarui';
+            $catatanLog = "User update: \"{$user->nama}\" | {$deskripsiUbah} | Status: Aktif | Oleh: {$actorNama}.";
+
+            $this->rekamLog('update_user', $catatanLog, null, null);
+        });
+
+        return redirect()->route('user_management.index')
+            ->with('toast_success', 'Data profil berhasil diperbarui!');
     }
 
     public function destroy($id)
     {
+        if (Auth::user()->role !== 'admin') {
+            return redirect()->back()
+                ->with('toast_error', '⚠️ Anda tidak memiliki otoritas untuk menghapus pengguna.');
+        }
+
         $user = User::findOrFail($id);
 
         if ($user->id === Auth::user()->id) {
-            return redirect()->back()->with('toast_error', '⚠️ Tindakan ilegal! Anda tidak bisa menghapus akun Admin Anda sendiri yang sedang aktif.');
+            return redirect()->back()
+                ->with('toast_error', '⚠️ Tindakan ilegal! Anda tidak bisa menghapus akun Admin Anda sendiri yang sedang aktif.');
         }
 
-        $user->delete();
+        DB::transaction(function () use ($user) {
+            $actorNama = Auth::user()->nama ?? Auth::user()->name ?? 'Admin';
+            $catatanLog = "User hapus: \"{$user->nama}\" ({$user->email}) | Role: " . strtoupper($user->role) . " | Status: Dihapus | Oleh: {$actorNama}.";
 
-        return redirect()->route('user_management.index')->with('toast_success', 'Akun pengguna telah berhasil dihapus secara permanen.');
+            $this->rekamLog('hapus_user', $catatanLog, null, null);
+
+            $user->delete();
+        });
+
+        return redirect()->route('user_management.index')
+            ->with('toast_success', 'Akun pengguna telah berhasil dihapus secara permanen.');
     }
 }

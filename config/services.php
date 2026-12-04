@@ -34,5 +34,11 @@ return [
             'channel' => env('SLACK_BOT_USER_DEFAULT_CHANNEL'),
         ],
     ],
+    'whatsapp' => [
+        'url'             => env('WA_GATEWAY_URL', 'http://wa-ge.wim-bms.com:8080/send-text'),
+        'account'         => env('WA_GATEWAY_ACCOUNT', 'wismilak'),
+        'timeout'         => env('WA_GATEWAY_TIMEOUT', 30),
+        'connect_timeout' => env('WA_GATEWAY_CONNECT_TIMEOUT', 15),
+    ],
 
 ];
